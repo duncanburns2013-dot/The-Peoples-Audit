@@ -18,10 +18,11 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    # Paced at ~3 requests/second across 400+ filers, with backoff when OCPF
-    # pushes back. Normally finishes in well under ten minutes; the ceiling is
-    # here so a pathological backoff loop cannot run for six hours.
-    timeout-minutes: 45
+    # Pages the contribution feed back through two years at 1,000 rows a page —
+    # roughly a thousand requests, paced, with backoff when OCPF pushes back.
+    # Expect 20-40 minutes; the ceiling is here so a pathological backoff loop
+    # cannot run for six hours.
+    timeout-minutes: 90
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -39,7 +40,7 @@ jobs:
 
       - name: Show output (debug)
         run: |
-          node -e "const d = JSON.parse(require('fs').readFileSync('public/data/ma-ocpf-last-contributions.json','utf8')); console.log('fetchedAt:', d.fetchedAt, 'year:', d.year, 'dates:', d.count, 'of', d.filerCount, 'preserved:', d.preservedFromCache); console.log('warnings:', (d.warnings||[]).length);"
+          node -e "const d = JSON.parse(require('fs').readFileSync('public/data/ma-ocpf-last-contributions.json','utf8')); console.log('fetchedAt:', d.fetchedAt, 'years:', (d.years||[]).length, 'dates:', d.count, 'of', d.filerCount, 'filers over', d.monthsSearched, 'months; preserved:', d.preservedFromCache); console.log('warnings:', (d.warnings||[]).length);"
 
       - name: Rebuild data freshness index
         run: node scripts/build-data-index.mjs

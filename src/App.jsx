@@ -1580,7 +1580,7 @@ function FollowTheMoney() {
                   </select>
                   <span style={{ fontSize: '0.72rem', color: 'var(--text-muted)', maxWidth: 320, lineHeight: 1.3 }}>
                     {lastContribFetchedAt
-                      ? `Last Contribution from a nightly OCPF snapshot taken ${new Date(lastContribFetchedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}, covering filers on the current depository list; a dash means not in that snapshot. Every other column is live.`
+                      ? `Last Contribution from a nightly OCPF snapshot taken ${new Date(lastContribFetchedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}, covering every year in this list; a dash means nothing filed in the last two years. Every other column is live.`
                       : 'Last Contribution comes from a nightly OCPF snapshot. Every other column is live.'}
                   </span>
                 </div>

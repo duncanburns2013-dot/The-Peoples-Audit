@@ -8,21 +8,32 @@
  * WHY THIS EXISTS
  *
  * The page used to fetch this per row: one OCPF request for every filer on the
- * depository list — 400-odd of them, up to three each when a year came back
- * empty — fired on page load. OCPF rate-limits that within about thirty
- * requests. Worse, its 429 reply carries no CORS header, so in a browser the
- * refusal arrives as a bare TypeError, every caller swallowed it into an empty
- * array, and the UI then reported "no records found" for the rest of the
- * session while the data sat there untouched. Doing the sweep here instead
- * removes both problems: no CORS from Node, and a nightly job can afford to go
- * slowly.
+ * depository list, up to three each when a year came back empty, fired on page
+ * load. OCPF rate-limits that within about thirty requests. Worse, its 429 reply
+ * carries no CORS header, so in a browser the refusal arrives as a bare
+ * TypeError, every caller swallowed it into an empty array, and the UI then
+ * reported "no records found" for the rest of the session while the data sat
+ * there untouched. Doing the sweep here removes both problems: no CORS from
+ * Node, and a nightly job can afford to go slowly.
+ *
+ * HOW IT WORKS
+ *
+ * Not one request per filer. The table's year selector covers 2016 to the
+ * current year, which is 2,500-odd distinct filers — too many to ask about
+ * individually in one night. Instead it pages the contribution feed itself,
+ * newest month first, and records the first date it sees for each filer. One
+ * page of 1,000 rows settles hundreds of filers at once, OCPF caps pagesize at
+ * 1,000, and about 45,000 contributions are filed a month, so a month costs
+ * roughly 46 requests and the whole sweep lands near a thousand. It stops early
+ * once every filer on the lists has been placed.
  *
  * Output (public/data/ma-ocpf-last-contributions.json):
  *   {
  *     fetchedAt: ISO,
- *     year: "2026",              // depository report year the filer list came from
- *     count: number,             // filers with a date
- *     filerCount: number,        // filers asked about
+ *     years: ["2026", ...],      // depository report years the filer lists came from
+ *     filerCount: number,        // distinct filers across those lists
+ *     count: number,             // filers we found a contribution for
+ *     monthsSearched: number,
  *     preservedFromCache: bool,
  *     warnings: [],
  *     dates: {
@@ -33,8 +44,7 @@
  *
  * Same resilience rules as the other fetch scripts: never throws, and never
  * replaces a good snapshot with an empty one. A partial run merges into what is
- * already on disk rather than discarding it, so a night that OCPF cuts short
- * still leaves yesterday's dates in place.
+ * already on disk, so a night OCPF cuts short still leaves yesterday's dates.
  */
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
@@ -46,17 +56,21 @@ const OUTPUT_PATH = resolve(__dirname, '..', 'public', 'data', 'ma-ocpf-last-con
 
 const OCPF_BASE = 'https://api.ocpf.us';
 
-// Pacing. OCPF gives no published rate limit and its Retry-After (10s) is shorter
-// than the window it actually enforces — honouring that alone just earns another
-// 429. So: start gently, wait the larger of Retry-After and an exponential backoff,
-// and permanently slow the steady pace each time we are refused. A nightly job has
-// the time; what it cannot afford is to be cut off halfway through.
+const FIRST_YEAR = 2016;        // oldest year the table's selector offers
+const MONTHS_BACK = 24;         // how far back to look for a last contribution
+const PAGE_SIZE = 1000;         // OCPF's ceiling; 5000 is rejected with a 400
+const MAX_PAGES_PER_MONTH = 120; // ~45k rows/month observed, so this is slack
+
+// Pacing. OCPF publishes no rate limit and its Retry-After (10s) is shorter than
+// the window it actually enforces — honouring that alone just earns another 429.
+// So: start gently, wait the larger of Retry-After and an exponential backoff,
+// and permanently slow the steady pace each time we are refused.
 const GAP_START_MS = 400;
 const GAP_MAX_MS = 4000;
 const GAP_GROWTH = 1.6;
 const MAX_RETRIES = 5;
 const BACKOFF_BASE_MS = 30000;
-const REQUEST_TIMEOUT_MS = 30000;
+const REQUEST_TIMEOUT_MS = 45000;
 
 let gapMs = GAP_START_MS;
 
@@ -85,9 +99,6 @@ async function ocpfGet(endpoint, warnings) {
       clearTimeout(timer);
       if (res.status === 429 || res.status >= 500) {
         slowDown();
-        // Take the longer of what OCPF asks for and our own backoff. Its
-        // Retry-After says 10s but the window it enforces is longer, so obeying
-        // the header on its own walks straight into the next refusal.
         const stated = Number(res.headers.get('retry-after'));
         const wait = Math.max(
           Number.isFinite(stated) && stated > 0 ? stated * 1000 : 0,
@@ -97,7 +108,7 @@ async function ocpfGet(endpoint, warnings) {
           warnings.push(`${endpoint} gave up after ${res.status} x${MAX_RETRIES + 1}`);
           return null;
         }
-        console.log(`[ocpf-last-contrib] ${res.status} on ${endpoint} — waiting ${Math.round(wait / 1000)}s`);
+        console.log(`[ocpf-last-contrib] ${res.status} — waiting ${Math.round(wait / 1000)}s`);
         await sleep(wait);
         continue;
       }
@@ -108,11 +119,11 @@ async function ocpfGet(endpoint, warnings) {
       return await res.json();
     } catch (err) {
       clearTimeout(timer);
+      slowDown();
       if (attempt === MAX_RETRIES) {
         warnings.push(`${endpoint} failed: ${err?.message || String(err)}`);
         return null;
       }
-      slowDown();
       await sleep(BACKOFF_BASE_MS * Math.pow(2, attempt));
     }
   }
@@ -127,72 +138,32 @@ function parseOcpfDate(str) {
 }
 
 /**
- * The filer list, from the depository report. Mirrors fetchLegislatorFinances
- * in src/services/api.js: state races are even years, so try the current year
- * first and fall back through recent even years.
+ * Every filer the table can show: the union of the depository lists for each
+ * year in the selector. A cpfId is stable across years, so a filer who appears
+ * in several lists only needs looking up once.
  */
 async function fetchFilers(warnings) {
   const now = new Date().getFullYear();
-  const years = [String(now)];
-  for (let y = now; y >= now - 4; y--) {
-    if (y % 2 === 0 && !years.includes(String(y))) years.push(String(y));
-  }
-  for (const yr of years) {
-    const data = await ocpfGet(`/reports/legislative/race/depository/${yr}`, warnings);
+  const ids = new Set();
+  const years = [];
+  for (let y = now; y >= FIRST_YEAR; y--) {
+    const data = await ocpfGet(`/reports/legislative/race/depository/${y}`, warnings);
     if (Array.isArray(data) && data.length > 0) {
-      return {
-        year: yr,
-        filers: data
-          .map((d) => ({ cpfId: d.cpfId, receipts: parseFloat(d.receiptsYtdNumeric) || 0 }))
-          .filter((f) => f.cpfId),
-      };
+      years.push(String(y));
+      for (const d of data) if (d.cpfId) ids.add(Number(d.cpfId));
     }
     await pace();
   }
-  return { year: null, filers: [] };
+  return { years, ids };
 }
 
-/**
- * Newest contribution for one filer. Walks back a year at a time because a
- * filer with nothing this year still has a last contribution worth showing.
- * Returns null when the filer has no contributions in the window, and the
- * string 'refused' when OCPF stopped answering — the two must not be confused,
- * or a refusal gets cached as "this filer never raised anything".
- */
-async function fetchLast(cpfId, warnings) {
-  const today = new Date().toISOString().slice(0, 10);
-  const currentYear = new Date().getFullYear();
-
-  for (let yr = currentYear; yr >= currentYear - 2; yr--) {
-    const start = `${yr}-01-01`;
-    const end = yr === currentYear ? today : `${yr}-12-31`;
-    const before = warnings.length;
-    const data = await ocpfGet(
-      `/search/items?searchTypeCategory=A&cpfId=${cpfId}&startDate=${start}&endDate=${end}` +
-      '&pagesize=100&startIndex=1&sortDirection=DESC',
-      warnings,
-    );
-    if (data === null) return warnings.length > before ? 'refused' : null;
-
-    const items = data.items || [];
-    if (items.length === 0) {
-      await pace();
-      continue;
-    }
-
-    let newest = items[0];
-    let newestTime = parseOcpfDate(newest.date);
-    for (const item of items) {
-      const t = parseOcpfDate(item.date);
-      if (t > newestTime) { newest = item; newestTime = t; }
-    }
-    return {
-      date: newest.date || '',
-      amount: newest.amount || '',
-      contributor: newest.fullNameReverse || '',
-    };
-  }
-  return null;
+/** Inclusive month bounds, n months before today, as YYYY-MM-DD. */
+function monthWindow(n) {
+  const now = new Date();
+  const start = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - n, 1));
+  const end = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - n + 1, 0));
+  const iso = (d) => d.toISOString().slice(0, 10);
+  return { start: iso(start), end: iso(end) };
 }
 
 async function readPrevious() {
@@ -213,50 +184,72 @@ async function main() {
   const previous = await readPrevious();
   const priorDates = previous?.dates && typeof previous.dates === 'object' ? previous.dates : {};
 
-  const { year, filers } = await fetchFilers(warnings);
-  if (filers.length === 0) {
-    warnings.push('depository report returned no filers; keeping the previous snapshot');
+  const { years, ids } = await fetchFilers(warnings);
+  if (ids.size === 0) {
+    warnings.push('depository reports returned no filers; keeping the previous snapshot');
     console.log('[ocpf-last-contrib] no filer list — preserving cache');
-    if (previous) {
-      await write({ ...previous, preservedFromCache: true, warnings });
-    } else {
-      await write({
-        fetchedAt: new Date().toISOString(),
-        year: null, count: 0, filerCount: 0,
-        preservedFromCache: false, warnings, dates: {},
-      });
-    }
+    if (previous) await write({ ...previous, preservedFromCache: true, warnings });
+    else await write({
+      fetchedAt: new Date().toISOString(), years: [], filerCount: 0, count: 0,
+      monthsSearched: 0, preservedFromCache: false, warnings, dates: {},
+    });
     return;
   }
+  console.log(`[ocpf-last-contrib] ${ids.size} filers across ${years.length} depository years`);
 
-  // Richest filers first: if the run is cut short, the rows most people look at
-  // are the ones that got refreshed.
-  const ordered = [...filers].sort((a, b) => b.receipts - a.receipts);
-  const dates = { ...priorDates };
-  let fetched = 0;
-  let refused = 0;
+  // Newest month first. The first time a filer turns up is, by construction, its
+  // most recent contribution, so a filer is settled the moment it is seen.
+  const found = new Map();
+  let monthsSearched = 0;
+  let stoppedEarly = false;
 
-  for (const f of ordered) {
-    const result = await fetchLast(f.cpfId, warnings);
-    if (result === 'refused') {
-      refused++;
-      // A handful of refusals mid-run is noise; a wall of them means OCPF has
-      // shut the door and the rest of the night would be wasted.
-      if (refused >= 10) {
-        warnings.push(`stopped after ${refused} refusals at filer ${fetched} of ${ordered.length}`);
-        break;
+  for (let m = 0; m < MONTHS_BACK && found.size < ids.size; m++) {
+    const { start, end } = monthWindow(m);
+    let page = 0;
+    let rows = 0;
+    for (; page < MAX_PAGES_PER_MONTH; page++) {
+      const data = await ocpfGet(
+        `/search/items?searchTypeCategory=A&startDate=${start}&endDate=${end}` +
+        `&pagesize=${PAGE_SIZE}&startIndex=${page * PAGE_SIZE + 1}&sortDirection=DESC`,
+        warnings,
+      );
+      if (data === null) { stoppedEarly = true; break; }
+      const items = data.items || [];
+      rows += items.length;
+      for (const it of items) {
+        const id = Number(it.filerCpfId);
+        if (!id || !ids.has(id)) continue;
+        const t = parseOcpfDate(it.date);
+        if (!t) continue;
+        // Within a month the feed is not ordered, so keep the latest seen; across
+        // months the newest-first walk means an earlier month never overwrites.
+        const prev = found.get(id);
+        if (!prev || t > prev.t) {
+          found.set(id, {
+            t,
+            date: it.date || '',
+            amount: it.amount || '',
+            contributor: it.fullNameReverse || '',
+          });
+        }
       }
-      continue;
+      await pace();
+      if (items.length < PAGE_SIZE) break;
     }
-    if (result) dates[String(f.cpfId)] = result;
-    else delete dates[String(f.cpfId)];
-    fetched++;
-    if (fetched % 50 === 0) console.log(`[ocpf-last-contrib] ${fetched}/${ordered.length}`);
-    await pace();
+    monthsSearched++;
+    console.log(`[ocpf-last-contrib] ${start}: ${rows} rows, ${found.size}/${ids.size} filers placed`);
+    if (stoppedEarly) {
+      warnings.push(`stopped at ${start}: OCPF stopped answering`);
+      break;
+    }
+  }
+
+  const dates = { ...priorDates };
+  for (const [id, v] of found) {
+    dates[String(id)] = { date: v.date, amount: v.amount, contributor: v.contributor };
   }
 
   const count = Object.keys(dates).length;
-  // Never trade a populated snapshot for an empty one.
   if (count === 0 && Object.keys(priorDates).length > 0) {
     warnings.push('run produced no dates; keeping the previous snapshot');
     await write({ ...previous, preservedFromCache: true, warnings });
@@ -266,14 +259,15 @@ async function main() {
 
   await write({
     fetchedAt: new Date().toISOString(),
-    year,
+    years,
+    filerCount: ids.size,
     count,
-    filerCount: ordered.length,
+    monthsSearched,
     preservedFromCache: false,
     warnings,
     dates,
   });
-  console.log(`[ocpf-last-contrib] wrote ${count} dates for ${ordered.length} filers (year ${year})`);
+  console.log(`[ocpf-last-contrib] wrote ${count} dates for ${ids.size} filers over ${monthsSearched} months`);
   if (warnings.length) {
     console.log('[ocpf-last-contrib] warnings:');
     for (const w of warnings.slice(0, 20)) console.log('  - ' + w);
