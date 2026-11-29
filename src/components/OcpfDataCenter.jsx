@@ -8,6 +8,7 @@ import {
   searchContributions,
   searchExpenditures,
   fetchCampaignFinanceTotals,
+  ocpfUnavailable,
 } from '../services/api';
 
 const GRID_COLOR = '#e4e6ed';
@@ -94,6 +95,8 @@ export default function OcpfDataCenter() {
   const [detailLoading, setDetailLoading] = useState(false);
   const [contribSort, setContribSort] = useState('date-desc');
   const [expendSort, setExpendSort] = useState('date-desc');
+  const [employerHit, setEmployerHit] = useState(null);
+  const [searchBlocked, setSearchBlocked] = useState(false);
 
   // Load YTD stats
   useEffect(() => {
@@ -156,9 +159,30 @@ export default function OcpfDataCenter() {
         });
         allResults = Object.values(map);
       }
+      // Still nothing? The text may be an employer, not a person. OCPF keeps those
+      // in a separate field, so a name search can never find them. Try it, and list
+      // the politicians who took that employer's money.
+      if (allResults.length === 0) {
+        const byEmployer = await searchContributions({ employer: searchText, pageSize: 200 });
+        const rows = byEmployer?.items || [];
+        const map = {};
+        rows.forEach(c => {
+          if (!c.recipientCpfId) return;
+          const key = c.recipientCpfId;
+          if (!map[key]) map[key] = { cpfId: c.recipientCpfId, name: c.recipient, office: '', district: '', party: '', receipts: 0, expenditures: 0 };
+          map[key].receipts += c.amountNum || 0;
+        });
+        allResults = Object.values(map).sort((a, b) => b.receipts - a.receipts);
+        setEmployerHit(rows.length ? { count: byEmployer?.summary?.count ?? rows.length, term: searchText } : null);
+      } else {
+        setEmployerHit(null);
+      }
       setSearchResults(allResults);
+      setSearchBlocked(allResults.length === 0 && ocpfUnavailable());
     } catch (err) {
       setSearchResults([]);
+      setEmployerHit(null);
+      setSearchBlocked(ocpfUnavailable());
     } finally {
       setSearching(false);
     }
@@ -479,7 +503,7 @@ export default function OcpfDataCenter() {
           <div style={{ position: 'relative', flex: 1 }}>
             <Search size={16} style={{ position: 'absolute', left: 12, top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
             <input type="text" className="search-input" style={{ paddingLeft: 36 }}
-              placeholder="Enter politician name (e.g. Healey, Minogue, Spilka...)"
+              placeholder="Politician or committee name (e.g. Healey, Minogue, Spilka)..."
               value={searchText} onChange={e => setSearchText(e.target.value)}
               onKeyDown={e => e.key === 'Enter' && handleSearch()} />
           </div>
@@ -496,7 +520,9 @@ export default function OcpfDataCenter() {
         {searchResults.length > 0 && !selectedPolitician && (
           <div style={{ marginTop: 16 }}>
             <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', marginBottom: 8 }}>
-              {searchResults.length} result(s) found — click to view contributions & expenditures:
+              {employerHit
+                ? `No politician by that name. "${employerHit.term}" matches an employer instead — ${employerHit.count} contributions, going to these ${searchResults.length} committees. Click one for its full record, or open By Employer for every donation.`
+                : `${searchResults.length} result(s) found — click to view contributions & expenditures:`}
             </p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
               {searchResults.map(leg => (
@@ -518,7 +544,17 @@ export default function OcpfDataCenter() {
           </div>
         )}
         {searchResults.length === 0 && searchText && !searching && !selectedPolitician && (
-          <p style={{ marginTop: 12, fontSize: '0.85rem', color: 'var(--text-muted)' }}>No politicians found matching "{searchText}".</p>
+          searchBlocked ? (
+            <p style={{ marginTop: 12, fontSize: '0.85rem', color: 'var(--accent-red)' }}>
+              OCPF did not answer — it rate-limits bursts of requests. This is not a result for "{searchText}".
+              Wait about a minute and search again.
+            </p>
+          ) : (
+            <p style={{ marginTop: 12, fontSize: '0.85rem', color: 'var(--text-muted)' }}>
+              Nothing matches "{searchText}" as a politician or as an employer. OCPF keeps contributor names,
+              employers and occupations in separate fields — try the By Employer tab for a company.
+            </p>
+          )
         )}
       </div>
 

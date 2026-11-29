@@ -861,6 +861,19 @@ function parseOcpfDate(str) {
   return new Date(str).getTime() || 0;
 }
 
+// OCPF rate-limits bursts of requests. Its 429 reply carries no CORS header, so in
+// a browser the failure arrives as a TypeError with no status attached — identical
+// to a network error. Every OCPF caller below catches and returns an empty array,
+// which renders as "no records found" and is a lie: we never got an answer. Record
+// the refusal here so callers can tell the two apart.
+let ocpfBlockedUntil = 0;
+const OCPF_COOLDOWN_MS = 60000;
+
+/** True when OCPF recently refused a request, so an empty result proves nothing. */
+export function ocpfUnavailable() {
+  return Date.now() < ocpfBlockedUntil;
+}
+
 async function ocpfQuery(endpoint, timeout = 20000) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeout);
@@ -870,10 +883,19 @@ async function ocpfQuery(endpoint, timeout = 20000) {
       signal: controller.signal,
     });
     clearTimeout(timer);
-    if (!response.ok) throw new Error(`OCPF API error ${response.status}`);
+    if (!response.ok) {
+      if (response.status === 429 || response.status >= 500) ocpfBlockedUntil = Date.now() + OCPF_COOLDOWN_MS;
+      throw new Error(`OCPF API error ${response.status}`);
+    }
+    // Deliberately not cleared on success: requests go out concurrently, so a sibling
+    // that happened to get through would otherwise erase a refusal recorded a moment
+    // earlier. The cooldown expires on its own.
     return response.json();
   } catch (err) {
     clearTimeout(timer);
+    // TypeError = network or CORS, which is what a rate-limited 429 looks like here.
+    // AbortError = our own timeout. Either way, no answer came back.
+    if (err.name === 'TypeError' || err.name === 'AbortError') ocpfBlockedUntil = Date.now() + OCPF_COOLDOWN_MS;
     throw err;
   }
 }

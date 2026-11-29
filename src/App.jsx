@@ -34,6 +34,7 @@ import {
   fetchDepartmentVendors, fetchDepartmentCategories, fetchDepartmentAppropriations,
   fetchDepartmentOverTime, fetchDepartmentPayments, fetchSpendingByCabinet,
   fetchLegislatorFinances, fetchPACFinances, searchContributions, searchExpenditures, fetchLastContribution,
+  ocpfUnavailable,
   crossReferenceVendorDonations, fetchCampaignFinanceTotals,
   MA_BUDGET_SUMMARY, AUDIT_FACTS,
   SPENDING_BY_DEPARTMENT, SPENDING_BY_VENDOR, SPENDING_OVER_TIME,
@@ -1228,6 +1229,9 @@ function FollowTheMoney() {
   // Last contribution date cache: cpfId → { date, amount, contributor }
   const [lastContribMap, setLastContribMap] = useState({});
   const [lastContribLoading, setLastContribLoading] = useState(false);
+  const [lastContribBlocked, setLastContribBlocked] = useState(false);
+  const lastContribRef = useRef({});
+  const checkedRef = useRef(new Set());
   const [dataYear, setDataYear] = useState('');
   const [pacYear, setPacYear] = useState(String(new Date().getFullYear()));
 
@@ -1261,38 +1265,68 @@ function FollowTheMoney() {
     });
   }, [legYear]);
 
-  // Batch-fetch last contribution dates for all legislators (throttled: 8 concurrent)
+  // Last-contribution dates cost one OCPF request per legislator, up to three, since
+  // fetchLastContribution widens its window on an empty year. The list runs to several
+  // hundred filers, so doing this on page load fired over a thousand requests, tripped
+  // OCPF's rate limit, and then poisoned every search in the session: a refused request
+  // comes back as an empty result and reads as "no records". So this runs only when the
+  // reader asks (refreshKey > 0), and stops the moment OCPF starts refusing.
   useEffect(() => {
-    if (legislators.length === 0) return;
-    setLastContribMap({});
+    if (legislators.length === 0 || refreshKey === 0) return;
     setLastContribLoading(true);
-    const sorted = [...legislators].sort((a, b) => b.receipts - a.receipts);
-    const BATCH = 8;
+    setLastContribBlocked(false);
+    // Resume rather than restart: keep what earlier attempts fetched and ask only
+    // for the legislators still missing, so a run cut short by the rate limit makes
+    // progress every time the reader presses Reload.
+    const todo = [...legislators]
+      .sort((a, b) => b.receipts - a.receipts)
+      .filter(l => !checkedRef.current.has(l.cpfId));
+    const BATCH = 3;
+    const PAUSE_MS = 400;
     let cancelled = false;
     (async () => {
-      for (let i = 0; i < sorted.length; i += BATCH) {
+      let blocked = false;
+      for (let i = 0; i < todo.length; i += BATCH) {
         if (cancelled) break;
-        const batch = sorted.slice(i, i + BATCH);
+        const batch = todo.slice(i, i + BATCH);
         const results = await Promise.allSettled(batch.map(l => fetchLastContribution(l.cpfId)));
         if (cancelled) break;
-        setLastContribMap(prev => {
-          const next = { ...prev };
-          results.forEach(r => {
-            if (r.status === 'fulfilled' && r.value.lastContribDate) {
-              next[r.value.cpfId] = {
-                date: r.value.lastContribDate,
-                amount: r.value.lastContribAmount,
-                contributor: r.value.lastContributor,
-              };
-            }
-          });
-          return next;
+        // fetchLastContribution returns the same empty shape whether a filer genuinely
+        // has no contributions or the request was refused, so only mark this batch as
+        // checked when OCPF was still answering. Otherwise a rate-limited batch would
+        // be skipped on the next attempt and its dates lost for good.
+        const refused = ocpfUnavailable();
+        const next = { ...lastContribRef.current };
+        results.forEach(r => {
+          if (r.status === 'fulfilled' && r.value.lastContribDate) {
+            next[r.value.cpfId] = {
+              date: r.value.lastContribDate,
+              amount: r.value.lastContribAmount,
+              contributor: r.value.lastContributor,
+            };
+          }
         });
+        lastContribRef.current = next;
+        setLastContribMap(next);
+        if (!refused) batch.forEach(l => checkedRef.current.add(l.cpfId));
+        if (refused) { blocked = true; break; }
+        if (i + BATCH < todo.length) await new Promise(r => setTimeout(r, PAUSE_MS));
       }
-      if (!cancelled) setLastContribLoading(false);
+      if (!cancelled) {
+        setLastContribBlocked(blocked);
+        setLastContribLoading(false);
+      }
     })();
     return () => { cancelled = true; };
   }, [legislators, refreshKey]);
+
+  // A different year or race type is a different set of filers, so drop what we have.
+  useEffect(() => {
+    lastContribRef.current = {};
+    checkedRef.current = new Set();
+    setLastContribMap({});
+    setLastContribBlocked(false);
+  }, [legYear]);
 
   // Search contributions — triggered by runSearch callback
   const runSearch = useCallback(() => {
@@ -1378,7 +1412,7 @@ function FollowTheMoney() {
 
       <div className="disclaimer">
         Campaign finance data from the Massachusetts Office of Campaign and Political Finance (OCPF) public API.
-        Cross-references show contributions from entities matching vendor names — correlation does not imply wrongdoing.
+        The employer search matches the employer each donor listed on their own filing — correlation does not imply wrongdoing.
         All data is publicly available under Massachusetts open records laws.
       </div>
 
@@ -1391,7 +1425,7 @@ function FollowTheMoney() {
           <Landmark size={14} style={{ verticalAlign: 'middle', marginRight: 4 }} /> Legislators
         </button>
         <button className={`filter-btn ${activeTab === 'crossref' ? 'active' : ''}`} onClick={() => setActiveTab('crossref')}>
-          <Network size={14} style={{ verticalAlign: 'middle', marginRight: 4 }} /> Cross-Reference
+          <Network size={14} style={{ verticalAlign: 'middle', marginRight: 4 }} /> By Employer
         </button>
         <button className={`filter-btn ${activeTab === 'search' ? 'active' : ''}`} onClick={() => setActiveTab('search')}>
           <Search size={14} style={{ verticalAlign: 'middle', marginRight: 4 }} /> Search
@@ -1599,8 +1633,15 @@ function FollowTheMoney() {
                       display: 'flex', alignItems: 'center', gap: 6,
                       opacity: lastContribLoading ? 0.6 : 1,
                     }}>
-                    {lastContribLoading ? '↻ Refreshing...' : '↻ Refresh'}
+                    {lastContribLoading ? '↻ Loading...' : refreshKey === 0 ? 'Load last contribution dates' : '↻ Reload'}
                   </button>
+                  <span style={{ fontSize: '0.72rem', color: lastContribBlocked ? 'var(--accent-red)' : 'var(--text-muted)', maxWidth: 300, lineHeight: 1.3 }}>
+                    {lastContribBlocked
+                      ? `OCPF started refusing requests and the run stopped with ${Object.keys(lastContribMap).length} dates loaded. Wait a minute and press Reload to carry on from there.`
+                      : refreshKey === 0
+                        ? `One OCPF request per legislator, ${legislators.length} of them — loaded only when you ask, so it cannot rate-limit your searches.`
+                        : `${Object.keys(lastContribMap).length} dates loaded${lastContribLoading ? '...' : '.'}`}
+                  </span>
                 </div>
               </div>
               <div className="data-table-wrapper">
@@ -1680,17 +1721,18 @@ function FollowTheMoney() {
               <div className="chart-card highlighted" style={{ marginBottom: 24 }}>
                 <h3 style={{ color: 'var(--accent-purple)' }}>
                   <Fingerprint size={18} style={{ verticalAlign: 'middle', marginRight: 8 }} />
-                  Vendor → Donor Cross-Reference
+                  Search by Employer — Who Gave, and to Whom
                 </h3>
                 <div className="chart-subtitle">
-                  Enter a state vendor name to see if anyone associated with that company donated to MA politicians.
-                  This searches OCPF contribution records matching the vendor name.
+                  Type an employer — a state vendor, a lobbying firm, a developer, any company — to see who listed it
+                  as their employer when they gave to a Massachusetts politician. This is the same Employer field
+                  OCPF offers on its own contribution search.
                 </div>
                 <div style={{ display: 'flex', gap: 12, marginTop: 16 }}>
                   <div style={{ flex: 1, position: 'relative' }}>
                     <Search size={16} style={{ position: 'absolute', left: 12, top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)', zIndex: 1 }} />
                     <input type="text" className="search-input"
-                      placeholder="Enter vendor name (e.g. Deloitte, Partners Healthcare, KPMG)..."
+                      placeholder="Enter an employer (e.g. Quarry Hills, Suffolk Construction, Deloitte)..."
                       value={crossRefVendor}
                       onChange={e => setCrossRefVendor(e.target.value)}
                       onKeyDown={e => e.key === 'Enter' && runCrossRef()} />
@@ -1747,7 +1789,9 @@ function FollowTheMoney() {
                   <h4 style={{ marginBottom: 4, color: 'var(--text-secondary)' }}>
                     {sorted.length > 0
                       ? `Found ${sorted.length} contribution(s) from employees of "${crossRefVendor}"`
-                      : `No contributions found from employees of "${crossRefVendor}"${crossRefYear !== 'all' ? ` for ${crossRefYear}` : ''}`}
+                      : ocpfUnavailable()
+                        ? `OCPF did not answer — it rate-limits bursts of requests. This is not a result for "${crossRefVendor}". Wait about a minute and try again.`
+                        : `No contributions found from employees of "${crossRefVendor}"${crossRefYear !== 'all' ? ` for ${crossRefYear}` : ''}`}
                   </h4>
                   {sorted.length > 0 && (
                     <p style={{ marginBottom: 12, fontSize: '0.8rem', color: 'var(--text-muted)' }}>
