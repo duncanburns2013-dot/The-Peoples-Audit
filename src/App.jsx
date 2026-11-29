@@ -33,7 +33,7 @@ import {
   fetchVendorByDepartment, fetchVendorByCategory, fetchVendorPayments,
   fetchDepartmentVendors, fetchDepartmentCategories, fetchDepartmentAppropriations,
   fetchDepartmentOverTime, fetchDepartmentPayments, fetchSpendingByCabinet,
-  fetchLegislatorFinances, fetchPACFinances, searchContributions, searchExpenditures, fetchLastContribution,
+  fetchLegislatorFinances, fetchPACFinances, searchContributions, searchExpenditures,
   ocpfUnavailable,
   crossReferenceVendorDonations, fetchCampaignFinanceTotals,
   MA_BUDGET_SUMMARY, AUDIT_FACTS,
@@ -1220,7 +1220,6 @@ function FollowTheMoney() {
   const [crossRefYear, setCrossRefYear] = useState('all');
   const [crossRefPage, setCrossRefPage] = useState(0);
   const [legSort, setLegSort] = useState({ col: 'lastContrib', dir: 'desc' });
-  const [refreshKey, setRefreshKey] = useState(0);
   const [legYear, setLegYear] = useState('auto');
   const contribRef = useRef(null);
   const CONTRIB_PAGE_SIZE = 100;
@@ -1228,10 +1227,7 @@ function FollowTheMoney() {
 
   // Last contribution date cache: cpfId → { date, amount, contributor }
   const [lastContribMap, setLastContribMap] = useState({});
-  const [lastContribLoading, setLastContribLoading] = useState(false);
-  const [lastContribBlocked, setLastContribBlocked] = useState(false);
-  const lastContribRef = useRef({});
-  const checkedRef = useRef(new Set());
+  const [lastContribFetchedAt, setLastContribFetchedAt] = useState(null);
   const [dataYear, setDataYear] = useState('');
   const [pacYear, setPacYear] = useState(String(new Date().getFullYear()));
 
@@ -1265,68 +1261,26 @@ function FollowTheMoney() {
     });
   }, [legYear]);
 
-  // Last-contribution dates cost one OCPF request per legislator, up to three, since
-  // fetchLastContribution widens its window on an empty year. The list runs to several
-  // hundred filers, so doing this on page load fired over a thousand requests, tripped
-  // OCPF's rate limit, and then poisoned every search in the session: a refused request
-  // comes back as an empty result and reads as "no records". So this runs only when the
-  // reader asks (refreshKey > 0), and stops the moment OCPF starts refusing.
+  // Last-contribution dates come from a nightly snapshot, not from OCPF directly.
+  // Fetching them per row cost one request per filer (up to three, since the window
+  // widens on an empty year) — over a thousand on page load. OCPF rate-limits that
+  // after about thirty, and because its 429 carries no CORS header the refusal
+  // reached the app as a bare TypeError that every caller swallowed into an empty
+  // array, so the rest of the session reported "no records found" for searches that
+  // had records. scripts/fetch-ocpf-last-contributions.mjs does the sweep nightly
+  // from CI instead, where there is no CORS and the job can afford to go slowly.
   useEffect(() => {
-    if (legislators.length === 0 || refreshKey === 0) return;
-    setLastContribLoading(true);
-    setLastContribBlocked(false);
-    // Resume rather than restart: keep what earlier attempts fetched and ask only
-    // for the legislators still missing, so a run cut short by the rate limit makes
-    // progress every time the reader presses Reload.
-    const todo = [...legislators]
-      .sort((a, b) => b.receipts - a.receipts)
-      .filter(l => !checkedRef.current.has(l.cpfId));
-    const BATCH = 3;
-    const PAUSE_MS = 400;
     let cancelled = false;
-    (async () => {
-      let blocked = false;
-      for (let i = 0; i < todo.length; i += BATCH) {
-        if (cancelled) break;
-        const batch = todo.slice(i, i + BATCH);
-        const results = await Promise.allSettled(batch.map(l => fetchLastContribution(l.cpfId)));
-        if (cancelled) break;
-        // fetchLastContribution returns the same empty shape whether a filer genuinely
-        // has no contributions or the request was refused, so only mark this batch as
-        // checked when OCPF was still answering. Otherwise a rate-limited batch would
-        // be skipped on the next attempt and its dates lost for good.
-        const refused = ocpfUnavailable();
-        const next = { ...lastContribRef.current };
-        results.forEach(r => {
-          if (r.status === 'fulfilled' && r.value.lastContribDate) {
-            next[r.value.cpfId] = {
-              date: r.value.lastContribDate,
-              amount: r.value.lastContribAmount,
-              contributor: r.value.lastContributor,
-            };
-          }
-        });
-        lastContribRef.current = next;
-        setLastContribMap(next);
-        if (!refused) batch.forEach(l => checkedRef.current.add(l.cpfId));
-        if (refused) { blocked = true; break; }
-        if (i + BATCH < todo.length) await new Promise(r => setTimeout(r, PAUSE_MS));
-      }
-      if (!cancelled) {
-        setLastContribBlocked(blocked);
-        setLastContribLoading(false);
-      }
-    })();
+    fetch(`${import.meta.env.BASE_URL}data/ma-ocpf-last-contributions.json`)
+      .then(r => (r.ok ? r.json() : null))
+      .then(d => {
+        if (cancelled || !d?.dates) return;
+        setLastContribMap(d.dates);
+        setLastContribFetchedAt(d.fetchedAt || null);
+      })
+      .catch(() => { /* column simply shows em dashes */ });
     return () => { cancelled = true; };
-  }, [legislators, refreshKey]);
-
-  // A different year or race type is a different set of filers, so drop what we have.
-  useEffect(() => {
-    lastContribRef.current = {};
-    checkedRef.current = new Set();
-    setLastContribMap({});
-    setLastContribBlocked(false);
-  }, [legYear]);
+  }, []);
 
   // Search contributions — triggered by runSearch callback
   const runSearch = useCallback(() => {
@@ -1624,23 +1578,10 @@ function FollowTheMoney() {
                       <option key={`${y}-m`} value={`${y}-municipal`}>{y} — Municipal</option>,
                     ])}
                   </select>
-                  <button onClick={() => setRefreshKey(k => k + 1)} disabled={lastContribLoading}
-                    style={{
-                      padding: '6px 14px', borderRadius: 6, border: '1px solid var(--border)',
-                      background: lastContribLoading ? 'var(--bg-card-hover)' : '#fff',
-                      cursor: lastContribLoading ? 'not-allowed' : 'pointer',
-                      fontSize: '0.8rem', fontWeight: 600, color: 'var(--accent-purple)',
-                      display: 'flex', alignItems: 'center', gap: 6,
-                      opacity: lastContribLoading ? 0.6 : 1,
-                    }}>
-                    {lastContribLoading ? '↻ Loading...' : refreshKey === 0 ? 'Load last contribution dates' : '↻ Reload'}
-                  </button>
-                  <span style={{ fontSize: '0.72rem', color: lastContribBlocked ? 'var(--accent-red)' : 'var(--text-muted)', maxWidth: 300, lineHeight: 1.3 }}>
-                    {lastContribBlocked
-                      ? `OCPF started refusing requests and the run stopped with ${Object.keys(lastContribMap).length} dates loaded. Wait a minute and press Reload to carry on from there.`
-                      : refreshKey === 0
-                        ? `One OCPF request per legislator, ${legislators.length} of them — loaded only when you ask, so it cannot rate-limit your searches.`
-                        : `${Object.keys(lastContribMap).length} dates loaded${lastContribLoading ? '...' : '.'}`}
+                  <span style={{ fontSize: '0.72rem', color: 'var(--text-muted)', maxWidth: 320, lineHeight: 1.3 }}>
+                    {lastContribFetchedAt
+                      ? `Last Contribution from a nightly OCPF snapshot taken ${new Date(lastContribFetchedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}, covering filers on the current depository list; a dash means not in that snapshot. Every other column is live.`
+                      : 'Last Contribution comes from a nightly OCPF snapshot. Every other column is live.'}
                   </span>
                 </div>
               </div>
@@ -1703,7 +1644,7 @@ function FollowTheMoney() {
                           <td style={{ fontSize: '0.8rem', whiteSpace: 'nowrap', color: lastContribMap[l.cpfId] ? 'var(--text-primary)' : 'var(--text-muted)' }}>
                             {lastContribMap[l.cpfId]
                               ? <span title={`${lastContribMap[l.cpfId].amount} from ${lastContribMap[l.cpfId].contributor}`}>{lastContribMap[l.cpfId].date}</span>
-                              : (lastContribLoading ? <span className="spinner" style={{ width: 12, height: 12, borderWidth: 2, display: 'inline-block', verticalAlign: 'middle' }} /> : '—')}
+                              : '—'}
                           </td>
                           <td><ChevronRight size={12} style={{ color: 'var(--accent-purple)' }} /></td>
                         </tr>

@@ -1,0 +1,51 @@
+name: Refresh OCPF Last Contributions
+
+on:
+  schedule:
+    # Daily at 07:00 UTC — before the Socrata jobs at 09:00/09:30 so the two
+    # sets of fetchers do not overlap. OCPF rate-limits by IP and this job
+    # makes several hundred requests, so it wants the runner to itself.
+    - cron: '0 7 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: 'fetch-ocpf-last-contributions'
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    # Paced at ~3 requests/second across 400+ filers, with backoff when OCPF
+    # pushes back. Normally finishes in well under ten minutes; the ceiling is
+    # here so a pathological backoff loop cannot run for six hours.
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+          fetch-depth: 1
+
+      - name: Setup Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run fetcher
+        run: node scripts/fetch-ocpf-last-contributions.mjs
+
+      - name: Show output (debug)
+        run: |
+          node -e "const d = JSON.parse(require('fs').readFileSync('public/data/ma-ocpf-last-contributions.json','utf8')); console.log('fetchedAt:', d.fetchedAt, 'year:', d.year, 'dates:', d.count, 'of', d.filerCount, 'preserved:', d.preservedFromCache); console.log('warnings:', (d.warnings||[]).length);"
+
+      - name: Rebuild data freshness index
+        run: node scripts/build-data-index.mjs
+
+      - name: Commit & push if changed
+        uses: ./.github/actions/commit-and-push-data
+        with:
+          paths: public/data/ma-ocpf-last-contributions.json public/data/_index.json
+          message: "chore(data): refresh OCPF last-contribution dates [skip ci]"
