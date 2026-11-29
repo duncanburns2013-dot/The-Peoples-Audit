@@ -1,0 +1,5268 @@
+{
+  "fetchedAt": "2026-11-29T21:53:00.896Z",
+  "years": [
+    "2026",
+    "2025",
+    "2024",
+    "2023",
+    "2022",
+    "2021",
+    "2020",
+    "2019",
+    "2018",
+    "2017",
+    "2016"
+  ],
+  "filerCount": 2513,
+  "count": 1049,
+  "monthsSearched": 24,
+  "preservedFromCache": false,
+  "warnings": [],
+  "dates": {
+    "10176": {
+      "date": "11/23/2026",
+      "amount": "$500.00",
+      "contributor": "SEIU Mass State Council"
+    },
+    "10250": {
+      "date": "1/15/2026",
+      "amount": "$500.00",
+      "contributor": "Leach, Kevin"
+    },
+    "10320": {
+      "date": "5/21/2026",
+      "amount": "$309.27",
+      "contributor": "Morrissey, Michael"
+    },
+    "10328": {
+      "date": "11/9/2026",
+      "amount": "$250.00",
+      "contributor": "Ironworkers Union Local 7 Pol Action Comm"
+    },
+    "10595": {
+      "date": "10/15/2026",
+      "amount": "$5.00",
+      "contributor": "Hines, Anthony"
+    },
+    "10608": {
+      "date": "11/6/2026",
+      "amount": "$250.00",
+      "contributor": "Brendemuehl, Steven"
+    },
+    "10609": {
+      "date": "10/31/2025",
+      "amount": "$5.00",
+      "contributor": "Stoodley Gibson, Sheila"
+    },
+    "10633": {
+      "date": "11/25/2026",
+      "amount": "$100.00",
+      "contributor": "Novak, Lawrence"
+    },
+    "10866": {
+      "date": "11/23/2026",
+      "amount": "$50.00",
+      "contributor": "Allen, David"
+    },
+    "10911": {
+      "date": "10/17/2025",
+      "amount": "$112,871.57",
+      "contributor": "Garrison, Althea"
+    },
+    "11029": {
+      "date": "1/16/2025",
+      "amount": "$15,840.20",
+      "contributor": "Coleman, William S."
+    },
+    "11071": {
+      "date": "6/29/2026",
+      "amount": "$250.00",
+      "contributor": "Loukas, Ronald"
+    },
+    "11102": {
+      "date": "3/27/2026",
+      "amount": "$2,500.00",
+      "contributor": "Country Bank"
+    },
+    "11119": {
+      "date": "9/9/2026",
+      "amount": "$75.00",
+      "contributor": "Roy, James"
+    },
+    "11448": {
+      "date": "10/30/2026",
+      "amount": "$422.27",
+      "contributor": "Marc Pacheco Committee"
+    },
+    "11519": {
+      "date": "3/5/2026",
+      "amount": "$200.00",
+      "contributor": "Brockton Fire Fighters People's Committee"
+    },
+    "11651": {
+      "date": "11/24/2026",
+      "amount": "$250.00",
+      "contributor": "Aronson, Leonard J."
+    },
+    "11677": {
+      "date": "5/5/2026",
+      "amount": "$53.11",
+      "contributor": "Hedlund, Robert"
+    },
+    "11698": {
+      "date": "8/5/2026",
+      "amount": "$500.00",
+      "contributor": "Akey, Steven"
+    },
+    "11859": {
+      "date": "8/27/2026",
+      "amount": "$1,000.00",
+      "contributor": "Cruz, Justin"
+    },
+    "11916": {
+      "date": "11/3/2026",
+      "amount": "$250.00",
+      "contributor": "Bjorlie, John"
+    },
+    "12008": {
+      "date": "5/20/2026",
+      "amount": "$500.00",
+      "contributor": "Weekes-best, Condase"
+    },
+    "12122": {
+      "date": "11/17/2026",
+      "amount": "$1,000.00",
+      "contributor": "Boch, Ernest"
+    },
+    "12171": {
+      "date": "8/17/2026",
+      "amount": "$250.00",
+      "contributor": "Amorello, Matthew"
+    },
+    "12242": {
+      "date": "8/4/2026",
+      "amount": "$500.00",
+      "contributor": "NAGE"
+    },
+    "12247": {
+      "date": "11/23/2026",
+      "amount": "$150.00",
+      "contributor": "Gizelis, George"
+    },
+    "12314": {
+      "date": "10/16/2026",
+      "amount": "$250.00",
+      "contributor": "Plymouth County Democratic League Political Action Committee"
+    },
+    "12372": {
+      "date": "9/29/2026",
+      "amount": "$150.00",
+      "contributor": "Holmes, Gary"
+    },
+    "12534": {
+      "date": "11/5/2026",
+      "amount": "$0.84",
+      "contributor": "Bank of America"
+    },
+    "12538": {
+      "date": "8/28/2026",
+      "amount": "$51.79",
+      "contributor": "Iannuccillo, M. Paul"
+    },
+    "12557": {
+      "date": "4/14/2025",
+      "amount": "$340.94",
+      "contributor": "Staples"
+    },
+    "12563": {
+      "date": "9/16/2026",
+      "amount": "$12.00",
+      "contributor": "Bank of America"
+    },
+    "12576": {
+      "date": "7/10/2026",
+      "amount": "$1.00",
+      "contributor": "KASHUK, GERALD"
+    },
+    "12582": {
+      "date": "9/25/2025",
+      "amount": "$100.00",
+      "contributor": "McDonald, Bernard"
+    },
+    "12600": {
+      "date": "11/21/2026",
+      "amount": "$15.00",
+      "contributor": "Golden, Thomas"
+    },
+    "12643": {
+      "date": "1/3/2025",
+      "amount": "$7,673.60",
+      "contributor": "Howe, Richard P."
+    },
+    "12650": {
+      "date": "9/30/2026",
+      "amount": "$100.00",
+      "contributor": "Atkins, Casey"
+    },
+    "12715": {
+      "date": "11/22/2025",
+      "amount": "$30.30",
+      "contributor": "Gross, Theodore"
+    },
+    "12719": {
+      "date": "8/28/2026",
+      "amount": "$900.00",
+      "contributor": "Barber Committee, Christine"
+    },
+    "12730": {
+      "date": "12/31/2025",
+      "amount": "$0.97",
+      "contributor": "adams community bank"
+    },
+    "12735": {
+      "date": "8/24/2026",
+      "amount": "$100.00",
+      "contributor": "Bader-Martin, Anne"
+    },
+    "12877": {
+      "date": "3/4/2026",
+      "amount": "$500.00",
+      "contributor": "Ironworkers Union Local 7 Pol Action Comm"
+    },
+    "12889": {
+      "date": "11/27/2026",
+      "amount": "$100.00",
+      "contributor": "Anderson, Roy"
+    },
+    "12894": {
+      "date": "11/2/2026",
+      "amount": "$250.00",
+      "contributor": "Bolduc, Robert"
+    },
+    "12909": {
+      "date": "10/29/2026",
+      "amount": "$250.00",
+      "contributor": "Springfield Police Supervisors Association"
+    },
+    "12942": {
+      "date": "11/7/2025",
+      "amount": "$200.00",
+      "contributor": "Ali, Mehmed"
+    },
+    "12978": {
+      "date": "11/14/2026",
+      "amount": "$1,000.00",
+      "contributor": "Abele, Emma"
+    },
+    "13045": {
+      "date": "11/25/2026",
+      "amount": "$6.00",
+      "contributor": "Callahan, William"
+    },
+    "13052": {
+      "date": "1/6/2026",
+      "amount": "$500.00",
+      "contributor": "Brockton Fire Fighters People's Committee"
+    },
+    "13110": {
+      "date": "10/26/2026",
+      "amount": "$50.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "13173": {
+      "date": "8/25/2025",
+      "amount": "$12,500.00",
+      "contributor": "Boston Arts Academy Foundation"
+    },
+    "13179": {
+      "date": "12/17/2024",
+      "amount": "$15.00",
+      "contributor": "Santander"
+    },
+    "13187": {
+      "date": "9/29/2026",
+      "amount": "$200.00",
+      "contributor": "Finneran, Thomas"
+    },
+    "13194": {
+      "date": "11/13/2026",
+      "amount": "$250.00",
+      "contributor": "Kerrigan, Dennis"
+    },
+    "13203": {
+      "date": "11/5/2025",
+      "amount": "$20.00",
+      "contributor": "Hodgson, Thomas"
+    },
+    "13237": {
+      "date": "3/10/2025",
+      "amount": "$100.00",
+      "contributor": "Tom Stanley Committee"
+    },
+    "13239": {
+      "date": "11/4/2026",
+      "amount": "$1,000.00",
+      "contributor": "Berk, Samuel"
+    },
+    "13256": {
+      "date": "2/25/2026",
+      "amount": "$3,000.00",
+      "contributor": "Leader Bank"
+    },
+    "13269": {
+      "date": "5/5/2026",
+      "amount": "$250.00",
+      "contributor": "Gates, Jr., Ernest"
+    },
+    "13283": {
+      "date": "10/30/2026",
+      "amount": "$100.00",
+      "contributor": "Obrien, James"
+    },
+    "13284": {
+      "date": "11/17/2026",
+      "amount": "$500.00",
+      "contributor": "Massachusetts Brick Layers People's Committee"
+    },
+    "13286": {
+      "date": "11/7/2025",
+      "amount": "$250.00",
+      "contributor": "Bricklayers and Allied Craftsmen"
+    },
+    "13294": {
+      "date": "6/8/2026",
+      "amount": "$200.00",
+      "contributor": "Kennedy, William F."
+    },
+    "13312": {
+      "date": "3/28/2025",
+      "amount": "$3,096.11",
+      "contributor": "Gardner, Virginia"
+    },
+    "13324": {
+      "date": "12/26/2025",
+      "amount": "$250.00",
+      "contributor": "Greene, John"
+    },
+    "13431": {
+      "date": "10/30/2026",
+      "amount": "$250.00",
+      "contributor": "Massachusetts Credit Union League Political Action Committee"
+    },
+    "13510": {
+      "date": "11/19/2026",
+      "amount": "$200.00",
+      "contributor": "Barsom, Valerie"
+    },
+    "13560": {
+      "date": "1/23/2025",
+      "amount": "$900.00",
+      "contributor": "Carrigan, James"
+    },
+    "13578": {
+      "date": "11/25/2026",
+      "amount": "$50.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "13596": {
+      "date": "4/1/2025",
+      "amount": "$878.74",
+      "contributor": "Riordan, John"
+    },
+    "13597": {
+      "date": "11/16/2026",
+      "amount": "$200.00",
+      "contributor": "Aluia, Jason"
+    },
+    "13624": {
+      "date": "9/11/2025",
+      "amount": "$2.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "13627": {
+      "date": "10/31/2026",
+      "amount": "$1.71",
+      "contributor": "Somerset Federal Credit Union"
+    },
+    "13645": {
+      "date": "10/9/2026",
+      "amount": "$100.00",
+      "contributor": "Reynolds, Annette"
+    },
+    "13651": {
+      "date": "10/30/2026",
+      "amount": "$20.00",
+      "contributor": "ALIBRANDI, CHARLES L"
+    },
+    "13663": {
+      "date": "11/28/2026",
+      "amount": "$200.00",
+      "contributor": "Snow, Elaine"
+    },
+    "13681": {
+      "date": "10/20/2026",
+      "amount": "$25.00",
+      "contributor": "Busch, Amy"
+    },
+    "13724": {
+      "date": "10/15/2026",
+      "amount": "$100.00",
+      "contributor": "Foley, James"
+    },
+    "13736": {
+      "date": "10/28/2026",
+      "amount": "$100.00",
+      "contributor": "Falzone, Christine"
+    },
+    "13758": {
+      "date": "11/25/2026",
+      "amount": "$1,000.00",
+      "contributor": "Arcidi, Philip"
+    },
+    "13783": {
+      "date": "7/29/2026",
+      "amount": "$250.00",
+      "contributor": "Ahern, Thomas"
+    },
+    "13808": {
+      "date": "10/27/2026",
+      "amount": "$100.00",
+      "contributor": "Bethony, Theresa"
+    },
+    "13811": {
+      "date": "11/25/2026",
+      "amount": "$500.00",
+      "contributor": "Ironworkers Union Local 7 Pol Action Comm"
+    },
+    "13828": {
+      "date": "1/21/2026",
+      "amount": "$500.00",
+      "contributor": "Lantigua, William"
+    },
+    "13843": {
+      "date": "5/21/2026",
+      "amount": "$1,422.67",
+      "contributor": "The McDermott Committee"
+    },
+    "13858": {
+      "date": "11/18/2026",
+      "amount": "$250.00",
+      "contributor": "Albano, Michael"
+    },
+    "13863": {
+      "date": "1/20/2026",
+      "amount": "$415.86",
+      "contributor": "Comcast"
+    },
+    "13873": {
+      "date": "2/18/2025",
+      "amount": "$13,970.66",
+      "contributor": "Collamore, Bob"
+    },
+    "13899": {
+      "date": "11/23/2026",
+      "amount": "$25.00",
+      "contributor": "Abromowicz, Richard"
+    },
+    "13916": {
+      "date": "11/19/2026",
+      "amount": "$200.00",
+      "contributor": "Baldiga, Joseph H"
+    },
+    "13923": {
+      "date": "9/15/2026",
+      "amount": "$25,000.00",
+      "contributor": "Manning Martin, Anne M"
+    },
+    "13936": {
+      "date": "11/7/2026",
+      "amount": "$25.00",
+      "contributor": "Klayman, Naomi"
+    },
+    "13946": {
+      "date": "11/25/2026",
+      "amount": "$100.00",
+      "contributor": "Ahern, Charles"
+    },
+    "13951": {
+      "date": "11/4/2026",
+      "amount": "$200.00",
+      "contributor": "Tocci, Lynda"
+    },
+    "13953": {
+      "date": "11/10/2025",
+      "amount": "$50.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "14018": {
+      "date": "11/8/2025",
+      "amount": "$77.98",
+      "contributor": "Uhaul"
+    },
+    "14168": {
+      "date": "10/13/2026",
+      "amount": "$100.00",
+      "contributor": "Dolan, James"
+    },
+    "14179": {
+      "date": "4/27/2026",
+      "amount": "$48,510.00",
+      "contributor": "Curran, Sean"
+    },
+    "14188": {
+      "date": "11/24/2026",
+      "amount": "$500.00",
+      "contributor": "CHASE, Karen"
+    },
+    "14208": {
+      "date": "2/11/2025",
+      "amount": "$0.02",
+      "contributor": "Seamen's Bank"
+    },
+    "14232": {
+      "date": "10/28/2026",
+      "amount": "$50.00",
+      "contributor": "O'Neill, Brendan"
+    },
+    "14233": {
+      "date": "4/10/2026",
+      "amount": "$500.00",
+      "contributor": "Morrison, Susan"
+    },
+    "14248": {
+      "date": "11/13/2025",
+      "amount": "$25.00",
+      "contributor": "Eagle, Robert"
+    },
+    "14258": {
+      "date": "9/3/2026",
+      "amount": "$500.00",
+      "contributor": "1199 SEIU MA PAC"
+    },
+    "14265": {
+      "date": "4/10/2026",
+      "amount": "$1,000.00",
+      "contributor": "Hurvitz, Karen"
+    },
+    "14371": {
+      "date": "11/5/2025",
+      "amount": "$500.00",
+      "contributor": "Cutler, Douglas"
+    },
+    "14382": {
+      "date": "12/16/2025",
+      "amount": "$42,351.76",
+      "contributor": "Ready, Joseph"
+    },
+    "14385": {
+      "date": "11/25/2026",
+      "amount": "$250.00",
+      "contributor": "Beck, Henry"
+    },
+    "14391": {
+      "date": "11/25/2026",
+      "amount": "$200.00",
+      "contributor": "brennan, john"
+    },
+    "14392": {
+      "date": "5/18/2026",
+      "amount": "$50.00",
+      "contributor": "Gardella, Edward"
+    },
+    "14410": {
+      "date": "4/14/2025",
+      "amount": "$58.44",
+      "contributor": "Minute Man Press"
+    },
+    "14418": {
+      "date": "5/13/2026",
+      "amount": "$100.00",
+      "contributor": "Ananian, Joseph"
+    },
+    "14444": {
+      "date": "9/30/2026",
+      "amount": "$100.00",
+      "contributor": "Erika Uyterhoeven Committee"
+    },
+    "14454": {
+      "date": "11/4/2026",
+      "amount": "$15.00",
+      "contributor": "Boogdanian, Delorez"
+    },
+    "14464": {
+      "date": "12/20/2024",
+      "amount": "$100.00",
+      "contributor": "Committee To Elect Jon Zlotnik"
+    },
+    "14468": {
+      "date": "9/21/2026",
+      "amount": "$50.00",
+      "contributor": "Virgilio, Ernest"
+    },
+    "14482": {
+      "date": "4/17/2026",
+      "amount": "$7,000.00",
+      "contributor": "Sutter, C. Samuel"
+    },
+    "14518": {
+      "date": "7/1/2026",
+      "amount": "$250.00",
+      "contributor": "Utility Workers Union of America Local 369"
+    },
+    "14521": {
+      "date": "10/22/2026",
+      "amount": "$500.00",
+      "contributor": "Winslow, Stephen"
+    },
+    "14532": {
+      "date": "11/25/2026",
+      "amount": "$200.00",
+      "contributor": "Ash, Jay"
+    },
+    "14543": {
+      "date": "11/18/2026",
+      "amount": "$250.00",
+      "contributor": "Seiu Local 888"
+    },
+    "14589": {
+      "date": "12/12/2025",
+      "amount": "$100.00",
+      "contributor": "Melo, Jaime"
+    },
+    "14593": {
+      "date": "8/26/2025",
+      "amount": "$704.31",
+      "contributor": "Bank of America"
+    },
+    "14665": {
+      "date": "1/15/2026",
+      "amount": "$500.00",
+      "contributor": "Fay, Nicholas"
+    },
+    "14667": {
+      "date": "11/20/2025",
+      "amount": "$3,033.54",
+      "contributor": "Palmieri, Philip P."
+    },
+    "14668": {
+      "date": "10/7/2026",
+      "amount": "$150.00",
+      "contributor": "Athy, Anthony"
+    },
+    "14680": {
+      "date": "10/31/2026",
+      "amount": "$2.55",
+      "contributor": "Dedham Savings"
+    },
+    "14681": {
+      "date": "10/8/2026",
+      "amount": "$250.00",
+      "contributor": "AFT Massachusetts PAC"
+    },
+    "14687": {
+      "date": "11/18/2026",
+      "amount": "$150.00",
+      "contributor": "Abdulky, Obaida"
+    },
+    "14713": {
+      "date": "10/9/2026",
+      "amount": "$25.00",
+      "contributor": "Citizens Bank"
+    },
+    "14738": {
+      "date": "9/28/2026",
+      "amount": "$250.00",
+      "contributor": "Cape Cod Women's Republican Club"
+    },
+    "14743": {
+      "date": "9/2/2026",
+      "amount": "$15.00",
+      "contributor": "Refunded Merchant Provider Fees"
+    },
+    "14757": {
+      "date": "10/20/2025",
+      "amount": "$500.00",
+      "contributor": "1199 SEIU - MA PAC"
+    },
+    "14763": {
+      "date": "7/6/2026",
+      "amount": "$200.00",
+      "contributor": "Glodis, Guy"
+    },
+    "14770": {
+      "date": "10/30/2026",
+      "amount": "$200.00",
+      "contributor": "Arbelli, Lisette"
+    },
+    "14771": {
+      "date": "9/10/2026",
+      "amount": "$1,000.00",
+      "contributor": "Sheehan, Daniel J."
+    },
+    "14776": {
+      "date": "10/30/2026",
+      "amount": "$100.00",
+      "contributor": "Burgh, Richard"
+    },
+    "14789": {
+      "date": "10/30/2026",
+      "amount": "$0.36",
+      "contributor": "Bristol County Savings Bank"
+    },
+    "14796": {
+      "date": "9/4/2026",
+      "amount": "$250.00",
+      "contributor": "American Federation of Teachers MA PAC"
+    },
+    "14807": {
+      "date": "12/26/2024",
+      "amount": "$500.00",
+      "contributor": "MA & No. New England Laborers' District Council"
+    },
+    "14814": {
+      "date": "10/16/2026",
+      "amount": "$100.00",
+      "contributor": "Aherne, Sean"
+    },
+    "14821": {
+      "date": "2/28/2025",
+      "amount": "$2,500.00",
+      "contributor": "Vecchi, Scott M."
+    },
+    "14822": {
+      "date": "9/28/2026",
+      "amount": "$500.00",
+      "contributor": "Boston Teachers Union PAC"
+    },
+    "14831": {
+      "date": "10/27/2026",
+      "amount": "$1,000.00",
+      "contributor": "Neill, Virgina"
+    },
+    "14854": {
+      "date": "6/22/2026",
+      "amount": "$150.00",
+      "contributor": "Alan Slvia CTE"
+    },
+    "14860": {
+      "date": "8/6/2025",
+      "amount": "$8,934.10",
+      "contributor": "Owens, Roy"
+    },
+    "14876": {
+      "date": "9/23/2026",
+      "amount": "$250.00",
+      "contributor": "Sullivan, Daniel"
+    },
+    "14886": {
+      "date": "7/14/2026",
+      "amount": "$1,150.00",
+      "contributor": "Dixon, Vincent Lawrence"
+    },
+    "14902": {
+      "date": "10/15/2026",
+      "amount": "$100.00",
+      "contributor": "Anthony Domenic Gulluni Committee"
+    },
+    "14907": {
+      "date": "2/28/2025",
+      "amount": "$1,000.00",
+      "contributor": "Washer, Clifford"
+    },
+    "14926": {
+      "date": "7/20/2026",
+      "amount": "$200.00",
+      "contributor": "Ufcw Union Local1459"
+    },
+    "14934": {
+      "date": "11/19/2026",
+      "amount": "$52.40",
+      "contributor": "Machado, Kathleen"
+    },
+    "14957": {
+      "date": "10/23/2026",
+      "amount": "$250.00",
+      "contributor": "Ironworkers Union Local 7 Pol Action Comm"
+    },
+    "14975": {
+      "date": "10/30/2026",
+      "amount": "$500.00",
+      "contributor": "Beer Distributors' PAC"
+    },
+    "15005": {
+      "date": "3/6/2025",
+      "amount": "$398.59",
+      "contributor": "Wedegartner, Roxann D."
+    },
+    "15006": {
+      "date": "7/17/2026",
+      "amount": "$350.00",
+      "contributor": "Alba, Chloe"
+    },
+    "15011": {
+      "date": "11/9/2026",
+      "amount": "$35.00",
+      "contributor": "Christo, Dennis"
+    },
+    "15018": {
+      "date": "11/3/2025",
+      "amount": "$100.00",
+      "contributor": "Lungo, Deborah"
+    },
+    "15019": {
+      "date": "12/23/2025",
+      "amount": "$1,000.00",
+      "contributor": "Aufiero, Robert"
+    },
+    "15021": {
+      "date": "11/10/2026",
+      "amount": "$50.00",
+      "contributor": "Ward, Steven"
+    },
+    "15025": {
+      "date": "11/2/2026",
+      "amount": "$500.00",
+      "contributor": "Augusta, Julene"
+    },
+    "15031": {
+      "date": "11/23/2026",
+      "amount": "$100.00",
+      "contributor": "Baldwin, Mary"
+    },
+    "15051": {
+      "date": "9/23/2026",
+      "amount": "$500.00",
+      "contributor": "1199 SEIU MA PAC"
+    },
+    "15055": {
+      "date": "2/10/2025",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "15057": {
+      "date": "11/28/2025",
+      "amount": "$0.02",
+      "contributor": "Needham Bank"
+    },
+    "15059": {
+      "date": "10/27/2026",
+      "amount": "$250.00",
+      "contributor": "Harris, Michael"
+    },
+    "15060": {
+      "date": "11/14/2026",
+      "amount": "$100.00",
+      "contributor": "Comm. to Elect Brian Golden"
+    },
+    "15063": {
+      "date": "9/29/2026",
+      "amount": "$50.00",
+      "contributor": "Maguire, Kevin"
+    },
+    "15071": {
+      "date": "11/13/2025",
+      "amount": "$37.18",
+      "contributor": "CIOmmo, Mark"
+    },
+    "15082": {
+      "date": "6/25/2026",
+      "amount": "$49,328.21",
+      "contributor": "Allen, Timothy"
+    },
+    "15084": {
+      "date": "11/12/2026",
+      "amount": "$100.00",
+      "contributor": "Tobasky, Evan"
+    },
+    "15092": {
+      "date": "9/12/2025",
+      "amount": "$200.00",
+      "contributor": "Creegan, Leo"
+    },
+    "15093": {
+      "date": "5/7/2025",
+      "amount": "$2,591.53",
+      "contributor": "Schmid, Paul A."
+    },
+    "15107": {
+      "date": "10/26/2026",
+      "amount": "$500.00",
+      "contributor": "Adams, William"
+    },
+    "15109": {
+      "date": "9/11/2026",
+      "amount": "$250.00",
+      "contributor": "Boozang, Steven"
+    },
+    "15123": {
+      "date": "11/24/2026",
+      "amount": "$200.00",
+      "contributor": "Chapman, Christopher"
+    },
+    "15128": {
+      "date": "11/11/2026",
+      "amount": "$250.00",
+      "contributor": "Springfield Police Supervisors Association"
+    },
+    "15129": {
+      "date": "10/30/2026",
+      "amount": "$250.00",
+      "contributor": "Colaccino, Frank"
+    },
+    "15142": {
+      "date": "9/24/2026",
+      "amount": "$250.00",
+      "contributor": "Burr, Barbara"
+    },
+    "15158": {
+      "date": "9/28/2026",
+      "amount": "$1,000.00",
+      "contributor": "Evans, Monty"
+    },
+    "15168": {
+      "date": "6/3/2025",
+      "amount": "$1,900.00",
+      "contributor": "Boag, George"
+    },
+    "15174": {
+      "date": "10/29/2026",
+      "amount": "$200.00",
+      "contributor": "Joyce, Timothy"
+    },
+    "15177": {
+      "date": "10/21/2026",
+      "amount": "$100.00",
+      "contributor": "Alice Hanlon Peisch Committee"
+    },
+    "15179": {
+      "date": "9/3/2026",
+      "amount": "$52.05",
+      "contributor": "Freeley, James"
+    },
+    "15223": {
+      "date": "8/27/2026",
+      "amount": "$500.00",
+      "contributor": "Livie, Patricia"
+    },
+    "15236": {
+      "date": "10/30/2026",
+      "amount": "$250.00",
+      "contributor": "Boston Carmen's Union PAC"
+    },
+    "15262": {
+      "date": "11/19/2025",
+      "amount": "$50.00",
+      "contributor": "Ford, Christopher"
+    },
+    "15268": {
+      "date": "11/10/2026",
+      "amount": "$5.00",
+      "contributor": "Kneeland Keegan, Deborah"
+    },
+    "15277": {
+      "date": "10/27/2026",
+      "amount": "$25.00",
+      "contributor": "Angelini, Vincenza"
+    },
+    "15280": {
+      "date": "8/7/2026",
+      "amount": "$1,000.00",
+      "contributor": "Li, Feng"
+    },
+    "15295": {
+      "date": "10/30/2026",
+      "amount": "$3.65",
+      "contributor": "Bristol County Savings Bank"
+    },
+    "15297": {
+      "date": "10/7/2026",
+      "amount": "$100.00",
+      "contributor": "Lennon, Scott"
+    },
+    "15300": {
+      "date": "4/6/2026",
+      "amount": "$300.00",
+      "contributor": "Durkee, Sean"
+    },
+    "15308": {
+      "date": "10/7/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "15312": {
+      "date": "1/5/2026",
+      "amount": "$24,877.17",
+      "contributor": "Citizens Bank"
+    },
+    "15315": {
+      "date": "10/28/2026",
+      "amount": "$50.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "15319": {
+      "date": "10/10/2026",
+      "amount": "$200.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "15320": {
+      "date": "11/5/2025",
+      "amount": "$50.00",
+      "contributor": "Burgess, David"
+    },
+    "15329": {
+      "date": "10/28/2026",
+      "amount": "$50.00",
+      "contributor": "McCullough, Marcus"
+    },
+    "15333": {
+      "date": "10/14/2026",
+      "amount": "$500.00",
+      "contributor": "Oloughlin, Carol"
+    },
+    "15357": {
+      "date": "7/30/2026",
+      "amount": "$100.00",
+      "contributor": "Baryza, Mary Jo"
+    },
+    "15361": {
+      "date": "3/20/2026",
+      "amount": "$500.00",
+      "contributor": "Russell, George J."
+    },
+    "15376": {
+      "date": "9/22/2026",
+      "amount": "$1,000.00",
+      "contributor": "Hubinger, Evan"
+    },
+    "15392": {
+      "date": "1/29/2025",
+      "amount": "$100.00",
+      "contributor": "Ames, Mark"
+    },
+    "15395": {
+      "date": "5/16/2025",
+      "amount": "$100.00",
+      "contributor": "Streeter Committee"
+    },
+    "15409": {
+      "date": "12/10/2025",
+      "amount": "$106.00",
+      "contributor": "Osinubi, Emily"
+    },
+    "15421": {
+      "date": "1/2/2025",
+      "amount": "$100.00",
+      "contributor": "DiPietrantonio, Donato"
+    },
+    "15422": {
+      "date": "6/5/2025",
+      "amount": "$100.00",
+      "contributor": "Mirra, Leonard"
+    },
+    "15423": {
+      "date": "2/27/2026",
+      "amount": "$100.00",
+      "contributor": "Merrill, Robert"
+    },
+    "15429": {
+      "date": "11/3/2026",
+      "amount": "$10.00",
+      "contributor": "Daly O'Brien, Mary Ellen"
+    },
+    "15431": {
+      "date": "12/23/2025",
+      "amount": "$291.00",
+      "contributor": "McGrath, John Jr."
+    },
+    "15432": {
+      "date": "11/5/2026",
+      "amount": "$100.00",
+      "contributor": "Casella, Lisa"
+    },
+    "15444": {
+      "date": "4/6/2026",
+      "amount": "$100.00",
+      "contributor": "CTE Aaron Michlewitz"
+    },
+    "15463": {
+      "date": "5/8/2026",
+      "amount": "$100.00",
+      "contributor": "Clark, Pamela"
+    },
+    "15465": {
+      "date": "11/2/2026",
+      "amount": "$50.00",
+      "contributor": "Abdulla, Frederick"
+    },
+    "15466": {
+      "date": "9/30/2026",
+      "amount": "$200.00",
+      "contributor": "Davis, John"
+    },
+    "15470": {
+      "date": "10/26/2026",
+      "amount": "$10.00",
+      "contributor": "Connolly, Michael"
+    },
+    "15472": {
+      "date": "8/21/2026",
+      "amount": "$100.00",
+      "contributor": "CTE Fenton, Mike"
+    },
+    "15483": {
+      "date": "10/20/2026",
+      "amount": "$250.00",
+      "contributor": "Kondratiuk, Leonid"
+    },
+    "15488": {
+      "date": "4/9/2026",
+      "amount": "$500.00",
+      "contributor": "MA Correction Officers Federated Union PAC M.C.O.F.U PAC"
+    },
+    "15490": {
+      "date": "11/23/2026",
+      "amount": "$200.00",
+      "contributor": "Ash, Jay"
+    },
+    "15491": {
+      "date": "10/22/2025",
+      "amount": "$50.00",
+      "contributor": "Macdonald, Linda"
+    },
+    "15498": {
+      "date": "10/21/2026",
+      "amount": "$19.54",
+      "contributor": "Staples"
+    },
+    "15519": {
+      "date": "10/27/2026",
+      "amount": "$104.48",
+      "contributor": "Dieckmann, John"
+    },
+    "15530": {
+      "date": "12/31/2024",
+      "amount": "$8,000.00",
+      "contributor": "Palmer, Stephen"
+    },
+    "15544": {
+      "date": "10/22/2026",
+      "amount": "$500.00",
+      "contributor": "Boston Teachers Union PAC"
+    },
+    "15554": {
+      "date": "11/10/2026",
+      "amount": "$500.00",
+      "contributor": "Boston Teachers Union Pac"
+    },
+    "15563": {
+      "date": "10/28/2026",
+      "amount": "$200.00",
+      "contributor": "Chen, Harvey"
+    },
+    "15577": {
+      "date": "8/25/2026",
+      "amount": "$500.00",
+      "contributor": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee"
+    },
+    "15581": {
+      "date": "10/31/2026",
+      "amount": "$1,000.00",
+      "contributor": "Sheehan, Margaret"
+    },
+    "15589": {
+      "date": "11/13/2026",
+      "amount": "$500.00",
+      "contributor": "Raccuglia, Paul"
+    },
+    "15595": {
+      "date": "10/28/2025",
+      "amount": "$28.78",
+      "contributor": "Bank of America"
+    },
+    "15604": {
+      "date": "11/6/2026",
+      "amount": "$30.00",
+      "contributor": "Lamour, Nekita"
+    },
+    "15613": {
+      "date": "12/22/2025",
+      "amount": "$200.00",
+      "contributor": "Kane, Michael"
+    },
+    "15618": {
+      "date": "9/9/2025",
+      "amount": "$40.00",
+      "contributor": "Citizens Bank"
+    },
+    "15625": {
+      "date": "11/13/2025",
+      "amount": "$100.00",
+      "contributor": "BELANGER, Deborah"
+    },
+    "15630": {
+      "date": "8/19/2026",
+      "amount": "$100.00",
+      "contributor": "Belcher, Janis"
+    },
+    "15632": {
+      "date": "10/30/2026",
+      "amount": "$100.00",
+      "contributor": "Cassesso, Mary"
+    },
+    "15636": {
+      "date": "4/24/2026",
+      "amount": "$500.00",
+      "contributor": "Seiu 32bj United Adf"
+    },
+    "15637": {
+      "date": "11/2/2026",
+      "amount": "$250.00",
+      "contributor": "Concrete Producers of Massachusetts Political Action Committee"
+    },
+    "15692": {
+      "date": "9/28/2026",
+      "amount": "$50.00",
+      "contributor": "Villaris, Melanie"
+    },
+    "15700": {
+      "date": "12/11/2025",
+      "amount": "$6,420.99",
+      "contributor": "Rosa, David"
+    },
+    "15706": {
+      "date": "12/31/2025",
+      "amount": "$1,000.00",
+      "contributor": "Anderson, Christine"
+    },
+    "15709": {
+      "date": "10/28/2026",
+      "amount": "$500.00",
+      "contributor": "1199 SEIU MA PAC"
+    },
+    "15710": {
+      "date": "11/25/2026",
+      "amount": "$2.00",
+      "contributor": "Amisano, Philip"
+    },
+    "15721": {
+      "date": "10/21/2026",
+      "amount": "$1,000.00",
+      "contributor": "O'Neill, Catherine"
+    },
+    "15736": {
+      "date": "10/3/2025",
+      "amount": "$42,172.28",
+      "contributor": "Allyn, Shawn"
+    },
+    "15742": {
+      "date": "4/3/2026",
+      "amount": "$342.56",
+      "contributor": "Citizen's Bank"
+    },
+    "15745": {
+      "date": "11/17/2026",
+      "amount": "$50.00",
+      "contributor": "Barrera, Mari"
+    },
+    "15775": {
+      "date": "6/15/2026",
+      "amount": "$100.00",
+      "contributor": "Gordon, Lawrence"
+    },
+    "15779": {
+      "date": "10/19/2026",
+      "amount": "$200.00",
+      "contributor": "Bernard, Lynda"
+    },
+    "15782": {
+      "date": "11/21/2026",
+      "amount": "$500.00",
+      "contributor": "Crighton, Brendan"
+    },
+    "15797": {
+      "date": "7/27/2026",
+      "amount": "$250.00",
+      "contributor": "Brown, Glenn"
+    },
+    "15799": {
+      "date": "10/5/2026",
+      "amount": "$300.00",
+      "contributor": "Boston Carmen's Union PAC"
+    },
+    "15805": {
+      "date": "7/15/2026",
+      "amount": "$15.00",
+      "contributor": "Marciano, Euplio"
+    },
+    "15806": {
+      "date": "12/5/2025",
+      "amount": "$5,977.73",
+      "contributor": "Muratore, Mathew"
+    },
+    "15807": {
+      "date": "11/5/2026",
+      "amount": "$100.00",
+      "contributor": "Cheverie, John"
+    },
+    "15809": {
+      "date": "11/25/2026",
+      "amount": "$100.00",
+      "contributor": "Kalinowski, John"
+    },
+    "15814": {
+      "date": "10/19/2026",
+      "amount": "$100.00",
+      "contributor": "Killoran, Christy"
+    },
+    "15820": {
+      "date": "9/21/2026",
+      "amount": "$250.00",
+      "contributor": "Aft Massachusetts"
+    },
+    "15821": {
+      "date": "7/20/2026",
+      "amount": "$50.00",
+      "contributor": "Adamopoulos, Anthony"
+    },
+    "15822": {
+      "date": "3/28/2025",
+      "amount": "$100.00",
+      "contributor": "Bickel, Joseph"
+    },
+    "15829": {
+      "date": "11/5/2026",
+      "amount": "$200.00",
+      "contributor": "Peter, Phillips"
+    },
+    "15830": {
+      "date": "10/20/2026",
+      "amount": "$25.00",
+      "contributor": "Lambert, Paul"
+    },
+    "15838": {
+      "date": "11/16/2026",
+      "amount": "$100.00",
+      "contributor": "Albano, Kenneth"
+    },
+    "15839": {
+      "date": "10/19/2026",
+      "amount": "$100.00",
+      "contributor": "Silva, James"
+    },
+    "15850": {
+      "date": "10/21/2026",
+      "amount": "$1,000.00",
+      "contributor": "Schuetz, Heidi"
+    },
+    "15865": {
+      "date": "10/21/2026",
+      "amount": "$25.00",
+      "contributor": "Corbett, Vincent"
+    },
+    "15877": {
+      "date": "11/18/2026",
+      "amount": "$10.00",
+      "contributor": "Lavergne, Becky"
+    },
+    "15887": {
+      "date": "11/7/2025",
+      "amount": "$96.05",
+      "contributor": "Alfaro, Michael"
+    },
+    "15901": {
+      "date": "8/31/2026",
+      "amount": "$500.00",
+      "contributor": "1199 SEIU MA PAC"
+    },
+    "15904": {
+      "date": "11/9/2026",
+      "amount": "$500.00",
+      "contributor": "Thompson, John K"
+    },
+    "15906": {
+      "date": "10/16/2026",
+      "amount": "$11,700.00",
+      "contributor": "Dotson, Terry Burke"
+    },
+    "15911": {
+      "date": "11/4/2026",
+      "amount": "$1,000.00",
+      "contributor": "Jobin-leeds, Maria"
+    },
+    "15924": {
+      "date": "12/15/2025",
+      "amount": "$100.00",
+      "contributor": "Rapoza, Daniel"
+    },
+    "15929": {
+      "date": "11/3/2025",
+      "amount": "$250.00",
+      "contributor": "Garcia, Carl"
+    },
+    "15930": {
+      "date": "10/26/2026",
+      "amount": "$40.00",
+      "contributor": "Duncan, Elizabeth"
+    },
+    "15931": {
+      "date": "10/30/2026",
+      "amount": "$50.00",
+      "contributor": "Aiello, Joseph"
+    },
+    "15934": {
+      "date": "11/17/2026",
+      "amount": "$500.00",
+      "contributor": "Boston Teachers Union PAC"
+    },
+    "15938": {
+      "date": "4/8/2025",
+      "amount": "$10.00",
+      "contributor": "M & T Bank"
+    },
+    "15946": {
+      "date": "7/17/2026",
+      "amount": "$500.00",
+      "contributor": "MA & No. New England Laborers' District Council"
+    },
+    "15947": {
+      "date": "10/23/2025",
+      "amount": "$100.00",
+      "contributor": "Duarte, Al"
+    },
+    "15952": {
+      "date": "1/20/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "15958": {
+      "date": "10/3/2026",
+      "amount": "$50.00",
+      "contributor": "Centeio, Nelson"
+    },
+    "15971": {
+      "date": "10/29/2025",
+      "amount": "$100.00",
+      "contributor": "CTE David Abdoo"
+    },
+    "15973": {
+      "date": "8/21/2026",
+      "amount": "$1,000.00",
+      "contributor": "Checo, Cesar"
+    },
+    "15976": {
+      "date": "8/4/2026",
+      "amount": "$1.78",
+      "contributor": "Saloniki Greek"
+    },
+    "15978": {
+      "date": "11/18/2025",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "15982": {
+      "date": "6/22/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "15985": {
+      "date": "10/1/2026",
+      "amount": "$37.90",
+      "contributor": "Bousquet, Henry"
+    },
+    "15986": {
+      "date": "10/7/2026",
+      "amount": "$50.00",
+      "contributor": "Maciel, Manual"
+    },
+    "15989": {
+      "date": "10/30/2026",
+      "amount": "$0.30",
+      "contributor": "Bristol County Savings Bank"
+    },
+    "15990": {
+      "date": "10/7/2025",
+      "amount": "$2.52",
+      "contributor": "Bank of America"
+    },
+    "15994": {
+      "date": "11/3/2026",
+      "amount": "$100.00",
+      "contributor": "Decker, Bryan"
+    },
+    "15998": {
+      "date": "8/21/2026",
+      "amount": "$100.00",
+      "contributor": "Avery, John"
+    },
+    "16002": {
+      "date": "11/28/2025",
+      "amount": "$3,000.00",
+      "contributor": "Ballantyne, Katjana"
+    },
+    "16013": {
+      "date": "10/16/2025",
+      "amount": "$103.20",
+      "contributor": "Metghalchi, Hameed"
+    },
+    "16015": {
+      "date": "9/7/2025",
+      "amount": "$150.00",
+      "contributor": "Hoch, Steven"
+    },
+    "16016": {
+      "date": "11/25/2026",
+      "amount": "$100.00",
+      "contributor": "Ackerstein, Joan"
+    },
+    "16017": {
+      "date": "10/20/2026",
+      "amount": "$24.95",
+      "contributor": "Leary, Alison"
+    },
+    "16019": {
+      "date": "7/21/2025",
+      "amount": "$231.94",
+      "contributor": "United States Treasury"
+    },
+    "16022": {
+      "date": "8/19/2026",
+      "amount": "$250.00",
+      "contributor": "Devin, Louise"
+    },
+    "16023": {
+      "date": "8/28/2026",
+      "amount": "$100.00",
+      "contributor": "Shipp, Thomas"
+    },
+    "16033": {
+      "date": "9/2/2025",
+      "amount": "$100.00",
+      "contributor": "Zwirblis, Alan"
+    },
+    "16045": {
+      "date": "8/19/2026",
+      "amount": "$200.00",
+      "contributor": "Pacheco, Edward"
+    },
+    "16063": {
+      "date": "2/13/2026",
+      "amount": "$60.00",
+      "contributor": "Td Bank"
+    },
+    "16067": {
+      "date": "2/13/2026",
+      "amount": "$4,050.00",
+      "contributor": "Roldan, Norman"
+    },
+    "16068": {
+      "date": "1/9/2025",
+      "amount": "$47,830.54",
+      "contributor": "Starbard, Richard"
+    },
+    "16078": {
+      "date": "5/5/2026",
+      "amount": "$1,762.54",
+      "contributor": "Walsh, John (Jay)"
+    },
+    "16083": {
+      "date": "7/18/2026",
+      "amount": "$250.00",
+      "contributor": "Amaral, Eric"
+    },
+    "16085": {
+      "date": "4/7/2026",
+      "amount": "$3.00",
+      "contributor": "Beacon Bank"
+    },
+    "16087": {
+      "date": "6/30/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "16093": {
+      "date": "11/6/2025",
+      "amount": "$100.00",
+      "contributor": "Gibbons, Richard"
+    },
+    "16095": {
+      "date": "7/3/2025",
+      "amount": "$500.00",
+      "contributor": "MA & No. New England Laborers' District Council"
+    },
+    "16102": {
+      "date": "4/9/2025",
+      "amount": "$12,250.00",
+      "contributor": "Burke, Stephanie"
+    },
+    "16107": {
+      "date": "3/10/2026",
+      "amount": "$110.40",
+      "contributor": "Ackley, Jessi"
+    },
+    "16113": {
+      "date": "12/10/2024",
+      "amount": "$1,088.82",
+      "contributor": "Shetler, Larry"
+    },
+    "16125": {
+      "date": "10/17/2025",
+      "amount": "$3,296.60",
+      "contributor": "Russell, Richard L."
+    },
+    "16138": {
+      "date": "11/3/2025",
+      "amount": "$75.00",
+      "contributor": "Ahern, Sheila"
+    },
+    "16145": {
+      "date": "2/3/2026",
+      "amount": "$100.00",
+      "contributor": "Delger, Robert"
+    },
+    "16146": {
+      "date": "5/6/2026",
+      "amount": "$100.00",
+      "contributor": "CTE Aaron Michlewitz"
+    },
+    "16152": {
+      "date": "9/23/2026",
+      "amount": "$150.00",
+      "contributor": "McCloud, Kasey"
+    },
+    "16153": {
+      "date": "1/20/2026",
+      "amount": "$500.00",
+      "contributor": "Seiu Local 32bj United Adf Ma Gto Pac, Ocpf Id  81074"
+    },
+    "16157": {
+      "date": "11/5/2025",
+      "amount": "$100.00",
+      "contributor": "McCormack, Robert"
+    },
+    "16165": {
+      "date": "7/25/2025",
+      "amount": "$105.00",
+      "contributor": "Savage, Beverly"
+    },
+    "16166": {
+      "date": "11/4/2026",
+      "amount": "$50.00",
+      "contributor": "Alicante, Gabrielle Kate"
+    },
+    "16178": {
+      "date": "11/3/2025",
+      "amount": "$10.00",
+      "contributor": "Pimental, Julia"
+    },
+    "16188": {
+      "date": "12/29/2025",
+      "amount": "$14,254.32",
+      "contributor": "Tith, Ricky"
+    },
+    "16191": {
+      "date": "1/12/2026",
+      "amount": "$500.00",
+      "contributor": "1199 SEIU MA PAC"
+    },
+    "16193": {
+      "date": "11/4/2025",
+      "amount": "$100.00",
+      "contributor": "Gil, Steven"
+    },
+    "16195": {
+      "date": "1/16/2026",
+      "amount": "$3,450.00",
+      "contributor": "telemndo"
+    },
+    "16203": {
+      "date": "8/3/2026",
+      "amount": "$500.00",
+      "contributor": "Foley, Patrick"
+    },
+    "16235": {
+      "date": "11/19/2026",
+      "amount": "$250.00",
+      "contributor": "Lemke, Lee"
+    },
+    "16239": {
+      "date": "6/1/2026",
+      "amount": "$100.00",
+      "contributor": "Mendez, Alexander"
+    },
+    "16243": {
+      "date": "10/31/2026",
+      "amount": "$0.31",
+      "contributor": "Cape Ann Savings Bank"
+    },
+    "16266": {
+      "date": "9/5/2026",
+      "amount": "$250.00",
+      "contributor": "Chinian, Sarkis"
+    },
+    "16291": {
+      "date": "11/17/2026",
+      "amount": "$300.00",
+      "contributor": "Seiu Local 888"
+    },
+    "16293": {
+      "date": "9/26/2026",
+      "amount": "$100.00",
+      "contributor": "Aft Massachusetts Operating"
+    },
+    "16300": {
+      "date": "11/25/2026",
+      "amount": "$250.00",
+      "contributor": "Carboni, Barbara"
+    },
+    "16302": {
+      "date": "1/22/2026",
+      "amount": "$300.00",
+      "contributor": "Jacques, Paul"
+    },
+    "16304": {
+      "date": "11/12/2025",
+      "amount": "$204.00",
+      "contributor": "Humphrey, William"
+    },
+    "16311": {
+      "date": "11/20/2026",
+      "amount": "$6,606.48",
+      "contributor": "Tran, Dean A."
+    },
+    "16314": {
+      "date": "11/10/2026",
+      "amount": "$500.00",
+      "contributor": "D'Ambrosio, Michelle"
+    },
+    "16317": {
+      "date": "9/25/2026",
+      "amount": "$100.00",
+      "contributor": "O'Connor, Patrick"
+    },
+    "16321": {
+      "date": "9/9/2025",
+      "amount": "$20.00",
+      "contributor": "Citizens Bank"
+    },
+    "16324": {
+      "date": "11/25/2026",
+      "amount": "$100.00",
+      "contributor": "Brooks Ring, Diane"
+    },
+    "16341": {
+      "date": "9/29/2026",
+      "amount": "$50.00",
+      "contributor": "Dieringer, Jennifer"
+    },
+    "16366": {
+      "date": "11/2/2026",
+      "amount": "$1,000.00",
+      "contributor": "Keating II, Paul"
+    },
+    "16369": {
+      "date": "9/9/2025",
+      "amount": "$27.00",
+      "contributor": "Citizens Bank"
+    },
+    "16370": {
+      "date": "9/11/2026",
+      "amount": "$100.00",
+      "contributor": "Stramese, Paul"
+    },
+    "16372": {
+      "date": "8/7/2025",
+      "amount": "$96.34",
+      "contributor": "Staples"
+    },
+    "16376": {
+      "date": "2/11/2025",
+      "amount": "$42,132.53",
+      "contributor": "Morneau, Jeffrey S."
+    },
+    "16378": {
+      "date": "11/10/2025",
+      "amount": "$500.00",
+      "contributor": "Chapter 25 Associated the Nat'l DRIVE PAC of the Int'l Brotherhood of Teamsters"
+    },
+    "16382": {
+      "date": "9/9/2026",
+      "amount": "$1,000.00",
+      "contributor": "Adamson, Paul"
+    },
+    "16407": {
+      "date": "11/22/2026",
+      "amount": "$25.00",
+      "contributor": "Chittenden, Carol B"
+    },
+    "16408": {
+      "date": "9/30/2026",
+      "amount": "$50.00",
+      "contributor": "Camacho, Angela"
+    },
+    "16410": {
+      "date": "10/7/2026",
+      "amount": "$25.00",
+      "contributor": "Muzquiz, Daniel"
+    },
+    "16417": {
+      "date": "8/31/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "16423": {
+      "date": "2/4/2026",
+      "amount": "$3.33",
+      "contributor": "Toole, Michael E."
+    },
+    "16438": {
+      "date": "7/30/2025",
+      "amount": "$618.67",
+      "contributor": "DeOliveira, Paulo C."
+    },
+    "16441": {
+      "date": "11/4/2026",
+      "amount": "$100.00",
+      "contributor": "Spain, Bill"
+    },
+    "16445": {
+      "date": "6/26/2025",
+      "amount": "$15.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "16458": {
+      "date": "11/6/2026",
+      "amount": "$180.00",
+      "contributor": "Gonzalez, Ann"
+    },
+    "16472": {
+      "date": "2/10/2025",
+      "amount": "$4,878.01",
+      "contributor": "Simolaris, George"
+    },
+    "16478": {
+      "date": "3/16/2026",
+      "amount": "$500.00",
+      "contributor": "MA & No. New England Laborers' District Council"
+    },
+    "16503": {
+      "date": "12/30/2025",
+      "amount": "$250.00",
+      "contributor": "Quinn, Kevin"
+    },
+    "16505": {
+      "date": "4/9/2026",
+      "amount": "$100.00",
+      "contributor": "Rockland Trust"
+    },
+    "16509": {
+      "date": "9/14/2026",
+      "amount": "$5.99",
+      "contributor": "Amazon"
+    },
+    "16513": {
+      "date": "11/27/2026",
+      "amount": "$250.00",
+      "contributor": "Leader, Judith C."
+    },
+    "16519": {
+      "date": "1/22/2026",
+      "amount": "$1,000.00",
+      "contributor": "Derenoncourt, Jean Bradley"
+    },
+    "16521": {
+      "date": "10/10/2025",
+      "amount": "$474.70",
+      "contributor": "Voters for a Vibrant Newton Political Action Committee"
+    },
+    "16530": {
+      "date": "9/3/2025",
+      "amount": "$100.00",
+      "contributor": "Mallon, Alanna Marie"
+    },
+    "16531": {
+      "date": "12/11/2025",
+      "amount": "$480.04",
+      "contributor": "Gebru, Samuel M."
+    },
+    "16536": {
+      "date": "11/11/2026",
+      "amount": "$40.00",
+      "contributor": "Adams, Katherine"
+    },
+    "16538": {
+      "date": "1/7/2026",
+      "amount": "$200.00",
+      "contributor": "DePina, Joao"
+    },
+    "16543": {
+      "date": "7/31/2026",
+      "amount": "$150.00",
+      "contributor": "Walles, Marianne"
+    },
+    "16556": {
+      "date": "10/17/2026",
+      "amount": "$5.00",
+      "contributor": "Peters, Laura"
+    },
+    "16567": {
+      "date": "12/30/2025",
+      "amount": "$16,361.08",
+      "contributor": "Moynihan, Edward L."
+    },
+    "16570": {
+      "date": "5/29/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "16572": {
+      "date": "12/10/2025",
+      "amount": "$15.00",
+      "contributor": "McClellan, Honor"
+    },
+    "16576": {
+      "date": "12/2/2025",
+      "amount": "$69.05",
+      "contributor": "MacAfee Anti Virus Software Protection"
+    },
+    "16592": {
+      "date": "11/25/2026",
+      "amount": "$200.00",
+      "contributor": "Ash, Jay"
+    },
+    "16602": {
+      "date": "1/2/2026",
+      "amount": "$500.00",
+      "contributor": "Endreny, Michael"
+    },
+    "16610": {
+      "date": "11/26/2025",
+      "amount": "$250.00",
+      "contributor": "Martes, Julisa"
+    },
+    "16613": {
+      "date": "12/4/2025",
+      "amount": "$50.00",
+      "contributor": "Dejnak, Abby"
+    },
+    "16615": {
+      "date": "9/23/2025",
+      "amount": "$100.00",
+      "contributor": "Robinson, Conrad"
+    },
+    "16618": {
+      "date": "11/17/2026",
+      "amount": "$27.00",
+      "contributor": "Hautaniemi, Maureen"
+    },
+    "16625": {
+      "date": "9/24/2026",
+      "amount": "$84,422.77",
+      "contributor": "CTE Cindy Friedman"
+    },
+    "16653": {
+      "date": "11/7/2026",
+      "amount": "$1,000.00",
+      "contributor": "Castro, Fernando"
+    },
+    "16660": {
+      "date": "1/8/2025",
+      "amount": "$3,832.65",
+      "contributor": "Farmer, Margaret"
+    },
+    "16662": {
+      "date": "11/12/2025",
+      "amount": "$100.00",
+      "contributor": "Committee To Elect Nicole LaChapelle"
+    },
+    "16664": {
+      "date": "6/15/2025",
+      "amount": "$25.00",
+      "contributor": "Baxter, Whitney"
+    },
+    "16668": {
+      "date": "10/7/2025",
+      "amount": "$25.00",
+      "contributor": "Acash, Ghazwan"
+    },
+    "16684": {
+      "date": "12/31/2025",
+      "amount": "$3,587.52",
+      "contributor": "Cappucci, Robert"
+    },
+    "16687": {
+      "date": "11/1/2025",
+      "amount": "$474.69",
+      "contributor": "Voters For A Vibrant Newton Pac"
+    },
+    "16696": {
+      "date": "9/14/2026",
+      "amount": "$500.00",
+      "contributor": "Ahluwalia, Surinder"
+    },
+    "16699": {
+      "date": "1/7/2026",
+      "amount": "$100.00",
+      "contributor": "Ventura, Jacob"
+    },
+    "16707": {
+      "date": "11/17/2025",
+      "amount": "$25.00",
+      "contributor": "Chau, David"
+    },
+    "16726": {
+      "date": "7/21/2026",
+      "amount": "$25.00",
+      "contributor": "Anderson, Susan"
+    },
+    "16733": {
+      "date": "8/11/2026",
+      "amount": "$1,000.00",
+      "contributor": "Checo, Cesar"
+    },
+    "16739": {
+      "date": "12/31/2025",
+      "amount": "$1,000.00",
+      "contributor": "Lima, Scott J."
+    },
+    "16742": {
+      "date": "10/27/2026",
+      "amount": "$100.00",
+      "contributor": "Environmental League of Massachusetts Action Fund Political Action Committee"
+    },
+    "16747": {
+      "date": "11/20/2026",
+      "amount": "$0.34",
+      "contributor": "Haverhill Bank"
+    },
+    "16766": {
+      "date": "4/14/2026",
+      "amount": "$1,294.19",
+      "contributor": "Tdbank"
+    },
+    "16796": {
+      "date": "11/26/2025",
+      "amount": "$250.00",
+      "contributor": "Camacho, Gary"
+    },
+    "16799": {
+      "date": "9/29/2026",
+      "amount": "$100.00",
+      "contributor": "Cruz, Alfredo"
+    },
+    "16801": {
+      "date": "7/29/2025",
+      "amount": "$500.00",
+      "contributor": "Hernandez, Victor"
+    },
+    "16802": {
+      "date": "10/27/2026",
+      "amount": "$500.00",
+      "contributor": "Liuna-local 175"
+    },
+    "16813": {
+      "date": "12/1/2025",
+      "amount": "$500.00",
+      "contributor": "Greater Se Ma Labor Council"
+    },
+    "16835": {
+      "date": "11/12/2026",
+      "amount": "$100.00",
+      "contributor": "Aitelhadj, Abdelouahab"
+    },
+    "16836": {
+      "date": "9/3/2026",
+      "amount": "$200.00",
+      "contributor": "Da Fonseca, Kristina"
+    },
+    "16838": {
+      "date": "10/20/2026",
+      "amount": "$200.00",
+      "contributor": "Babineau, Robert"
+    },
+    "16839": {
+      "date": "4/14/2026",
+      "amount": "$250.00",
+      "contributor": "Framingham Firefighters"
+    },
+    "16853": {
+      "date": "11/2/2026",
+      "amount": "$50.00",
+      "contributor": "Burgos, Ruben"
+    },
+    "16867": {
+      "date": "10/29/2026",
+      "amount": "$100.00",
+      "contributor": "American Federation of Teachers Massachusetts"
+    },
+    "16878": {
+      "date": "10/30/2026",
+      "amount": "$0.81",
+      "contributor": "Bristol County Savings Bank"
+    },
+    "16883": {
+      "date": "10/22/2026",
+      "amount": "$50.00",
+      "contributor": "Sherborn DEMTC"
+    },
+    "16889": {
+      "date": "3/31/2025",
+      "amount": "$250.00",
+      "contributor": "Flanagan, Christopher"
+    },
+    "16891": {
+      "date": "9/30/2026",
+      "amount": "$100.00",
+      "contributor": "Allison, Robert"
+    },
+    "16893": {
+      "date": "10/28/2026",
+      "amount": "$110.00",
+      "contributor": "Porter, Dave"
+    },
+    "16901": {
+      "date": "6/15/2026",
+      "amount": "$115.00",
+      "contributor": "Ring, Jonathan"
+    },
+    "16905": {
+      "date": "10/23/2026",
+      "amount": "$50.00",
+      "contributor": "Reading DEMTC"
+    },
+    "16916": {
+      "date": "1/1/2026",
+      "amount": "$3,324.87",
+      "contributor": "Hammar, Samantha"
+    },
+    "16927": {
+      "date": "5/1/2026",
+      "amount": "$200.00",
+      "contributor": "Andrews, Lincoln"
+    },
+    "16929": {
+      "date": "11/17/2025",
+      "amount": "$500.00",
+      "contributor": "Sheet Metal Workers Local 63 Smart-nerc"
+    },
+    "16930": {
+      "date": "5/5/2026",
+      "amount": "$159.27",
+      "contributor": "Zoom.Com"
+    },
+    "16942": {
+      "date": "6/24/2026",
+      "amount": "$126.27",
+      "contributor": "Gazette Newspaper, Daily Hampshire"
+    },
+    "16946": {
+      "date": "9/2/2026",
+      "amount": "$1.00",
+      "contributor": "Collins, Joyce"
+    },
+    "16957": {
+      "date": "10/15/2026",
+      "amount": "$600.00",
+      "contributor": "The Caribbean American Carnival Association"
+    },
+    "16962": {
+      "date": "9/21/2026",
+      "amount": "$250.00",
+      "contributor": "White, Brad"
+    },
+    "16963": {
+      "date": "9/30/2026",
+      "amount": "$50.00",
+      "contributor": "Potwin, Ruth"
+    },
+    "16967": {
+      "date": "11/18/2026",
+      "amount": "$10.00",
+      "contributor": "Ahrens, Lois"
+    },
+    "16971": {
+      "date": "11/24/2026",
+      "amount": "$5.00",
+      "contributor": "Hartford, Kate"
+    },
+    "16978": {
+      "date": "10/28/2026",
+      "amount": "$35.00",
+      "contributor": "LUC, Gercide"
+    },
+    "16979": {
+      "date": "11/2/2026",
+      "amount": "$50.00",
+      "contributor": "Belley, Paul"
+    },
+    "16980": {
+      "date": "10/15/2026",
+      "amount": "$250.00",
+      "contributor": "Hannigan, Joseph"
+    },
+    "16987": {
+      "date": "11/25/2026",
+      "amount": "$25.00",
+      "contributor": "Barbosa, Valdemiro"
+    },
+    "17001": {
+      "date": "4/24/2026",
+      "amount": "$25.00",
+      "contributor": "Blair, Nancy"
+    },
+    "17003": {
+      "date": "11/10/2026",
+      "amount": "$500.00",
+      "contributor": "Buisier, Nasser"
+    },
+    "17016": {
+      "date": "11/4/2026",
+      "amount": "$200.00",
+      "contributor": "Danielson, Kristine"
+    },
+    "17028": {
+      "date": "11/24/2026",
+      "amount": "$500.00",
+      "contributor": "Boston Police Patrolmens Assoc. Pol Action Comm."
+    },
+    "17039": {
+      "date": "11/24/2026",
+      "amount": "$8.00",
+      "contributor": "Ahlfeld, David"
+    },
+    "17043": {
+      "date": "9/22/2026",
+      "amount": "$500.00",
+      "contributor": "Tewksbury DEMTC"
+    },
+    "17065": {
+      "date": "11/25/2026",
+      "amount": "$25.00",
+      "contributor": "Abro, Jane"
+    },
+    "17077": {
+      "date": "7/22/2026",
+      "amount": "$100.00",
+      "contributor": "Azeem Committee"
+    },
+    "17089": {
+      "date": "9/15/2025",
+      "amount": "$100.00",
+      "contributor": "Roche, Edward"
+    },
+    "17092": {
+      "date": "11/18/2026",
+      "amount": "$25.00",
+      "contributor": "Avila, Tomas"
+    },
+    "17099": {
+      "date": "12/22/2025",
+      "amount": "$500.00",
+      "contributor": "Seiu Local 32bj United Adf Ma Gto Pac"
+    },
+    "17111": {
+      "date": "10/23/2026",
+      "amount": "$500.00",
+      "contributor": "Chapter 25 Associated the Nat'l DRIVE PAC of the Int'l Brotherhood of Teamsters"
+    },
+    "17118": {
+      "date": "8/25/2026",
+      "amount": "$500.00",
+      "contributor": "1199 SEIU MA PAC"
+    },
+    "17119": {
+      "date": "5/4/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "17123": {
+      "date": "12/23/2025",
+      "amount": "$850.00",
+      "contributor": "Ponte, Clifford"
+    },
+    "17124": {
+      "date": "9/3/2025",
+      "amount": "$13,470.00",
+      "contributor": "Castle, Donald"
+    },
+    "17125": {
+      "date": "11/10/2025",
+      "amount": "$400.00",
+      "contributor": "Paypal"
+    },
+    "17126": {
+      "date": "10/28/2026",
+      "amount": "$18.00",
+      "contributor": "Elbaum, Meredith"
+    },
+    "17128": {
+      "date": "2/4/2026",
+      "amount": "$100.00",
+      "contributor": "Aswald, Richard"
+    },
+    "17132": {
+      "date": "7/29/2025",
+      "amount": "$8,987.14",
+      "contributor": "Bowman, Alicia Garner"
+    },
+    "17141": {
+      "date": "11/9/2026",
+      "amount": "$253.84",
+      "contributor": "Colorio, Donna M."
+    },
+    "17143": {
+      "date": "11/16/2026",
+      "amount": "$25.00",
+      "contributor": "Kovacs, Alan"
+    },
+    "17146": {
+      "date": "10/14/2026",
+      "amount": "$20.00",
+      "contributor": "Loh, Kendall"
+    },
+    "17157": {
+      "date": "3/19/2026",
+      "amount": "$200.00",
+      "contributor": "Millett, George"
+    },
+    "17162": {
+      "date": "11/3/2026",
+      "amount": "$50.00",
+      "contributor": "Cooney, Chris"
+    },
+    "17168": {
+      "date": "11/5/2026",
+      "amount": "$100.00",
+      "contributor": "Barrett, John"
+    },
+    "17173": {
+      "date": "5/14/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "17180": {
+      "date": "9/3/2026",
+      "amount": "$300.00",
+      "contributor": "Zucco, Michael"
+    },
+    "17185": {
+      "date": "9/21/2026",
+      "amount": "$25.00",
+      "contributor": "Maddrey, Tarik"
+    },
+    "17188": {
+      "date": "1/3/2025",
+      "amount": "$100.00",
+      "contributor": "American Federation of Teachers MA"
+    },
+    "17192": {
+      "date": "10/30/2026",
+      "amount": "$0.52",
+      "contributor": "Polish National Credit Union"
+    },
+    "17206": {
+      "date": "11/6/2026",
+      "amount": "$10.00",
+      "contributor": "Solomon, Andrew"
+    },
+    "17207": {
+      "date": "10/30/2026",
+      "amount": "$50.00",
+      "contributor": "Daley, Wayne"
+    },
+    "17208": {
+      "date": "9/24/2026",
+      "amount": "$88.50",
+      "contributor": "McCabe, Michael"
+    },
+    "17211": {
+      "date": "12/20/2024",
+      "amount": "$21,853.61",
+      "contributor": "Perry, Neil P."
+    },
+    "17215": {
+      "date": "11/20/2026",
+      "amount": "$500.00",
+      "contributor": "Massachusetts Brick Layers People's Committee"
+    },
+    "17226": {
+      "date": "9/16/2026",
+      "amount": "$100.00",
+      "contributor": "Getz, Rena L."
+    },
+    "17233": {
+      "date": "11/23/2026",
+      "amount": "$3.00",
+      "contributor": "Honan, Committee To Elect, Kevin"
+    },
+    "17248": {
+      "date": "1/17/2025",
+      "amount": "$500.00",
+      "contributor": "Barbadoro, Elizabeth"
+    },
+    "17253": {
+      "date": "2/18/2025",
+      "amount": "$50.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "17259": {
+      "date": "6/4/2026",
+      "amount": "$500.00",
+      "contributor": "Massachusetts Laborers District Council"
+    },
+    "17269": {
+      "date": "10/27/2026",
+      "amount": "$200.00",
+      "contributor": "Dwight, Timothy"
+    },
+    "17276": {
+      "date": "8/17/2026",
+      "amount": "$41.00",
+      "contributor": "Yetman, Cynthia"
+    },
+    "17285": {
+      "date": "12/31/2024",
+      "amount": "$51.32",
+      "contributor": "Coalition For Social Justice Action Fund"
+    },
+    "17288": {
+      "date": "4/15/2026",
+      "amount": "$100.00",
+      "contributor": "McDevitt, Kevin"
+    },
+    "17289": {
+      "date": "10/28/2026",
+      "amount": "$0.22",
+      "contributor": "Stripe"
+    },
+    "17297": {
+      "date": "11/21/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "17306": {
+      "date": "11/11/2025",
+      "amount": "$50.00",
+      "contributor": "Patel, Nishidh"
+    },
+    "17315": {
+      "date": "9/15/2025",
+      "amount": "$500.00",
+      "contributor": "Angelo, Joseph"
+    },
+    "17329": {
+      "date": "3/2/2026",
+      "amount": "$134.80",
+      "contributor": "Citizen Bank"
+    },
+    "17340": {
+      "date": "2/12/2026",
+      "amount": "$64.30",
+      "contributor": "Choquette, Leo"
+    },
+    "17343": {
+      "date": "1/20/2026",
+      "amount": "$135.65",
+      "contributor": "New Bedford Credit Union"
+    },
+    "17345": {
+      "date": "4/8/2025",
+      "amount": "$750.00",
+      "contributor": "White, Lisa"
+    },
+    "17360": {
+      "date": "9/24/2026",
+      "amount": "$250.00",
+      "contributor": "Carpenters Local Union 339, Political Action Committee"
+    },
+    "17384": {
+      "date": "5/27/2026",
+      "amount": "$50.00",
+      "contributor": "Ball, David"
+    },
+    "17385": {
+      "date": "10/30/2026",
+      "amount": "$500.00",
+      "contributor": "Ambra, Salvatore"
+    },
+    "17394": {
+      "date": "11/25/2026",
+      "amount": "$100.00",
+      "contributor": "Boudreau, Paul"
+    },
+    "17401": {
+      "date": "10/29/2026",
+      "amount": "$250.00",
+      "contributor": "Garland, Susan"
+    },
+    "17403": {
+      "date": "11/9/2026",
+      "amount": "$150.00",
+      "contributor": "Nicholson, Mark"
+    },
+    "17408": {
+      "date": "11/25/2026",
+      "amount": "$25.00",
+      "contributor": "Angelosanto, Joan"
+    },
+    "17413": {
+      "date": "5/8/2026",
+      "amount": "$2,601.58",
+      "contributor": "Crowell, V Pamela"
+    },
+    "17415": {
+      "date": "8/20/2026",
+      "amount": "$34,065.95",
+      "contributor": "Brown, Jesse"
+    },
+    "17418": {
+      "date": "11/5/2026",
+      "amount": "$100.00",
+      "contributor": "Olson, Robert"
+    },
+    "17425": {
+      "date": "9/28/2026",
+      "amount": "$100.00",
+      "contributor": "Jeffrey A. Thompson Committee"
+    },
+    "17436": {
+      "date": "10/27/2026",
+      "amount": "$50.00",
+      "contributor": "Bayul, Samphel"
+    },
+    "17437": {
+      "date": "10/28/2026",
+      "amount": "$250.00",
+      "contributor": "Belotte, Jimmy"
+    },
+    "17439": {
+      "date": "11/25/2026",
+      "amount": "$500.00",
+      "contributor": "Celedon, Leda"
+    },
+    "17446": {
+      "date": "5/27/2026",
+      "amount": "$25.00",
+      "contributor": "Linardon, Kelechi"
+    },
+    "17455": {
+      "date": "11/12/2026",
+      "amount": "$10.00",
+      "contributor": "Carbone, Alfred"
+    },
+    "17457": {
+      "date": "11/9/2026",
+      "amount": "$20.00",
+      "contributor": "Bausch, Alex"
+    },
+    "17465": {
+      "date": "11/23/2026",
+      "amount": "$250.00",
+      "contributor": "Buckley, William"
+    },
+    "17474": {
+      "date": "10/30/2026",
+      "amount": "$300.00",
+      "contributor": "UFCW Local 1445"
+    },
+    "17475": {
+      "date": "10/16/2026",
+      "amount": "$155.00",
+      "contributor": "Layden, Melanie"
+    },
+    "17478": {
+      "date": "11/28/2026",
+      "amount": "$15.00",
+      "contributor": "Brown, Elizabeth M"
+    },
+    "17483": {
+      "date": "11/12/2026",
+      "amount": "$25.00",
+      "contributor": "Wenig, Emanuel"
+    },
+    "17488": {
+      "date": "11/12/2026",
+      "amount": "$200.00",
+      "contributor": "Bell, Kathy"
+    },
+    "17491": {
+      "date": "11/21/2026",
+      "amount": "$100.00",
+      "contributor": "Ballantyne, Andrew"
+    },
+    "17496": {
+      "date": "11/25/2026",
+      "amount": "$100.00",
+      "contributor": "Mumblo, Shannon"
+    },
+    "17498": {
+      "date": "12/11/2024",
+      "amount": "$10,553.64",
+      "contributor": "Dufour, Jeffrey"
+    },
+    "17499": {
+      "date": "11/12/2026",
+      "amount": "$50.00",
+      "contributor": "Sam, Somonita"
+    },
+    "17509": {
+      "date": "11/2/2026",
+      "amount": "$500.00",
+      "contributor": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee"
+    },
+    "17511": {
+      "date": "7/22/2026",
+      "amount": "$500.00",
+      "contributor": "New England Laborers District Counsel"
+    },
+    "17524": {
+      "date": "2/20/2025",
+      "amount": "$395.83",
+      "contributor": "Darcy, George"
+    },
+    "17540": {
+      "date": "12/18/2025",
+      "amount": "$200.00",
+      "contributor": "Workers Party Political Action Committee"
+    },
+    "17550": {
+      "date": "11/25/2026",
+      "amount": "$100.00",
+      "contributor": "Abner, Chris"
+    },
+    "17554": {
+      "date": "10/28/2026",
+      "amount": "$250.00",
+      "contributor": "Behot Jr, Joseph F"
+    },
+    "17557": {
+      "date": "2/19/2026",
+      "amount": "$28,000.00",
+      "contributor": "Mercurio, Domenic"
+    },
+    "17569": {
+      "date": "3/21/2025",
+      "amount": "$247.56",
+      "contributor": "Effecttv"
+    },
+    "17571": {
+      "date": "11/5/2026",
+      "amount": "$250.00",
+      "contributor": "Springfield Police Supervisors Association"
+    },
+    "17577": {
+      "date": "1/7/2026",
+      "amount": "$40.00",
+      "contributor": "Nguyen, Thu"
+    },
+    "17586": {
+      "date": "1/2/2026",
+      "amount": "$250.00",
+      "contributor": "Bullister, Dana"
+    },
+    "17587": {
+      "date": "11/14/2025",
+      "amount": "$50.00",
+      "contributor": "Staller, Natasha"
+    },
+    "17592": {
+      "date": "9/18/2026",
+      "amount": "$200.00",
+      "contributor": "Chapman, Wilda"
+    },
+    "17593": {
+      "date": "5/22/2026",
+      "amount": "$100.00",
+      "contributor": "Burhan Azeem Committee"
+    },
+    "17600": {
+      "date": "10/30/2026",
+      "amount": "$250.00",
+      "contributor": "D'Ambrosio, David"
+    },
+    "17601": {
+      "date": "9/8/2026",
+      "amount": "$1,000.00",
+      "contributor": "Sacks, Stan"
+    },
+    "17604": {
+      "date": "8/21/2026",
+      "amount": "$3,000.00",
+      "contributor": "Micley, David"
+    },
+    "17605": {
+      "date": "12/19/2025",
+      "amount": "$300.00",
+      "contributor": "Returned Old Payment From Bank"
+    },
+    "17606": {
+      "date": "12/18/2025",
+      "amount": "$50.00",
+      "contributor": "Amado, Luis"
+    },
+    "17614": {
+      "date": "11/6/2026",
+      "amount": "$500.00",
+      "contributor": "Murphy, Deborah"
+    },
+    "17617": {
+      "date": "10/26/2026",
+      "amount": "$200.00",
+      "contributor": "Griffin, Kathleen"
+    },
+    "17635": {
+      "date": "8/5/2025",
+      "amount": "$100.00",
+      "contributor": "Mcdonald, Dan"
+    },
+    "17649": {
+      "date": "11/24/2026",
+      "amount": "$50.00",
+      "contributor": "Barros, Manuel"
+    },
+    "17656": {
+      "date": "10/28/2026",
+      "amount": "$5.00",
+      "contributor": "Best, Jennifer"
+    },
+    "17661": {
+      "date": "10/23/2026",
+      "amount": "$32.00",
+      "contributor": "Klekota, Justin"
+    },
+    "17663": {
+      "date": "7/28/2025",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "17669": {
+      "date": "10/30/2026",
+      "amount": "$350.00",
+      "contributor": "Mcgivern, Jennifer"
+    },
+    "17670": {
+      "date": "11/18/2026",
+      "amount": "$50.00",
+      "contributor": "Belair, Susan"
+    },
+    "17672": {
+      "date": "5/18/2026",
+      "amount": "$500.00",
+      "contributor": "Satterwhite, Michael"
+    },
+    "17673": {
+      "date": "10/11/2026",
+      "amount": "$25.00",
+      "contributor": "Boyle, Michael"
+    },
+    "17679": {
+      "date": "1/2/2026",
+      "amount": "$150.00",
+      "contributor": "Lee, Michael"
+    },
+    "17680": {
+      "date": "10/22/2026",
+      "amount": "$150.00",
+      "contributor": "Celona, Michael"
+    },
+    "17684": {
+      "date": "6/23/2026",
+      "amount": "$500.00",
+      "contributor": "Ma. & Northern New England Laborers District Council"
+    },
+    "17699": {
+      "date": "8/18/2025",
+      "amount": "$114.94",
+      "contributor": "Fraudulent Activity"
+    },
+    "17703": {
+      "date": "4/24/2025",
+      "amount": "$100.00",
+      "contributor": "Brown III, Willie"
+    },
+    "17712": {
+      "date": "7/15/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "17719": {
+      "date": "1/9/2026",
+      "amount": "$15,043.67",
+      "contributor": "Capone, Fred"
+    },
+    "17726": {
+      "date": "10/16/2025",
+      "amount": "$1,000.00",
+      "contributor": "Ford, Justin"
+    },
+    "17731": {
+      "date": "12/12/2025",
+      "amount": "$250.00",
+      "contributor": "Carpenters Local Union 339"
+    },
+    "17736": {
+      "date": "7/5/2025",
+      "amount": "$2,500.00",
+      "contributor": "Winter Hill Bank"
+    },
+    "17739": {
+      "date": "2/10/2025",
+      "amount": "$10.00",
+      "contributor": "Citizens Bank"
+    },
+    "17743": {
+      "date": "7/18/2025",
+      "amount": "$200.00",
+      "contributor": "Barros, Elisangela"
+    },
+    "17751": {
+      "date": "5/27/2026",
+      "amount": "$500.00",
+      "contributor": "ma & no. new england labores' district council"
+    },
+    "17757": {
+      "date": "11/13/2025",
+      "amount": "$200.00",
+      "contributor": "Martin, Bill"
+    },
+    "17758": {
+      "date": "1/10/2025",
+      "amount": "$1,000.00",
+      "contributor": "Easton, Todd"
+    },
+    "17770": {
+      "date": "11/25/2025",
+      "amount": "$35.00",
+      "contributor": "Caron, Edward"
+    },
+    "17781": {
+      "date": "7/3/2025",
+      "amount": "$104.70",
+      "contributor": "Golden, Nicholas"
+    },
+    "17782": {
+      "date": "9/18/2025",
+      "amount": "$25.00",
+      "contributor": "Cooper, Joseph"
+    },
+    "17787": {
+      "date": "11/10/2025",
+      "amount": "$15.00",
+      "contributor": "Bullett, Patricis"
+    },
+    "17788": {
+      "date": "7/18/2025",
+      "amount": "$2,320.00",
+      "contributor": "Washington, Laura"
+    },
+    "17791": {
+      "date": "11/4/2026",
+      "amount": "$25.00",
+      "contributor": "Levin, Kate"
+    },
+    "17794": {
+      "date": "10/27/2026",
+      "amount": "$50.00",
+      "contributor": "Breen, Mary"
+    },
+    "17795": {
+      "date": "10/14/2026",
+      "amount": "$250.00",
+      "contributor": "McDonald, Carey"
+    },
+    "17809": {
+      "date": "9/27/2026",
+      "amount": "$100.00",
+      "contributor": "Rebelo, Antonio"
+    },
+    "17811": {
+      "date": "11/20/2026",
+      "amount": "$650.00",
+      "contributor": "Kavanagh, Eugenie"
+    },
+    "17814": {
+      "date": "10/19/2026",
+      "amount": "$50.00",
+      "contributor": "Boyle, Jim"
+    },
+    "17815": {
+      "date": "12/15/2025",
+      "amount": "$250.00",
+      "contributor": "Seiu Local 888"
+    },
+    "17822": {
+      "date": "1/5/2026",
+      "amount": "$100.00",
+      "contributor": "O'Rorke, Sally"
+    },
+    "17827": {
+      "date": "5/27/2026",
+      "amount": "$500.00",
+      "contributor": "SEIU Local 32BJ United ADF MA GTO PAC"
+    },
+    "17836": {
+      "date": "2/20/2026",
+      "amount": "$500.00",
+      "contributor": "Vandal, Michael"
+    },
+    "17839": {
+      "date": "11/13/2026",
+      "amount": "$100.00",
+      "contributor": "Gardella, Juliette"
+    },
+    "17852": {
+      "date": "11/14/2026",
+      "amount": "$500.00",
+      "contributor": "Ruseau, Paul"
+    },
+    "17866": {
+      "date": "10/14/2026",
+      "amount": "$160.00",
+      "contributor": "O'Malley, Ryan"
+    },
+    "17875": {
+      "date": "10/18/2026",
+      "amount": "$25.00",
+      "contributor": "May, Heather"
+    },
+    "17881": {
+      "date": "11/8/2025",
+      "amount": "$250.00",
+      "contributor": "Chemaly, John"
+    },
+    "17882": {
+      "date": "11/5/2026",
+      "amount": "$25.00",
+      "contributor": "Montgomery, Charles"
+    },
+    "17889": {
+      "date": "8/11/2026",
+      "amount": "$250.00",
+      "contributor": "Desler, John"
+    },
+    "17891": {
+      "date": "7/21/2026",
+      "amount": "$100.00",
+      "contributor": "Coburn, Rachel"
+    },
+    "17892": {
+      "date": "11/23/2026",
+      "amount": "$500.00",
+      "contributor": "Ma & No. New England Laborers' District Council"
+    },
+    "17895": {
+      "date": "10/1/2025",
+      "amount": "$100.00",
+      "contributor": "Du, Mai"
+    },
+    "17899": {
+      "date": "10/22/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "17904": {
+      "date": "11/1/2025",
+      "amount": "$100.00",
+      "contributor": "Maddox, John"
+    },
+    "17907": {
+      "date": "7/27/2026",
+      "amount": "$100.00",
+      "contributor": "Nestor, Barbara"
+    },
+    "17908": {
+      "date": "11/11/2025",
+      "amount": "$100.00",
+      "contributor": "Bachini, Thomas"
+    },
+    "17909": {
+      "date": "8/4/2026",
+      "amount": "$50.00",
+      "contributor": "Brown, Sandra"
+    },
+    "17910": {
+      "date": "1/21/2026",
+      "amount": "$500.00",
+      "contributor": "Northern Laborer's District, Ma &"
+    },
+    "17912": {
+      "date": "1/27/2026",
+      "amount": "$25.00",
+      "contributor": "Carbone, Peter"
+    },
+    "17913": {
+      "date": "9/8/2026",
+      "amount": "$50.00",
+      "contributor": "Adams, Danielle"
+    },
+    "17914": {
+      "date": "11/4/2025",
+      "amount": "$50.00",
+      "contributor": "Atwood, Richard"
+    },
+    "17916": {
+      "date": "2/11/2026",
+      "amount": "$150.00",
+      "contributor": "Discipio, Marco"
+    },
+    "17918": {
+      "date": "7/15/2025",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "17920": {
+      "date": "11/6/2025",
+      "amount": "$250.00",
+      "contributor": "Chemaly, John"
+    },
+    "17923": {
+      "date": "2/2/2026",
+      "amount": "$44.77",
+      "contributor": "CVS"
+    },
+    "17925": {
+      "date": "6/16/2025",
+      "amount": "$50.00",
+      "contributor": "Lattanzi, Alfred"
+    },
+    "17926": {
+      "date": "1/23/2026",
+      "amount": "$75.00",
+      "contributor": "Brodeur, Paul"
+    },
+    "17927": {
+      "date": "9/14/2026",
+      "amount": "$20.00",
+      "contributor": "Brumfield, Alex"
+    },
+    "17932": {
+      "date": "6/16/2025",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "17935": {
+      "date": "11/27/2026",
+      "amount": "$500.00",
+      "contributor": "Painters District Council #35 PAC"
+    },
+    "17937": {
+      "date": "12/23/2024",
+      "amount": "$20.00",
+      "contributor": "M&t Bank"
+    },
+    "17938": {
+      "date": "12/1/2025",
+      "amount": "$13,514.04",
+      "contributor": "Hall, Rahsaan"
+    },
+    "17939": {
+      "date": "11/25/2026",
+      "amount": "$25.00",
+      "contributor": "Cherry, Phillip"
+    },
+    "17941": {
+      "date": "10/28/2025",
+      "amount": "$1,000.00",
+      "contributor": "Harris, Cathyann"
+    },
+    "17942": {
+      "date": "7/31/2026",
+      "amount": "$500.00",
+      "contributor": "Enterprise Holdings, Inc. / Enterprise Mobility Massachusetts Political Action Committee"
+    },
+    "17946": {
+      "date": "11/18/2026",
+      "amount": "$125.00",
+      "contributor": "Donaghue, Brian"
+    },
+    "17951": {
+      "date": "10/19/2026",
+      "amount": "$200.00",
+      "contributor": "Bell, Kathy"
+    },
+    "17957": {
+      "date": "11/10/2026",
+      "amount": "$31.00",
+      "contributor": "Oates, Susan"
+    },
+    "17960": {
+      "date": "10/19/2026",
+      "amount": "$100.00",
+      "contributor": "Falcetano, William"
+    },
+    "17966": {
+      "date": "4/28/2025",
+      "amount": "$500.00",
+      "contributor": "Massachusetts Association of Realtors, Inc"
+    },
+    "17967": {
+      "date": "9/21/2026",
+      "amount": "$100.00",
+      "contributor": "Assefa, Sarah"
+    },
+    "17968": {
+      "date": "3/5/2025",
+      "amount": "$7.00",
+      "contributor": "Griffin, Brandon James"
+    },
+    "17971": {
+      "date": "11/25/2026",
+      "amount": "$100.00",
+      "contributor": "Ahern, Charles"
+    },
+    "17975": {
+      "date": "3/3/2025",
+      "amount": "$50.00",
+      "contributor": "Td Bank, Td Bank"
+    },
+    "17977": {
+      "date": "4/10/2025",
+      "amount": "$5,236.99",
+      "contributor": "May, Heather"
+    },
+    "17978": {
+      "date": "10/21/2026",
+      "amount": "$100.00",
+      "contributor": "Corcoran, Douglas"
+    },
+    "17979": {
+      "date": "7/16/2025",
+      "amount": "$48.03",
+      "contributor": "DeLorey, James"
+    },
+    "17981": {
+      "date": "11/24/2026",
+      "amount": "$100.00",
+      "contributor": "Bridges, Mary"
+    },
+    "17984": {
+      "date": "5/5/2025",
+      "amount": "$117.88",
+      "contributor": "Hopkinton DEMTC, Hdtc"
+    },
+    "17986": {
+      "date": "11/23/2026",
+      "amount": "$250.00",
+      "contributor": "Lepore, John"
+    },
+    "17987": {
+      "date": "4/23/2025",
+      "amount": "$13.00",
+      "contributor": "M&t Bank"
+    },
+    "17988": {
+      "date": "4/29/2025",
+      "amount": "$1,500.00",
+      "contributor": "Yanovsky, Vladislav"
+    },
+    "17993": {
+      "date": "11/17/2026",
+      "amount": "$0.46",
+      "contributor": "Td Bank"
+    },
+    "17996": {
+      "date": "1/6/2025",
+      "amount": "$50.00",
+      "contributor": "Lima, Alexandre"
+    },
+    "18008": {
+      "date": "10/27/2026",
+      "amount": "$400.00",
+      "contributor": "Bellucci, Mark"
+    },
+    "18009": {
+      "date": "12/2/2024",
+      "amount": "$950.00",
+      "contributor": "Vulcano, Michael"
+    },
+    "18012": {
+      "date": "4/29/2025",
+      "amount": "$25.00",
+      "contributor": "Fleurant, Catherine"
+    },
+    "18013": {
+      "date": "11/18/2026",
+      "amount": "$500.00",
+      "contributor": "Chin, George"
+    },
+    "18020": {
+      "date": "1/21/2025",
+      "amount": "$56,541.65",
+      "contributor": "Crogan-Camara, Kathleen"
+    },
+    "18022": {
+      "date": "12/20/2025",
+      "amount": "$2,232.64",
+      "contributor": "Raymond, Jeffrey"
+    },
+    "18024": {
+      "date": "9/30/2026",
+      "amount": "$70.00",
+      "contributor": "Foley, Lucia"
+    },
+    "18028": {
+      "date": "5/22/2026",
+      "amount": "$100.00",
+      "contributor": "Murphy, Sean M"
+    },
+    "18031": {
+      "date": "11/5/2026",
+      "amount": "$25.00",
+      "contributor": "Andruk, Eileen"
+    },
+    "18033": {
+      "date": "9/23/2026",
+      "amount": "$500.00",
+      "contributor": "McQuilken, Lucy"
+    },
+    "18040": {
+      "date": "11/25/2026",
+      "amount": "$100.00",
+      "contributor": "Armstrong, Cherian"
+    },
+    "18043": {
+      "date": "7/25/2025",
+      "amount": "$200.00",
+      "contributor": "Duncan, George"
+    },
+    "18047": {
+      "date": "9/16/2026",
+      "amount": "$1,996.00",
+      "contributor": "James, Grant"
+    },
+    "18049": {
+      "date": "2/13/2025",
+      "amount": "$2,505.18",
+      "contributor": "Fontaine, Fred"
+    },
+    "18053": {
+      "date": "12/16/2024",
+      "amount": "$728.00",
+      "contributor": "Coxswain Media LLC"
+    },
+    "18054": {
+      "date": "1/13/2025",
+      "amount": "$1,000.00",
+      "contributor": "Elkin, Michael"
+    },
+    "18059": {
+      "date": "11/3/2026",
+      "amount": "$104.10",
+      "contributor": "Cardin, Joan"
+    },
+    "18060": {
+      "date": "2/25/2026",
+      "amount": "$55.00",
+      "contributor": "Mackey, Jason"
+    },
+    "18065": {
+      "date": "12/23/2024",
+      "amount": "$122.84",
+      "contributor": "Jones, Micah"
+    },
+    "18072": {
+      "date": "11/13/2026",
+      "amount": "$500.00",
+      "contributor": "Plymouth County Republican Committee"
+    },
+    "18081": {
+      "date": "12/31/2025",
+      "amount": "$1,180.00",
+      "contributor": "Reed, Kevin"
+    },
+    "18083": {
+      "date": "9/25/2026",
+      "amount": "$250.00",
+      "contributor": "Koh, Dan"
+    },
+    "18090": {
+      "date": "7/31/2026",
+      "amount": "$90.00",
+      "contributor": "Escobar, Steven"
+    },
+    "18093": {
+      "date": "10/27/2026",
+      "amount": "$50.00",
+      "contributor": "O'Neill, Brendan"
+    },
+    "18094": {
+      "date": "11/16/2026",
+      "amount": "$436.06",
+      "contributor": "Lundeen, Catherine"
+    },
+    "18096": {
+      "date": "10/10/2026",
+      "amount": "$50.00",
+      "contributor": "Campbell, Brian"
+    },
+    "18097": {
+      "date": "11/4/2026",
+      "amount": "$250.00",
+      "contributor": "Crowley, Lee Ann"
+    },
+    "18108": {
+      "date": "10/23/2026",
+      "amount": "$52.05",
+      "contributor": "Piazza, Vinny"
+    },
+    "18116": {
+      "date": "10/29/2026",
+      "amount": "$100.00",
+      "contributor": "Amaral, Barry"
+    },
+    "18126": {
+      "date": "9/25/2026",
+      "amount": "$28.95",
+      "contributor": "-, Actblue"
+    },
+    "18127": {
+      "date": "10/21/2026",
+      "amount": "$100.00",
+      "contributor": "Trieff, Sheila"
+    },
+    "18128": {
+      "date": "10/13/2026",
+      "amount": "$500.00",
+      "contributor": "Osman, Yasir"
+    },
+    "18129": {
+      "date": "10/30/2026",
+      "amount": "$100.00",
+      "contributor": "Taylor, Todd"
+    },
+    "18138": {
+      "date": "11/5/2026",
+      "amount": "$100.00",
+      "contributor": "Aft Massachusetts Operating"
+    },
+    "18146": {
+      "date": "4/8/2025",
+      "amount": "$6,347.20",
+      "contributor": "Fox Alfano, Kathleen"
+    },
+    "18147": {
+      "date": "11/19/2025",
+      "amount": "$255.69",
+      "contributor": "Phillips, Mitch"
+    },
+    "18152": {
+      "date": "11/25/2026",
+      "amount": "$250.00",
+      "contributor": "Koh, Daniel"
+    },
+    "18166": {
+      "date": "10/28/2025",
+      "amount": "$105.00",
+      "contributor": "DeSimone, Cathleen"
+    },
+    "18168": {
+      "date": "10/21/2026",
+      "amount": "$50.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "18169": {
+      "date": "10/7/2025",
+      "amount": "$100.00",
+      "contributor": "Committee To Elect, Khrystian King"
+    },
+    "18172": {
+      "date": "7/17/2026",
+      "amount": "$200.00",
+      "contributor": "Devine, James"
+    },
+    "18173": {
+      "date": "3/29/2025",
+      "amount": "$493.92",
+      "contributor": "Amaral, Carmen"
+    },
+    "18185": {
+      "date": "2/5/2026",
+      "amount": "$125.29",
+      "contributor": "Krol, John"
+    },
+    "18199": {
+      "date": "7/20/2025",
+      "amount": "$5.00",
+      "contributor": "Angell, Thomas"
+    },
+    "18209": {
+      "date": "10/30/2026",
+      "amount": "$0.07",
+      "contributor": "Community Credit Union"
+    },
+    "18215": {
+      "date": "11/14/2025",
+      "amount": "$50.00",
+      "contributor": "Crowley, Lisa"
+    },
+    "18231": {
+      "date": "11/8/2025",
+      "amount": "$100.00",
+      "contributor": "McFarlane, Susan"
+    },
+    "18237": {
+      "date": "11/11/2026",
+      "amount": "$100.00",
+      "contributor": "Becker, Adam"
+    },
+    "18238": {
+      "date": "10/29/2025",
+      "amount": "$911.70",
+      "contributor": "Reynolds, Daniel"
+    },
+    "18244": {
+      "date": "11/10/2025",
+      "amount": "$100.00",
+      "contributor": "Andors, Jessica"
+    },
+    "18247": {
+      "date": "12/23/2025",
+      "amount": "$100.00",
+      "contributor": "Chaffin, David"
+    },
+    "18256": {
+      "date": "2/25/2025",
+      "amount": "$70.00",
+      "contributor": "Waltham Boys & Girls Club"
+    },
+    "18257": {
+      "date": "11/5/2026",
+      "amount": "$100.00",
+      "contributor": "Barur Rajeshkumar Committee"
+    },
+    "18261": {
+      "date": "10/28/2026",
+      "amount": "$50.00",
+      "contributor": "Buckley, Karen"
+    },
+    "18266": {
+      "date": "12/31/2024",
+      "amount": "$1,000.00",
+      "contributor": "Richardson, Leighton"
+    },
+    "18270": {
+      "date": "11/25/2026",
+      "amount": "$100.00",
+      "contributor": "Coffin, Meg"
+    },
+    "18276": {
+      "date": "11/18/2026",
+      "amount": "$25.00",
+      "contributor": "Doty, Nathan"
+    },
+    "18286": {
+      "date": "12/31/2025",
+      "amount": "$400.00",
+      "contributor": "Caro, Humberto"
+    },
+    "18294": {
+      "date": "3/2/2026",
+      "amount": "$3,278.28",
+      "contributor": "Dawes, Edmund"
+    },
+    "18304": {
+      "date": "1/29/2026",
+      "amount": "$770.00",
+      "contributor": "Norford, Katia"
+    },
+    "18326": {
+      "date": "10/19/2026",
+      "amount": "$25.00",
+      "contributor": "Abbott, Norman"
+    },
+    "18330": {
+      "date": "9/24/2026",
+      "amount": "$1.00",
+      "contributor": "Ouellette-crowley, Linda"
+    },
+    "18331": {
+      "date": "9/28/2026",
+      "amount": "$145.61",
+      "contributor": "Citizens Bank"
+    },
+    "18337": {
+      "date": "8/1/2026",
+      "amount": "$25.00",
+      "contributor": "Bergman, Jane"
+    },
+    "18341": {
+      "date": "4/21/2026",
+      "amount": "$100.00",
+      "contributor": "Espinola, Joseph"
+    },
+    "18344": {
+      "date": "10/28/2026",
+      "amount": "$2,656.25",
+      "contributor": "Connolly Printing"
+    },
+    "18345": {
+      "date": "11/18/2026",
+      "amount": "$1,000.00",
+      "contributor": "Barnas, Lindsay"
+    },
+    "18347": {
+      "date": "1/7/2025",
+      "amount": "$808.00",
+      "contributor": "Gomez, Chris"
+    },
+    "18353": {
+      "date": "2/19/2026",
+      "amount": "$86.86",
+      "contributor": "Saudade, Lori"
+    },
+    "18356": {
+      "date": "3/5/2025",
+      "amount": "$25.40",
+      "contributor": "Eagle Tribune, Let"
+    },
+    "18368": {
+      "date": "11/27/2026",
+      "amount": "$100.00",
+      "contributor": "Lortie, Dorothy"
+    },
+    "18370": {
+      "date": "11/6/2026",
+      "amount": "$100.00",
+      "contributor": "Spain, Bill"
+    },
+    "18371": {
+      "date": "9/4/2025",
+      "amount": "$500.00",
+      "contributor": "Nkimbeng, Fru"
+    },
+    "18389": {
+      "date": "10/16/2026",
+      "amount": "$17.46",
+      "contributor": "N/A, N/a"
+    },
+    "18391": {
+      "date": "8/13/2026",
+      "amount": "$700.00",
+      "contributor": "Skeens, Juwan"
+    },
+    "18399": {
+      "date": "11/25/2026",
+      "amount": "$250.00",
+      "contributor": "Barry, Steven"
+    },
+    "18401": {
+      "date": "10/8/2025",
+      "amount": "$700.00",
+      "contributor": "Naylor, Willie"
+    },
+    "18403": {
+      "date": "10/30/2025",
+      "amount": "$5,250.00",
+      "contributor": "Gayaud, Alix"
+    },
+    "18407": {
+      "date": "12/29/2025",
+      "amount": "$930.00",
+      "contributor": "Kibodya, Abdul-Kareem"
+    },
+    "18409": {
+      "date": "2/4/2026",
+      "amount": "$2,864.18",
+      "contributor": "Minton, Daniel"
+    },
+    "18413": {
+      "date": "2/28/2026",
+      "amount": "$0.03",
+      "contributor": "Workers Credit Union"
+    },
+    "18414": {
+      "date": "1/7/2026",
+      "amount": "$350.00",
+      "contributor": "Clemons, Lamont"
+    },
+    "18419": {
+      "date": "10/16/2026",
+      "amount": "$50.00",
+      "contributor": "ACEVEDO, Vladimir"
+    },
+    "18429": {
+      "date": "7/28/2025",
+      "amount": "$100.00",
+      "contributor": "Mahoney, Denise & Dan"
+    },
+    "18430": {
+      "date": "11/6/2025",
+      "amount": "$500.00",
+      "contributor": "Ruiz, Ceasar"
+    },
+    "18436": {
+      "date": "8/6/2026",
+      "amount": "$20.00",
+      "contributor": "Ferreira, Neal"
+    },
+    "18437": {
+      "date": "5/8/2026",
+      "amount": "$1,000.00",
+      "contributor": "Hsu, Peter"
+    },
+    "18441": {
+      "date": "10/13/2026",
+      "amount": "$6.00",
+      "contributor": "Mears, Elijah"
+    },
+    "18446": {
+      "date": "1/22/2026",
+      "amount": "$500.00",
+      "contributor": "Seiu Local 32bj United Adf Ma Gto Pac"
+    },
+    "18447": {
+      "date": "11/18/2026",
+      "amount": "$10.00",
+      "contributor": "Adrien, Gerly"
+    },
+    "18449": {
+      "date": "10/31/2025",
+      "amount": "$800.00",
+      "contributor": "Belmonte, Camille"
+    },
+    "18451": {
+      "date": "10/8/2026",
+      "amount": "$431.31",
+      "contributor": "Campbell, Scott"
+    },
+    "18453": {
+      "date": "10/6/2025",
+      "amount": "$50.00",
+      "contributor": "Malden Republican City Committee"
+    },
+    "18454": {
+      "date": "5/27/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "18456": {
+      "date": "7/21/2026",
+      "amount": "$500.00",
+      "contributor": "MA & No. New England Laborers' District Council 18456"
+    },
+    "18470": {
+      "date": "1/3/2025",
+      "amount": "$136.09",
+      "contributor": "Berland, Laura"
+    },
+    "18477": {
+      "date": "4/3/2026",
+      "amount": "$139.07",
+      "contributor": "M&t Bank"
+    },
+    "18482": {
+      "date": "7/3/2025",
+      "amount": "$100.00",
+      "contributor": "Cangialosi, Salvatore"
+    },
+    "18491": {
+      "date": "10/30/2025",
+      "amount": "$250.00",
+      "contributor": "Bricklayers and Allied Craftsmen Local No. 3"
+    },
+    "18497": {
+      "date": "11/27/2026",
+      "amount": "$1,000.00",
+      "contributor": "Cook, John"
+    },
+    "18499": {
+      "date": "12/1/2025",
+      "amount": "$10.00",
+      "contributor": "Del Rosario, Francis"
+    },
+    "18500": {
+      "date": "4/17/2025",
+      "amount": "$230.80",
+      "contributor": "Wornum, Rosalind"
+    },
+    "18501": {
+      "date": "11/25/2026",
+      "amount": "$250.00",
+      "contributor": "Pierce, William"
+    },
+    "18502": {
+      "date": "2/19/2026",
+      "amount": "$155.54",
+      "contributor": "Citizens Bank"
+    },
+    "18504": {
+      "date": "6/30/2026",
+      "amount": "$100.00",
+      "contributor": "Stewart-morales Committee"
+    },
+    "18510": {
+      "date": "5/28/2026",
+      "amount": "$500.00",
+      "contributor": "MA & No. New England Laborers District Council"
+    },
+    "18514": {
+      "date": "4/14/2026",
+      "amount": "$300.00",
+      "contributor": "Brasco, Paul"
+    },
+    "18518": {
+      "date": "12/15/2025",
+      "amount": "$200.00",
+      "contributor": "Epstein, Geoffrey"
+    },
+    "18521": {
+      "date": "9/15/2026",
+      "amount": "$500.00",
+      "contributor": "Keefe, Paul"
+    },
+    "18548": {
+      "date": "10/15/2025",
+      "amount": "$200.00",
+      "contributor": "Rochlin, Helen Frey"
+    },
+    "18557": {
+      "date": "9/30/2026",
+      "amount": "$25.00",
+      "contributor": "Breslow, Lori R"
+    },
+    "18559": {
+      "date": "11/13/2025",
+      "amount": "$1,562.59",
+      "contributor": "Lobovits, Alan"
+    },
+    "18561": {
+      "date": "10/22/2026",
+      "amount": "$5,480.67",
+      "contributor": "Hanratty, John"
+    },
+    "18565": {
+      "date": "12/5/2024",
+      "amount": "$400.00",
+      "contributor": "Cesar, Fernandez"
+    },
+    "18573": {
+      "date": "10/16/2025",
+      "amount": "$400.00",
+      "contributor": "Cortes, Fernando"
+    },
+    "18574": {
+      "date": "9/29/2025",
+      "amount": "$90.00",
+      "contributor": "DaCunha, Carlos"
+    },
+    "18575": {
+      "date": "10/16/2025",
+      "amount": "$100.00",
+      "contributor": "Saunders, Ian"
+    },
+    "18578": {
+      "date": "10/30/2026",
+      "amount": "$0.05",
+      "contributor": "Bristol County Savings Bank"
+    },
+    "18583": {
+      "date": "7/22/2026",
+      "amount": "$500.00",
+      "contributor": "Burke, James"
+    },
+    "18585": {
+      "date": "10/28/2026",
+      "amount": "$50.00",
+      "contributor": "Quinn, Judith"
+    },
+    "18601": {
+      "date": "3/3/2026",
+      "amount": "$50.00",
+      "contributor": "Blake, Kimberly"
+    },
+    "18610": {
+      "date": "3/7/2026",
+      "amount": "$6.00",
+      "contributor": "ANDRADE, Ana"
+    },
+    "18612": {
+      "date": "1/31/2025",
+      "amount": "$500.00",
+      "contributor": "NAGE"
+    },
+    "18640": {
+      "date": "4/2/2026",
+      "amount": "$270.02",
+      "contributor": "Nelson, Andrew"
+    },
+    "18642": {
+      "date": "11/9/2026",
+      "amount": "$150.00",
+      "contributor": "McDonald Jr., John J."
+    },
+    "18674": {
+      "date": "10/18/2025",
+      "amount": "$3,600.00",
+      "contributor": "Obrien, Daniel"
+    },
+    "18678": {
+      "date": "11/8/2026",
+      "amount": "$10.00",
+      "contributor": "Mannila, Eric"
+    },
+    "18680": {
+      "date": "9/29/2026",
+      "amount": "$20.00",
+      "contributor": "Besecker, Gabe"
+    },
+    "18682": {
+      "date": "3/21/2025",
+      "amount": "$11,450.00",
+      "contributor": "Hokanson, Scott"
+    },
+    "18685": {
+      "date": "11/11/2026",
+      "amount": "$100.00",
+      "contributor": "Aft Massachusetts"
+    },
+    "18688": {
+      "date": "4/14/2026",
+      "amount": "$35.00",
+      "contributor": "Ediger, Johanna"
+    },
+    "18689": {
+      "date": "11/3/2025",
+      "amount": "$2,986.23",
+      "contributor": "Wallace Spencer, Dee"
+    },
+    "18694": {
+      "date": "12/31/2025",
+      "amount": "$9,243.01",
+      "contributor": "Tashjian, Mark"
+    },
+    "18704": {
+      "date": "1/15/2026",
+      "amount": "$43,948.62",
+      "contributor": "Pirro III, Nicholas"
+    },
+    "18716": {
+      "date": "2/8/2025",
+      "amount": "$130.00",
+      "contributor": "Greylock Federal Credit Union"
+    },
+    "18729": {
+      "date": "3/10/2026",
+      "amount": "$1,000.00",
+      "contributor": "Renaud, Denise"
+    },
+    "18737": {
+      "date": "11/12/2025",
+      "amount": "$100.00",
+      "contributor": "Ali, Hussein"
+    },
+    "18740": {
+      "date": "10/28/2026",
+      "amount": "$1,000.00",
+      "contributor": "Jennis, Wendy"
+    },
+    "18745": {
+      "date": "10/28/2026",
+      "amount": "$5.00",
+      "contributor": "Hoelscher, Michael"
+    },
+    "18746": {
+      "date": "9/28/2026",
+      "amount": "$100.00",
+      "contributor": "Carpenito, James"
+    },
+    "18752": {
+      "date": "11/11/2026",
+      "amount": "$5.00",
+      "contributor": "Codair, Cheryl"
+    },
+    "18756": {
+      "date": "10/23/2026",
+      "amount": "$600.00",
+      "contributor": "Diamond, Sean"
+    },
+    "18758": {
+      "date": "3/31/2026",
+      "amount": "$100.00",
+      "contributor": "Angilly, Todd"
+    },
+    "18761": {
+      "date": "12/5/2024",
+      "amount": "$250.00",
+      "contributor": "Ma Republican House Pac"
+    },
+    "18762": {
+      "date": "10/28/2026",
+      "amount": "$50.00",
+      "contributor": "Medeiros, Paul"
+    },
+    "18767": {
+      "date": "9/2/2026",
+      "amount": "$255.23",
+      "contributor": "Carlton, Phelps"
+    },
+    "18768": {
+      "date": "6/4/2025",
+      "amount": "$97.04",
+      "contributor": "Cournan, Jane"
+    },
+    "18770": {
+      "date": "12/17/2024",
+      "amount": "$160.70",
+      "contributor": "Citizens"
+    },
+    "18772": {
+      "date": "11/25/2026",
+      "amount": "$75.00",
+      "contributor": "Tedesco, Carole"
+    },
+    "18775": {
+      "date": "9/21/2026",
+      "amount": "$850.00",
+      "contributor": "Luongo King, Malena"
+    },
+    "18788": {
+      "date": "11/5/2026",
+      "amount": "$50.00",
+      "contributor": "Silveira, Anne"
+    },
+    "18792": {
+      "date": "10/15/2026",
+      "amount": "$100.00",
+      "contributor": "Josefek, Michael"
+    },
+    "18793": {
+      "date": "9/9/2025",
+      "amount": "$1,072.00",
+      "contributor": "Minacci, Jamie"
+    },
+    "18800": {
+      "date": "12/31/2025",
+      "amount": "$65.16",
+      "contributor": "Onoroski, Joseph"
+    },
+    "18803": {
+      "date": "10/27/2026",
+      "amount": "$200.00",
+      "contributor": "Bosley, Dan"
+    },
+    "18811": {
+      "date": "12/6/2024",
+      "amount": "$4,100.00",
+      "contributor": "Jablon, Alexander"
+    },
+    "18814": {
+      "date": "1/1/2025",
+      "amount": "$719.35",
+      "contributor": "Condon, Krysten"
+    },
+    "18815": {
+      "date": "1/21/2025",
+      "amount": "$1,953.84",
+      "contributor": "DuPont, James"
+    },
+    "18816": {
+      "date": "10/29/2026",
+      "amount": "$100.00",
+      "contributor": "Sullivan, David"
+    },
+    "18817": {
+      "date": "12/9/2024",
+      "amount": "$1,116.30",
+      "contributor": "Dermody, William"
+    },
+    "18823": {
+      "date": "12/31/2025",
+      "amount": "$25.00",
+      "contributor": "Nethercote Hart, Sarah"
+    },
+    "18824": {
+      "date": "10/26/2026",
+      "amount": "$250.00",
+      "contributor": "Carpenters Local 346 Political Action Committee"
+    },
+    "18826": {
+      "date": "10/23/2026",
+      "amount": "$300.00",
+      "contributor": "Bellotti, Patricia"
+    },
+    "18829": {
+      "date": "10/30/2026",
+      "amount": "$100.00",
+      "contributor": "Taylor, Todd"
+    },
+    "18831": {
+      "date": "4/8/2026",
+      "amount": "$500.00",
+      "contributor": "Ma & NorthernNE Laborers' District Council Political Action Comm."
+    },
+    "18844": {
+      "date": "5/8/2025",
+      "amount": "$1,310.00",
+      "contributor": "Pires, Joseph"
+    },
+    "18847": {
+      "date": "8/14/2025",
+      "amount": "$5,195.36",
+      "contributor": "Gabriel, Faustina"
+    },
+    "18862": {
+      "date": "9/4/2026",
+      "amount": "$50.00",
+      "contributor": "Graham, Clinton"
+    },
+    "18870": {
+      "date": "10/11/2025",
+      "amount": "$2,825.00",
+      "contributor": "Cesar, Carlos"
+    },
+    "18877": {
+      "date": "7/28/2026",
+      "amount": "$208.34",
+      "contributor": "Kivi, Molly"
+    },
+    "18880": {
+      "date": "3/25/2025",
+      "amount": "$12,984.32",
+      "contributor": "Doherty, James"
+    },
+    "18885": {
+      "date": "10/30/2026",
+      "amount": "$100.00",
+      "contributor": "Taylor, Todd"
+    },
+    "18890": {
+      "date": "10/12/2025",
+      "amount": "$5,054.73",
+      "contributor": "Cannata, David"
+    },
+    "18891": {
+      "date": "10/9/2025",
+      "amount": "$200.00",
+      "contributor": "Hadley, Laura"
+    },
+    "18895": {
+      "date": "1/9/2025",
+      "amount": "$26.03",
+      "contributor": "Carvalho, Talen"
+    },
+    "18896": {
+      "date": "12/17/2024",
+      "amount": "$100.00",
+      "contributor": "Butler, Karla"
+    },
+    "18900": {
+      "date": "12/19/2024",
+      "amount": "$465.00",
+      "contributor": "Coxwain Media LLC, Radio Ads"
+    },
+    "18901": {
+      "date": "11/24/2025",
+      "amount": "$500.00",
+      "contributor": "Hernandez, John"
+    },
+    "18903": {
+      "date": "9/3/2025",
+      "amount": "$200.00",
+      "contributor": "Gendron, Steve & Kate"
+    },
+    "18905": {
+      "date": "10/2/2026",
+      "amount": "$1,300.00",
+      "contributor": "Thrasher, Christopher"
+    },
+    "18907": {
+      "date": "9/14/2026",
+      "amount": "$6,033.85",
+      "contributor": "Dibb, Sheila"
+    },
+    "18908": {
+      "date": "1/14/2026",
+      "amount": "$200.00",
+      "contributor": "Jean, Fana"
+    },
+    "18910": {
+      "date": "9/16/2026",
+      "amount": "$25.00",
+      "contributor": "Burke, Matthew"
+    },
+    "18911": {
+      "date": "11/25/2026",
+      "amount": "$50.00",
+      "contributor": "Sucher, Elizabeth"
+    },
+    "18923": {
+      "date": "8/5/2026",
+      "amount": "$25.00",
+      "contributor": "McDermott, Frederick"
+    },
+    "18931": {
+      "date": "11/12/2025",
+      "amount": "$20.00",
+      "contributor": "Pennette, Aleae"
+    },
+    "18932": {
+      "date": "11/5/2025",
+      "amount": "$25.00",
+      "contributor": "Johnston, Peteer"
+    },
+    "18938": {
+      "date": "11/19/2025",
+      "amount": "$50.00",
+      "contributor": "Villaman, Yarlennys"
+    },
+    "18939": {
+      "date": "11/12/2025",
+      "amount": "$100.00",
+      "contributor": "Amanze, Benedict"
+    },
+    "18943": {
+      "date": "4/13/2026",
+      "amount": "$42.46",
+      "contributor": "Amazon"
+    },
+    "18945": {
+      "date": "2/11/2026",
+      "amount": "$50.00",
+      "contributor": "Hernandez, Jordan"
+    },
+    "18948": {
+      "date": "10/27/2026",
+      "amount": "$500.00",
+      "contributor": "Maini, Baltej"
+    },
+    "18949": {
+      "date": "11/19/2025",
+      "amount": "$250.00",
+      "contributor": "Sherrill, Charles"
+    },
+    "18950": {
+      "date": "2/25/2026",
+      "amount": "$150.00",
+      "contributor": "Abdoo, David"
+    },
+    "18952": {
+      "date": "1/27/2026",
+      "amount": "$250.00",
+      "contributor": "O'Connor, Jack"
+    },
+    "18954": {
+      "date": "7/8/2026",
+      "amount": "$100.00",
+      "contributor": "Gorin, Micah"
+    },
+    "18957": {
+      "date": "12/31/2025",
+      "amount": "$902.03",
+      "contributor": "Dombrowski, David"
+    },
+    "18958": {
+      "date": "7/31/2026",
+      "amount": "$250.00",
+      "contributor": "Epstein, Geoffrey"
+    },
+    "18960": {
+      "date": "8/26/2026",
+      "amount": "$30.53",
+      "contributor": "Square Space"
+    },
+    "18963": {
+      "date": "11/5/2025",
+      "amount": "$419.95",
+      "contributor": "Right To The City Vote"
+    },
+    "18965": {
+      "date": "5/4/2026",
+      "amount": "$268.30",
+      "contributor": "DeJesus, Sixto"
+    },
+    "18967": {
+      "date": "7/24/2026",
+      "amount": "$150.00",
+      "contributor": "Rosario, Nilson"
+    },
+    "18968": {
+      "date": "5/11/2026",
+      "amount": "$43.78",
+      "contributor": "Paypal"
+    },
+    "18969": {
+      "date": "4/1/2026",
+      "amount": "$200.00",
+      "contributor": "Gonzalez, Joesiah"
+    },
+    "18970": {
+      "date": "10/5/2026",
+      "amount": "$5,196,932.72",
+      "contributor": "Kraft, Josh"
+    },
+    "18973": {
+      "date": "11/3/2025",
+      "amount": "$40.00",
+      "contributor": "Genese, Frank"
+    },
+    "18981": {
+      "date": "6/9/2026",
+      "amount": "$1,000.00",
+      "contributor": "Maldonado, Francisco"
+    },
+    "18982": {
+      "date": "1/28/2026",
+      "amount": "$30.00",
+      "contributor": "Ameyaw, Emmanuel"
+    },
+    "18985": {
+      "date": "10/28/2026",
+      "amount": "$25.00",
+      "contributor": "Andrews, Denise"
+    },
+    "18986": {
+      "date": "12/3/2025",
+      "amount": "$6.00",
+      "contributor": "Kunhardt, Elizabeth"
+    },
+    "18998": {
+      "date": "2/26/2026",
+      "amount": "$26.86",
+      "contributor": "Amalgamated Bank"
+    },
+    "18999": {
+      "date": "11/1/2025",
+      "amount": "$250.00",
+      "contributor": "Dopp, Peter"
+    },
+    "19007": {
+      "date": "2/3/2026",
+      "amount": "$3,466.84",
+      "contributor": "Whitaker-Battle, Charles"
+    },
+    "19008": {
+      "date": "11/2/2025",
+      "amount": "$200.00",
+      "contributor": "Dolan, Jay"
+    },
+    "19009": {
+      "date": "9/5/2025",
+      "amount": "$250.00",
+      "contributor": "DAVIS, Kenneth"
+    },
+    "19010": {
+      "date": "11/12/2026",
+      "amount": "$10.00",
+      "contributor": "McLaughlin, Andrew"
+    },
+    "19017": {
+      "date": "9/5/2025",
+      "amount": "$500.00",
+      "contributor": "Boston Police Patrolmen's Association"
+    },
+    "19022": {
+      "date": "3/18/2025",
+      "amount": "$250.00",
+      "contributor": "Silvia, Nathan"
+    },
+    "19031": {
+      "date": "11/24/2026",
+      "amount": "$52.05",
+      "contributor": "Baker, Donald"
+    },
+    "19033": {
+      "date": "9/10/2025",
+      "amount": "$25.00",
+      "contributor": "Rose, Christine"
+    },
+    "19050": {
+      "date": "10/5/2026",
+      "amount": "$7,000.00",
+      "contributor": "Cervantes, Jose"
+    },
+    "19052": {
+      "date": "11/24/2026",
+      "amount": "$45.00",
+      "contributor": "Gil, Marlene"
+    },
+    "19061": {
+      "date": "1/2/2026",
+      "amount": "$100.00",
+      "contributor": "Fig City News"
+    },
+    "19063": {
+      "date": "9/25/2025",
+      "amount": "$25.00",
+      "contributor": "Iaccarino, Antonio"
+    },
+    "19067": {
+      "date": "11/16/2025",
+      "amount": "$200.00",
+      "contributor": "Radwin, Laurie"
+    },
+    "19074": {
+      "date": "6/21/2026",
+      "amount": "$1,000.00",
+      "contributor": "Toner, Daniel"
+    },
+    "19080": {
+      "date": "10/19/2026",
+      "amount": "$35.00",
+      "contributor": "Amaral, Gilbert"
+    },
+    "19095": {
+      "date": "11/17/2025",
+      "amount": "$300.00",
+      "contributor": "Bisio, Elizabeth"
+    },
+    "19096": {
+      "date": "9/9/2026",
+      "amount": "$100.00",
+      "contributor": "Silva, Manny"
+    },
+    "19098": {
+      "date": "12/11/2025",
+      "amount": "$104.48",
+      "contributor": "Brown, Ronald"
+    },
+    "19099": {
+      "date": "11/5/2025",
+      "amount": "$50.00",
+      "contributor": "Cotter, Joe"
+    },
+    "19103": {
+      "date": "10/29/2026",
+      "amount": "$592.43",
+      "contributor": "Ryan Committee, Virginia"
+    },
+    "19105": {
+      "date": "7/1/2026",
+      "amount": "$400.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "19111": {
+      "date": "4/18/2025",
+      "amount": "$25.00",
+      "contributor": "Steffano Jr, Joseph"
+    },
+    "19116": {
+      "date": "7/3/2026",
+      "amount": "$100.00",
+      "contributor": "Alison Leary For State Rep"
+    },
+    "19117": {
+      "date": "9/24/2025",
+      "amount": "$6.00",
+      "contributor": "Watson, Donniece"
+    },
+    "19124": {
+      "date": "10/13/2026",
+      "amount": "$100.00",
+      "contributor": "Committee To Elect Marc Laplante"
+    },
+    "19125": {
+      "date": "9/17/2025",
+      "amount": "$20.00",
+      "contributor": "Kelley, Eamon"
+    },
+    "19126": {
+      "date": "12/11/2025",
+      "amount": "$10.00",
+      "contributor": "Greene, Cynthia"
+    },
+    "19132": {
+      "date": "11/3/2025",
+      "amount": "$10.00",
+      "contributor": "Brennan, O?Neil"
+    },
+    "19134": {
+      "date": "7/24/2026",
+      "amount": "$100.00",
+      "contributor": "Paulin, Mitchell"
+    },
+    "19138": {
+      "date": "11/3/2025",
+      "amount": "$250.00",
+      "contributor": "Andrews, Eileen"
+    },
+    "19146": {
+      "date": "5/5/2026",
+      "amount": "$5,695.08",
+      "contributor": "Duclos, Jillian"
+    },
+    "19149": {
+      "date": "11/15/2026",
+      "amount": "$20.00",
+      "contributor": "Lee, Albert"
+    },
+    "19152": {
+      "date": "11/14/2025",
+      "amount": "$400.00",
+      "contributor": "Fernande, Cesar"
+    },
+    "19157": {
+      "date": "10/23/2025",
+      "amount": "$200.00",
+      "contributor": "Cook, Peter"
+    },
+    "19160": {
+      "date": "11/25/2026",
+      "amount": "$1,000.00",
+      "contributor": "Forte, Cheryl"
+    },
+    "19162": {
+      "date": "12/10/2025",
+      "amount": "$100.00",
+      "contributor": "Shoemaker, Edwyn"
+    },
+    "19163": {
+      "date": "9/19/2025",
+      "amount": "$100.00",
+      "contributor": "Dixon, Bruce"
+    },
+    "19172": {
+      "date": "9/3/2026",
+      "amount": "$1,000.00",
+      "contributor": "Finnegan, Catherine"
+    },
+    "19173": {
+      "date": "11/6/2025",
+      "amount": "$259.75",
+      "contributor": "ODonnell, Timo"
+    },
+    "19175": {
+      "date": "3/3/2026",
+      "amount": "$61.00",
+      "contributor": "Bernard P Iandoli, Bernard"
+    },
+    "19176": {
+      "date": "8/13/2026",
+      "amount": "$500.00",
+      "contributor": "MA & Northern NE Laborers' District Council Pol Action Comm"
+    },
+    "19189": {
+      "date": "12/24/2025",
+      "amount": "$1,500.00",
+      "contributor": "Rivkin, Stanislav"
+    },
+    "19190": {
+      "date": "9/9/2025",
+      "amount": "$100.00",
+      "contributor": "Herberholt, Bernard"
+    },
+    "19193": {
+      "date": "10/24/2025",
+      "amount": "$51.75",
+      "contributor": "McKee, Margaret"
+    },
+    "19195": {
+      "date": "11/7/2026",
+      "amount": "$5.00",
+      "contributor": "Chan, Christopher"
+    },
+    "19197": {
+      "date": "9/16/2026",
+      "amount": "$125.00",
+      "contributor": "Stapleton, James"
+    },
+    "19198": {
+      "date": "12/26/2025",
+      "amount": "$56.00",
+      "contributor": "Amalgamated Bank"
+    },
+    "19199": {
+      "date": "11/10/2025",
+      "amount": "$40.00",
+      "contributor": "Greenspan, Barry"
+    },
+    "19200": {
+      "date": "6/9/2025",
+      "amount": "$1.00",
+      "contributor": "McDuffie-stanziani, Andretti"
+    },
+    "19201": {
+      "date": "1/5/2026",
+      "amount": "$50.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "19202": {
+      "date": "12/31/2025",
+      "amount": "$150.00",
+      "contributor": "Glasheen, Kathleen"
+    },
+    "19205": {
+      "date": "9/1/2026",
+      "amount": "$1,000.00",
+      "contributor": "DELANEY, Charles"
+    },
+    "19207": {
+      "date": "10/23/2026",
+      "amount": "$260.25",
+      "contributor": "Hurley, Lindsey"
+    },
+    "19208": {
+      "date": "11/18/2026",
+      "amount": "$50.00",
+      "contributor": "Owens, Christopher"
+    },
+    "19211": {
+      "date": "9/1/2026",
+      "amount": "$25.00",
+      "contributor": "Reid, Richard"
+    },
+    "19212": {
+      "date": "8/28/2025",
+      "amount": "$230.00",
+      "contributor": "Thomas, Tuesday"
+    },
+    "19214": {
+      "date": "7/20/2026",
+      "amount": "$700.00",
+      "contributor": "Ghedi-Ehrlich, Elizabeth"
+    },
+    "19215": {
+      "date": "8/11/2025",
+      "amount": "$200.00",
+      "contributor": "Feinberg, Steven"
+    },
+    "19217": {
+      "date": "6/25/2026",
+      "amount": "$250.00",
+      "contributor": "Rutrick, Merry"
+    },
+    "19219": {
+      "date": "8/26/2026",
+      "amount": "$25.00",
+      "contributor": "Baker, Nicole"
+    },
+    "19220": {
+      "date": "11/22/2026",
+      "amount": "$250.00",
+      "contributor": "Millwrights Local Union 1121"
+    },
+    "19222": {
+      "date": "10/21/2026",
+      "amount": "$100.00",
+      "contributor": "Castle, Donald"
+    },
+    "19231": {
+      "date": "10/31/2025",
+      "amount": "$50.00",
+      "contributor": "Giraradi, Julissa"
+    },
+    "19234": {
+      "date": "2/9/2026",
+      "amount": "$1,103.67",
+      "contributor": "Iaccarino, Ari"
+    },
+    "19237": {
+      "date": "9/15/2026",
+      "amount": "$85.54",
+      "contributor": "Canuel Committee"
+    },
+    "19239": {
+      "date": "11/3/2025",
+      "amount": "$54.00",
+      "contributor": "Colarullo, Charles"
+    },
+    "19240": {
+      "date": "9/9/2026",
+      "amount": "$138.35",
+      "contributor": "Ionos"
+    },
+    "19245": {
+      "date": "6/24/2026",
+      "amount": "$500.00",
+      "contributor": "MA & No. New England Laborers' District Council"
+    },
+    "19248": {
+      "date": "10/14/2025",
+      "amount": "$50.00",
+      "contributor": "Gil, Amanda"
+    },
+    "19256": {
+      "date": "12/3/2025",
+      "amount": "$500.00",
+      "contributor": "Mass. State Uaw Pac Council"
+    },
+    "19257": {
+      "date": "4/7/2026",
+      "amount": "$23.99",
+      "contributor": "Enchanted Lion"
+    },
+    "19260": {
+      "date": "11/20/2026",
+      "amount": "$50.00",
+      "contributor": "Balsamo, Salvatore"
+    },
+    "19261": {
+      "date": "12/31/2025",
+      "amount": "$2,494.69",
+      "contributor": "Chaimanis, John"
+    },
+    "19262": {
+      "date": "11/3/2026",
+      "amount": "$100.00",
+      "contributor": "Dartmouth REPTC"
+    },
+    "19263": {
+      "date": "11/9/2025",
+      "amount": "$200.00",
+      "contributor": "Fleurissaint, Dieufort"
+    },
+    "19267": {
+      "date": "10/15/2026",
+      "amount": "$250.00",
+      "contributor": "Ardini, Stacey"
+    },
+    "19272": {
+      "date": "10/23/2025",
+      "amount": "$105.75",
+      "contributor": "Coady, Andrew"
+    },
+    "19279": {
+      "date": "11/25/2025",
+      "amount": "$1,487.00",
+      "contributor": "Kaplan, Hannah"
+    },
+    "19281": {
+      "date": "1/8/2026",
+      "amount": "$0.00",
+      "contributor": "McCauley, James"
+    },
+    "19284": {
+      "date": "10/25/2026",
+      "amount": "$100.00",
+      "contributor": "19581 Jamison Souza Committee"
+    },
+    "19285": {
+      "date": "10/16/2025",
+      "amount": "$200.00",
+      "contributor": "June, Ben"
+    },
+    "19287": {
+      "date": "8/12/2025",
+      "amount": "$7.00",
+      "contributor": "Calcutt, Dorothy"
+    },
+    "19288": {
+      "date": "11/5/2026",
+      "amount": "$104.48",
+      "contributor": "Fogarty, Janet"
+    },
+    "19291": {
+      "date": "9/30/2025",
+      "amount": "$100.00",
+      "contributor": "Choi, Yun-ju"
+    },
+    "19294": {
+      "date": "12/30/2025",
+      "amount": "$914.56",
+      "contributor": "Matos, Agustina"
+    },
+    "19295": {
+      "date": "10/8/2025",
+      "amount": "$100.00",
+      "contributor": "Devin, Daniel"
+    },
+    "19301": {
+      "date": "12/15/2025",
+      "amount": "$260.59",
+      "contributor": "Garrity, Bryn"
+    },
+    "19304": {
+      "date": "10/22/2025",
+      "amount": "$200.00",
+      "contributor": "Hiltpold, Brian"
+    },
+    "19305": {
+      "date": "10/27/2025",
+      "amount": "$84.84",
+      "contributor": "Brookline Bank"
+    },
+    "19307": {
+      "date": "9/8/2025",
+      "amount": "$800.00",
+      "contributor": "Carroll, Timothy"
+    },
+    "19308": {
+      "date": "11/5/2025",
+      "amount": "$102.86",
+      "contributor": "Burns, Brandon"
+    },
+    "19310": {
+      "date": "6/17/2026",
+      "amount": "$34.00",
+      "contributor": "Fernandes, Rose Renee"
+    },
+    "19313": {
+      "date": "8/11/2025",
+      "amount": "$50.00",
+      "contributor": "Genatossio, Leo"
+    },
+    "19317": {
+      "date": "10/29/2026",
+      "amount": "$250.00",
+      "contributor": "Plumbers Local Union 12"
+    },
+    "19320": {
+      "date": "12/30/2025",
+      "amount": "$150.00",
+      "contributor": "Brasco, Wayne"
+    },
+    "19322": {
+      "date": "10/14/2025",
+      "amount": "$300.00",
+      "contributor": "Simon, Marc"
+    },
+    "19323": {
+      "date": "1/31/2026",
+      "amount": "$900.00",
+      "contributor": "Nelson, Judith"
+    },
+    "19325": {
+      "date": "6/1/2025",
+      "amount": "$50.00",
+      "contributor": "Clay, Steven"
+    },
+    "19326": {
+      "date": "11/19/2025",
+      "amount": "$200.00",
+      "contributor": "Degrace, Joseph"
+    },
+    "19327": {
+      "date": "8/15/2025",
+      "amount": "$200.00",
+      "contributor": "Shannon, Lucia"
+    },
+    "19330": {
+      "date": "12/12/2025",
+      "amount": "$40.00",
+      "contributor": "Battle, LaQueen"
+    },
+    "19332": {
+      "date": "9/2/2025",
+      "amount": "$100.00",
+      "contributor": "Coa, Moises"
+    },
+    "19333": {
+      "date": "1/20/2026",
+      "amount": "$373.24",
+      "contributor": "Figueroa, Isaac"
+    },
+    "19334": {
+      "date": "12/31/2025",
+      "amount": "$868.48",
+      "contributor": "Stoebel, Barbara"
+    },
+    "19335": {
+      "date": "9/13/2025",
+      "amount": "$25.00",
+      "contributor": "Acash, Ghazwan"
+    },
+    "19336": {
+      "date": "11/5/2025",
+      "amount": "$18.00",
+      "contributor": "Burstein For Brookline"
+    },
+    "19348": {
+      "date": "10/10/2025",
+      "amount": "$141.61",
+      "contributor": "Lima, Jonathan"
+    },
+    "19366": {
+      "date": "10/30/2026",
+      "amount": "$25.00",
+      "contributor": "Roulston, David"
+    },
+    "19367": {
+      "date": "11/5/2025",
+      "amount": "$27.00",
+      "contributor": "Barnes, Julia"
+    },
+    "19372": {
+      "date": "10/30/2025",
+      "amount": "$2,181.59",
+      "contributor": "NBCU"
+    },
+    "19373": {
+      "date": "10/9/2025",
+      "amount": "$50.00",
+      "contributor": "Vanasse, James"
+    },
+    "19374": {
+      "date": "11/8/2025",
+      "amount": "$250.00",
+      "contributor": "Massachusetts Bricklayers"
+    },
+    "19375": {
+      "date": "11/21/2025",
+      "amount": "$280.00",
+      "contributor": "Robinson, Kendra"
+    },
+    "19381": {
+      "date": "6/29/2026",
+      "amount": "$500.00",
+      "contributor": "MA and NO. New England Laborers' District Council"
+    },
+    "19395": {
+      "date": "8/16/2026",
+      "amount": "$25.00",
+      "contributor": "Comeau, Joan"
+    },
+    "19400": {
+      "date": "10/29/2026",
+      "amount": "$51.35",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "19419": {
+      "date": "10/29/2025",
+      "amount": "$100.00",
+      "contributor": "Boucher, Keith"
+    },
+    "19422": {
+      "date": "9/16/2026",
+      "amount": "$100.00",
+      "contributor": "Hubbard, Stacey"
+    },
+    "19424": {
+      "date": "10/30/2026",
+      "amount": "$150.00",
+      "contributor": "Meins, Gwen"
+    },
+    "19426": {
+      "date": "11/25/2026",
+      "amount": "$6.00",
+      "contributor": "Coyle, Marianne"
+    },
+    "19431": {
+      "date": "10/30/2026",
+      "amount": "$902.00",
+      "contributor": "Aggregated Unitemized Receipts"
+    },
+    "19442": {
+      "date": "10/31/2026",
+      "amount": "$100.00",
+      "contributor": "Barbaro, Henry"
+    },
+    "19447": {
+      "date": "11/5/2026",
+      "amount": "$150.00",
+      "contributor": "Lyne, Emmett"
+    },
+    "19450": {
+      "date": "11/20/2026",
+      "amount": "$500.00",
+      "contributor": "1199 SEIU - MA PAC"
+    },
+    "19460": {
+      "date": "11/19/2026",
+      "amount": "$200.00",
+      "contributor": "Hanson DEMTC"
+    },
+    "19471": {
+      "date": "8/25/2026",
+      "amount": "$150.00",
+      "contributor": "Storey, John"
+    },
+    "19528": {
+      "date": "11/20/2026",
+      "amount": "$500.00",
+      "contributor": "Local 509 Seiu Cop"
+    },
+    "19542": {
+      "date": "10/30/2026",
+      "amount": "$300.00",
+      "contributor": "Bianchi, Lawrence"
+    },
+    "19544": {
+      "date": "8/21/2026",
+      "amount": "$50.00",
+      "contributor": "Peter, Sturgeon"
+    },
+    "19563": {
+      "date": "9/8/2026",
+      "amount": "$34.96",
+      "contributor": "Kenna, Maggie"
+    },
+    "19564": {
+      "date": "10/22/2026",
+      "amount": "$50.00",
+      "contributor": "Coughlin, Sue"
+    },
+    "19569": {
+      "date": "11/4/2026",
+      "amount": "$1,000.00",
+      "contributor": "Jobin-leeds, Maria"
+    },
+    "19573": {
+      "date": "11/4/2026",
+      "amount": "$25.00",
+      "contributor": "River, Robin"
+    },
+    "19579": {
+      "date": "9/30/2026",
+      "amount": "$25.00",
+      "contributor": "OBrien Dagle, Kaetlyn"
+    },
+    "19580": {
+      "date": "10/28/2026",
+      "amount": "$100.00",
+      "contributor": "Anaya, Stephen"
+    },
+    "19581": {
+      "date": "10/29/2026",
+      "amount": "$500.00",
+      "contributor": "House Victory Fund"
+    },
+    "19582": {
+      "date": "10/26/2026",
+      "amount": "$250.00",
+      "contributor": "Abington REPTC"
+    },
+    "19583": {
+      "date": "11/19/2026",
+      "amount": "$500.00",
+      "contributor": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm."
+    },
+    "19588": {
+      "date": "11/4/2026",
+      "amount": "$1,000.00",
+      "contributor": "Jobin-leeds, Maria"
+    },
+    "19589": {
+      "date": "8/11/2026",
+      "amount": "$100.00",
+      "contributor": "Thomann, Margaux"
+    },
+    "19593": {
+      "date": "11/3/2026",
+      "amount": "$25.00",
+      "contributor": "Mack, James"
+    },
+    "19596": {
+      "date": "10/30/2026",
+      "amount": "$0.83",
+      "contributor": "Cape Ann Savings Bank"
+    },
+    "19616": {
+      "date": "9/24/2026",
+      "amount": "$104.10",
+      "contributor": "Clark, Anthony"
+    },
+    "19621": {
+      "date": "9/30/2026",
+      "amount": "$100.00",
+      "contributor": "Thompson, Jeffrey"
+    },
+    "19623": {
+      "date": "9/23/2026",
+      "amount": "$450.00",
+      "contributor": "Rajeshkumar, Barur"
+    },
+    "19628": {
+      "date": "11/1/2026",
+      "amount": "$104.48",
+      "contributor": "Colburn, Robert"
+    },
+    "19629": {
+      "date": "10/15/2026",
+      "amount": "$500.00",
+      "contributor": "Powell, Deana"
+    },
+    "19633": {
+      "date": "11/10/2026",
+      "amount": "$25.00",
+      "contributor": "Long-bellil, Linda"
+    },
+    "19635": {
+      "date": "11/3/2026",
+      "amount": "$25.00",
+      "contributor": "Harper, Olivia"
+    },
+    "19644": {
+      "date": "6/24/2026",
+      "amount": "$193.90",
+      "contributor": "Tebbetts, Ken"
+    },
+    "19657": {
+      "date": "9/23/2026",
+      "amount": "$10.00",
+      "contributor": "Osterman, Alexandra"
+    },
+    "19658": {
+      "date": "8/10/2026",
+      "amount": "$50.00",
+      "contributor": "Lapenas, Cara"
+    },
+    "19661": {
+      "date": "9/28/2026",
+      "amount": "$150.00",
+      "contributor": "CTE Maura Healey"
+    },
+    "19662": {
+      "date": "9/15/2026",
+      "amount": "$20.00",
+      "contributor": "Porcelli, Regan"
+    },
+    "19668": {
+      "date": "9/24/2026",
+      "amount": "$500.00",
+      "contributor": "Keches, George"
+    },
+    "19671": {
+      "date": "10/20/2026",
+      "amount": "$24.34",
+      "contributor": "Lewis, Susan"
+    },
+    "19672": {
+      "date": "2/13/2026",
+      "amount": "$2,500.00",
+      "contributor": "Graves, Daniel"
+    },
+    "19676": {
+      "date": "9/2/2026",
+      "amount": "$100.00",
+      "contributor": "Barker, John"
+    },
+    "19677": {
+      "date": "9/16/2026",
+      "amount": "$5.00",
+      "contributor": "Link.Com"
+    },
+    "19678": {
+      "date": "9/6/2026",
+      "amount": "$50.00",
+      "contributor": "Crowley, David"
+    },
+    "19680": {
+      "date": "9/4/2026",
+      "amount": "$250.00",
+      "contributor": "Recupero, Thomas"
+    },
+    "19681": {
+      "date": "11/20/2026",
+      "amount": "$154.78",
+      "contributor": "Andrade, Peter"
+    },
+    "19682": {
+      "date": "11/25/2026",
+      "amount": "$45.00",
+      "contributor": "Goulandris, John"
+    },
+    "19684": {
+      "date": "10/22/2026",
+      "amount": "$200.00",
+      "contributor": "Aguiar, Kevin"
+    },
+    "19685": {
+      "date": "9/2/2026",
+      "amount": "$20.00",
+      "contributor": "Seaman, Amanda"
+    },
+    "19687": {
+      "date": "9/30/2026",
+      "amount": "$1.17",
+      "contributor": "Workers Credit Union"
+    },
+    "19688": {
+      "date": "9/3/2026",
+      "amount": "$200.00",
+      "contributor": "Curtis, Larry"
+    },
+    "19691": {
+      "date": "10/28/2026",
+      "amount": "$100.00",
+      "contributor": "Kreinbring, Devin"
+    },
+    "19696": {
+      "date": "9/7/2026",
+      "amount": "$20.00",
+      "contributor": "Ferlisi, Kathryn"
+    },
+    "19697": {
+      "date": "11/9/2026",
+      "amount": "$250.00",
+      "contributor": "Deborah, M Shriver"
+    },
+    "19699": {
+      "date": "10/20/2026",
+      "amount": "$25.00",
+      "contributor": "Hancock, Julie"
+    },
+    "19701": {
+      "date": "10/21/2026",
+      "amount": "$50.00",
+      "contributor": "Costa, Robert"
+    },
+    "19709": {
+      "date": "10/16/2026",
+      "amount": "$300.00",
+      "contributor": "Santander"
+    },
+    "19711": {
+      "date": "8/28/2026",
+      "amount": "$35.00",
+      "contributor": "Citizens Bank"
+    },
+    "19713": {
+      "date": "11/12/2026",
+      "amount": "$50.00",
+      "contributor": "Johnson, Timothy"
+    },
+    "19715": {
+      "date": "11/23/2026",
+      "amount": "$500.00",
+      "contributor": "Local 509 Service Employees Int'l Union Comm on Pol Ed, MA Workers' Pol Action Comm."
+    },
+    "19716": {
+      "date": "10/23/2026",
+      "amount": "$1,000.00",
+      "contributor": "NOW, Deposit"
+    },
+    "19722": {
+      "date": "10/29/2026",
+      "amount": "$50.00",
+      "contributor": "Eshelman, Jill"
+    },
+    "19723": {
+      "date": "11/2/2026",
+      "amount": "$150.00",
+      "contributor": "Caufield, Susan"
+    },
+    "19728": {
+      "date": "8/31/2026",
+      "amount": "$50.00",
+      "contributor": "Haines, Chris"
+    },
+    "19729": {
+      "date": "9/29/2026",
+      "amount": "$10.00",
+      "contributor": "Bartnicki, Lisa"
+    },
+    "19730": {
+      "date": "10/6/2026",
+      "amount": "$100.00",
+      "contributor": "Greenhalgh Jr, John"
+    },
+    "19736": {
+      "date": "10/26/2026",
+      "amount": "$500.00",
+      "contributor": "House Victory Fund Political Action Committee"
+    },
+    "19740": {
+      "date": "11/18/2026",
+      "amount": "$25.00",
+      "contributor": "Driscoll, Megan"
+    },
+    "19744": {
+      "date": "10/27/2026",
+      "amount": "$293.96",
+      "contributor": "Uz Marketing"
+    },
+    "19751": {
+      "date": "9/3/2026",
+      "amount": "$150.00",
+      "contributor": "Bowles, Priscilla"
+    },
+    "19754": {
+      "date": "11/19/2026",
+      "amount": "$500.00",
+      "contributor": "Seiu Local 509 Cope"
+    },
+    "19765": {
+      "date": "8/7/2026",
+      "amount": "$13,000.00",
+      "contributor": "Anctil, Robert"
+    },
+    "19777": {
+      "date": "10/5/2026",
+      "amount": "$6.00",
+      "contributor": "Talvi, Matt"
+    },
+    "19779": {
+      "date": "8/26/2026",
+      "amount": "$50.00",
+      "contributor": "Kelly, Tracey"
+    },
+    "19784": {
+      "date": "11/21/2026",
+      "amount": "$250.00",
+      "contributor": "Cribbins, Cindy"
+    },
+    "19787": {
+      "date": "10/28/2026",
+      "amount": "$10.00",
+      "contributor": "Johnson, Erin"
+    },
+    "19797": {
+      "date": "8/25/2026",
+      "amount": "$50.00",
+      "contributor": "LaFauci, Trevor"
+    },
+    "19808": {
+      "date": "10/13/2026",
+      "amount": "$50.00",
+      "contributor": "Pereira, Alvaro"
+    },
+    "19817": {
+      "date": "8/28/2026",
+      "amount": "$500.00",
+      "contributor": "Cinetti, Curtis"
+    },
+    "19818": {
+      "date": "11/16/2026",
+      "amount": "$5,000.00",
+      "contributor": "Kelly, Daniel"
+    },
+    "19829": {
+      "date": "6/16/2026",
+      "amount": "$50.00",
+      "contributor": "Casey, Liam"
+    },
+    "19836": {
+      "date": "8/24/2026",
+      "amount": "$50.00",
+      "contributor": "Brooks, Ferris"
+    },
+    "19841": {
+      "date": "11/21/2026",
+      "amount": "$2,998.27",
+      "contributor": "Hall, Jon"
+    },
+    "19849": {
+      "date": "8/30/2026",
+      "amount": "$96.05",
+      "contributor": "Panda, Jason"
+    },
+    "19853": {
+      "date": "9/30/2026",
+      "amount": "$1,000.00",
+      "contributor": "Brown, Catherine"
+    },
+    "19863": {
+      "date": "11/2/2026",
+      "amount": "$50.00",
+      "contributor": "Arce, Joann"
+    },
+    "19864": {
+      "date": "9/1/2026",
+      "amount": "$100.00",
+      "contributor": "Brian, Lucenta"
+    },
+    "19865": {
+      "date": "6/22/2026",
+      "amount": "$25.00",
+      "contributor": "Foley, Stephen"
+    },
+    "19866": {
+      "date": "10/10/2026",
+      "amount": "$38.25",
+      "contributor": "Candelario Gonzalez, Jose"
+    },
+    "19867": {
+      "date": "10/7/2026",
+      "amount": "$200.00",
+      "contributor": "Herzig, Thomas"
+    },
+    "19878": {
+      "date": "9/24/2026",
+      "amount": "$500.00",
+      "contributor": "Checo, Harry"
+    },
+    "19881": {
+      "date": "11/11/2026",
+      "amount": "$500.00",
+      "contributor": "DeBArros, Marco"
+    }
+  }
+}
