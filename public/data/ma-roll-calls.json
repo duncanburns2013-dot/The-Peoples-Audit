@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-11-27T19:36:08.260Z",
+  "fetchedAt": "2026-12-02T07:49:56.047Z",
   "generalCourt": 194,
   "billsScanned": 1500,
-  "billsTotal": 9036,
+  "billsTotal": 9044,
   "sampleStrategy": "seeded-random-750-per-chamber (seed 194)",
   "budgetTruncated": false,
   "preservedFromCache": false,
   "recordedVotes": {
-    "house": 267,
+    "house": 272,
     "senate": 234,
-    "total": 501,
+    "total": 506,
     "highestNumber": {
       "house": 275,
       "senate": 241
@@ -18,28 +18,46 @@
     "exact": true
   },
   "totals": {
-    "actions": 8585,
-    "rollCalls": 103,
-    "voicePasses": 1966,
-    "procedural": 6516
+    "actions": 8432,
+    "rollCalls": 81,
+    "voicePasses": 1879,
+    "procedural": 6472
   },
   "sampleRatios": {
-    "rollCallShare": 0.049782503624939585,
-    "voicePassShare": 0.9502174963750604
+    "rollCallShare": 0.0413265306122449,
+    "voicePassShare": 0.9586734693877551
   },
   "sessionEstimate": {
-    "recordedVotesExact": 501,
-    "voicePassesEstimated": 11843,
-    "decisiveActionsEstimated": 12344,
-    "scaleFactor": 6.024,
-    "basis": "recorded votes enumerated exactly; voice passages extrapolated from a seeded random 1500-bill sample of 9036"
+    "recordedVotesExact": 506,
+    "voicePassesEstimated": 11329,
+    "decisiveActionsEstimated": 11835,
+    "scaleFactor": 6.029,
+    "basis": "recorded votes enumerated exactly; voice passages extrapolated from a seeded random 1500-bill sample of 9044"
   },
   "ratios": {
-    "rollCallShare": 0.04058651976668827,
-    "voicePassShare": 0.9594134802333117,
+    "rollCallShare": 0.0427545416138572,
+    "voicePassShare": 0.9572454583861428,
     "basis": "session-wide"
   },
   "recentRollCalls": [
+    {
+      "billNumber": "H5700",
+      "title": "An Act making appropriations for the fiscal year 2026 to provide for supplementing certain existing appropriations and for certain other activities and projects",
+      "branch": "Senate",
+      "date": "11/5/2026",
+      "action": "Passed to be engrossed -see Roll Call #241 (Yeas 35 to Nays 4)",
+      "yeas": 35,
+      "nays": 4
+    },
+    {
+      "billNumber": "H5700",
+      "title": "An Act making appropriations for the fiscal year 2026 to provide for supplementing certain existing appropriations and for certain other activities and projects",
+      "branch": "House",
+      "date": "10/21/2026",
+      "action": "Passed to be engrossed - 152 YEAS to 0 NAYS ( See YEA and NAY No. 275 )",
+      "yeas": 152,
+      "nays": 0
+    },
     {
       "billNumber": "S2726",
       "title": "An Act regarding free expression ",
@@ -48,6 +66,96 @@
       "action": "Enacted - 156 YEAS to 1 NAYS ( See YEA and NAY No. 254 )",
       "yeas": 156,
       "nays": 1
+    },
+    {
+      "billNumber": "S3188",
+      "title": "An Act authorizing the Buzzards Bay Water District to convey non-exclusive easements over a certain parcel of land",
+      "branch": "House",
+      "date": "7/31/2026",
+      "action": "Enacted - 152 YEAS to 0 NAYS ( See YEA and NAY No. 265 )",
+      "yeas": 152,
+      "nays": 0
+    },
+    {
+      "billNumber": "S3188",
+      "title": "An Act authorizing the Buzzards Bay Water District to convey non-exclusive easements over a certain parcel of land",
+      "branch": "Senate",
+      "date": "7/31/2026",
+      "action": "Enacted -see Roll Call #233 (Yeas 38 to Nays 1)",
+      "yeas": 38,
+      "nays": 1
+    },
+    {
+      "billNumber": "H5627",
+      "title": "An Act to improve Massachusetts home care",
+      "branch": "House",
+      "date": "7/31/2026",
+      "action": "Committee of conference report accepted - 157 YEAS to 0 NAYS ( See YEA and NAY No. 259 )",
+      "yeas": 157,
+      "nays": 0
+    },
+    {
+      "billNumber": "H5627",
+      "title": "An Act to improve Massachusetts home care",
+      "branch": "Senate",
+      "date": "7/31/2026",
+      "action": "Committee of conference report accepted, in concurrence -see Roll Call #228 (Yeas 40 to Nays 0)",
+      "yeas": 40,
+      "nays": 0
+    },
+    {
+      "billNumber": "H5627",
+      "title": "An Act to improve Massachusetts home care",
+      "branch": "House",
+      "date": "7/31/2026",
+      "action": "Enacted - 157 YEAS to 0 NAYS ( See YEA and NAY No. 260 )",
+      "yeas": 157,
+      "nays": 0
+    },
+    {
+      "billNumber": "S2968",
+      "title": "An Act authorizing the Commonwealth of Massachusetts, acting by and through its Division of Capital Asset Management and Maintenance, to grant permanent easements over certain land in the town of Milton for highway purposes",
+      "branch": "House",
+      "date": "7/31/2026",
+      "action": "Enacted - 152 YEAS to 0 NAYS ( See YEA and NAY No. 268 )",
+      "yeas": 152,
+      "nays": 0
+    },
+    {
+      "billNumber": "S2968",
+      "title": "An Act authorizing the Commonwealth of Massachusetts, acting by and through its Division of Capital Asset Management and Maintenance, to grant permanent easements over certain land in the town of Milton for highway purposes",
+      "branch": "Senate",
+      "date": "7/31/2026",
+      "action": "Enacted -see Roll Call #236 (Yeas 39 to Nays 0)",
+      "yeas": 39,
+      "nays": 0
+    },
+    {
+      "billNumber": "H5616",
+      "title": "An Act authorizing the Massachusetts Department of Transportation to take easements over certain land located in the city of Woburn and the town of Burlington held in trust by the city of Boston for the Mary P. C. Cummings Testamentary Trust for highway purposes\r\n",
+      "branch": "House",
+      "date": "7/30/2026",
+      "action": "Enacted - 158 YEAS to 0 NAYS ( See YEA and NAY No. 250 )",
+      "yeas": 158,
+      "nays": 0
+    },
+    {
+      "billNumber": "H5616",
+      "title": "An Act authorizing the Massachusetts Department of Transportation to take easements over certain land located in the city of Woburn and the town of Burlington held in trust by the city of Boston for the Mary P. C. Cummings Testamentary Trust for highway purposes\r\n",
+      "branch": "Senate",
+      "date": "7/30/2026",
+      "action": "Enacted -see Roll Call #227 (Yeas 39 to Nays 0)",
+      "yeas": 39,
+      "nays": 0
+    },
+    {
+      "billNumber": "S3052",
+      "title": "An Act authorizing the town of Dighton to use a portion of conservation land for public way purposes.",
+      "branch": "Senate",
+      "date": "7/30/2026",
+      "action": "Enacted -see Roll Call #218 (Yeas 39 to Nays 0)",
+      "yeas": 39,
+      "nays": 0
     },
     {
       "billNumber": "H4992",
@@ -68,30 +176,93 @@
       "nays": 0
     },
     {
-      "billNumber": "S3141",
-      "title": "An Act relative to primary care for you",
+      "billNumber": "H5467",
+      "title": "An Act authorizing the transfer of certain parcels of land in the town of Weston from the Weston conservation commission to the select board",
       "branch": "House",
       "date": "7/30/2026",
-      "action": "Consolidated amendment A adopted - 158 YEAS to 0 NAYS ( See YEA and NAY No. 252 )",
+      "action": "Enacted - 158 YEAS to 0 NAYS ( See YEA and NAY No. 245 )",
       "yeas": 158,
       "nays": 0
     },
     {
-      "billNumber": "S3141",
-      "title": "An Act relative to primary care for you",
-      "branch": "House",
+      "billNumber": "H5467",
+      "title": "An Act authorizing the transfer of certain parcels of land in the town of Weston from the Weston conservation commission to the select board",
+      "branch": "Senate",
       "date": "7/30/2026",
-      "action": "Passed to be engrossed - 158 YEAS to 0 NAYS ( See YEA and NAY No. 253 )",
-      "yeas": 158,
+      "action": "Enacted -see Roll Call #224 (Yeas 39 to Nays 0)",
+      "yeas": 39,
       "nays": 0
     },
     {
-      "billNumber": "H5612",
-      "title": "An Act relative to home care services",
+      "billNumber": "S3200",
+      "title": "An Act promoting transparency and public access in state government",
+      "branch": "Senate",
+      "date": "7/30/2026",
+      "action": "Amendment #17 (Rausch) adopted -see Roll Call #215 (Yeas 40 to Nays 0)",
+      "yeas": 40,
+      "nays": 0
+    },
+    {
+      "billNumber": "S3200",
+      "title": "An Act promoting transparency and public access in state government",
+      "branch": "Senate",
+      "date": "7/30/2026",
+      "action": "Amendment #18 (Tarr) rejected -see Roll Call #216 (Yeas 6 to Nays 33)",
+      "yeas": 6,
+      "nays": 33
+    },
+    {
+      "billNumber": "S3052",
+      "title": "An Act authorizing the town of Dighton to use a portion of conservation land for public way purposes.",
       "branch": "House",
       "date": "7/29/2026",
-      "action": "Passed to be engrossed - 157 YEAS to 0 NAYS ( See YEA and NAY No. 238 )",
+      "action": "Enacted - 157 YEAS to 0 NAYS ( See YEA and NAY No. 237 )",
       "yeas": 157,
+      "nays": 0
+    },
+    {
+      "billNumber": "H5562",
+      "title": "An Act relative to economic development in the commonwealth",
+      "branch": "House",
+      "date": "7/8/2026",
+      "action": "Consolidated amendment A adopted - 145 YEAS to 6 NAYS ( See YEA and NAY No. 226 )",
+      "yeas": 145,
+      "nays": 6
+    },
+    {
+      "billNumber": "H5562",
+      "title": "An Act relative to economic development in the commonwealth",
+      "branch": "House",
+      "date": "7/8/2026",
+      "action": "Consolidated amendment B adopted - 151 YEAS to 0 NAYS ( See YEA and NAY No. 227 )",
+      "yeas": 151,
+      "nays": 0
+    },
+    {
+      "billNumber": "H5562",
+      "title": "An Act relative to economic development in the commonwealth",
+      "branch": "House",
+      "date": "7/8/2026",
+      "action": "Consolidated amendment C adopted - 151 YEAS to 0 NAYS ( See YEA and NAY No. 228 )",
+      "yeas": 151,
+      "nays": 0
+    },
+    {
+      "billNumber": "H5562",
+      "title": "An Act relative to economic development in the commonwealth",
+      "branch": "House",
+      "date": "7/8/2026",
+      "action": "Consolidated amendment D adopted - 150 YEAS to 0 NAYS ( See YEA and NAY No. 229 )",
+      "yeas": 150,
+      "nays": 0
+    },
+    {
+      "billNumber": "H5562",
+      "title": "An Act relative to economic development in the commonwealth",
+      "branch": "House",
+      "date": "7/8/2026",
+      "action": "Consolidated amendment E adopted - 149 YEAS to 0 NAYS ( See YEA and NAY No. 230 )",
+      "yeas": 149,
       "nays": 0
     },
     {
@@ -104,303 +275,118 @@
       "nays": 0
     },
     {
-      "billNumber": "S3141",
-      "title": "An Act relative to primary care for you",
-      "branch": "Senate",
-      "date": "6/18/2026",
-      "action": "Passed to be engrossed -see Roll Call #197 (Yeas 35 to Nays 4)",
-      "yeas": 35,
-      "nays": 4
+      "billNumber": "S2916",
+      "title": "An Act improving campaign finance reporting for statewide ballot questions ",
+      "branch": "House",
+      "date": "7/1/2026",
+      "action": "Passed to be engrossed -149 YEAS to 0 NAYS ( See YEA and NAY No. 222 )",
+      "yeas": 149,
+      "nays": 0
     },
     {
-      "billNumber": "S2726",
-      "title": "An Act regarding free expression ",
+      "billNumber": "S3064",
+      "title": "An Act to build resilience for Massachusetts communities",
       "branch": "House",
-      "date": "6/10/2026",
-      "action": "Amendment 3 rejected - 2 YEAS to 154 NAYS ( See YEA and NAY No. 209 )",
-      "yeas": 2,
-      "nays": 154
-    },
-    {
-      "billNumber": "S2726",
-      "title": "An Act regarding free expression ",
-      "branch": "House",
-      "date": "6/10/2026",
-      "action": "Amendment 4 rejected - 23 YEAS to 133 NAYS ( See YEA and NAY No. 210 )",
-      "yeas": 23,
-      "nays": 133
-    },
-    {
-      "billNumber": "S2726",
-      "title": "An Act regarding free expression ",
-      "branch": "House",
-      "date": "6/10/2026",
-      "action": "Passed to be engrossed - 153 YEAS to 3 NAYS ( See YEA and NAY No. 211 )",
+      "date": "6/17/2026",
+      "action": "Consolidated amendment A adopted - 153 YEAS to 0 NAYS ( See YEA and NAY No. 218 )",
       "yeas": 153,
-      "nays": 3
-    },
-    {
-      "billNumber": "S2563",
-      "title": "An Act amending certain laws relative to individuals with disabilities",
-      "branch": "House",
-      "date": "6/4/2026",
-      "action": "House concurred in the Senate further amendment with a still further amendment, see H5474 - 150 YEAS to 0 NAYS ( See YEA and NAY No. 204 )",
-      "yeas": 150,
       "nays": 0
     },
     {
-      "billNumber": "H4843",
-      "title": "An Act providing for the exchange of certain park land in the town of Lexington",
+      "billNumber": "S3064",
+      "title": "An Act to build resilience for Massachusetts communities",
       "branch": "House",
-      "date": "6/4/2026",
-      "action": "Enacted - 151 YEAS to 0 NAYS ( See YEA and NAY No. 203 )",
+      "date": "6/17/2026",
+      "action": "Consolidated amendment B adopted - 152 YEAS to 0 NAYS ( See YEA and NAY No. 219 )",
+      "yeas": 152,
+      "nays": 0
+    },
+    {
+      "billNumber": "S3064",
+      "title": "An Act to build resilience for Massachusetts communities",
+      "branch": "House",
+      "date": "6/17/2026",
+      "action": "Passed to be engrossed - 151 YEAS to 0 NAYS ( See YEA and NAY No. 220 )",
       "yeas": 151,
-      "nays": 0
-    },
-    {
-      "billNumber": "H4843",
-      "title": "An Act providing for the exchange of certain park land in the town of Lexington",
-      "branch": "Senate",
-      "date": "6/4/2026",
-      "action": "Enacted -see Roll Call #190 (Yeas 39 to Nays 0)",
-      "yeas": 39,
-      "nays": 0
-    },
-    {
-      "billNumber": "S3104",
-      "title": "RESOLUTIONS RESPONDING TO THE SUPREME JUDICIAL COURT’S ORDER OF MAY 7, 2026, AND ENHANCING GOVERNMENT TRANSPARENCY",
-      "branch": "Senate",
-      "date": "5/28/2026",
-      "action": "Adopted -see Roll Call #186 (Yeas 33 to Nays 6)",
-      "yeas": 33,
-      "nays": 6
-    },
-    {
-      "billNumber": "H5441",
-      "title": "An Act relative to newborn screenings for congenital cytomegalovirus",
-      "branch": "House",
-      "date": "5/20/2026",
-      "action": "Amendment 3 rejected - 1 YEAS to 154 NAYS ( See YEA and NAY No. 193 )",
-      "yeas": 1,
-      "nays": 154
-    },
-    {
-      "billNumber": "H5441",
-      "title": "An Act relative to newborn screenings for congenital cytomegalovirus",
-      "branch": "House",
-      "date": "5/20/2026",
-      "action": "Passed to be engrossed - 155 YEAS to 1 NAYS ( See YEA and NAY No. 194 )",
-      "yeas": 155,
-      "nays": 1
-    },
-    {
-      "billNumber": "S4",
-      "title": "An Act making appropriations for the fiscal year 2027 for the maintenance of the departments, boards, commissions, institutions, and certain activities of the commonwealth, for interest, sinking fund, and serial bond requirements, and for certain permanent improvements",
-      "branch": "Senate",
-      "date": "5/19/2026",
-      "action": "Amendment #423 (Velis) adopted -see Roll Call #159 (Yeas 39 to Nays 0)",
-      "yeas": 39,
-      "nays": 0
-    },
-    {
-      "billNumber": "S4",
-      "title": "An Act making appropriations for the fiscal year 2027 for the maintenance of the departments, boards, commissions, institutions, and certain activities of the commonwealth, for interest, sinking fund, and serial bond requirements, and for certain permanent improvements",
-      "branch": "Senate",
-      "date": "5/19/2026",
-      "action": "Amendment #179 (Rausch) adopted -see Roll Call #160 (Yeas 39 to Nays 0)",
-      "yeas": 39,
-      "nays": 0
-    },
-    {
-      "billNumber": "S4",
-      "title": "An Act making appropriations for the fiscal year 2027 for the maintenance of the departments, boards, commissions, institutions, and certain activities of the commonwealth, for interest, sinking fund, and serial bond requirements, and for certain permanent improvements",
-      "branch": "Senate",
-      "date": "5/19/2026",
-      "action": "Amendment #426 (Velis) adopted -see Roll Call #161 (Yeas 39 to Nays 0)",
-      "yeas": 39,
-      "nays": 0
-    },
-    {
-      "billNumber": "S4",
-      "title": "An Act making appropriations for the fiscal year 2027 for the maintenance of the departments, boards, commissions, institutions, and certain activities of the commonwealth, for interest, sinking fund, and serial bond requirements, and for certain permanent improvements",
-      "branch": "Senate",
-      "date": "5/19/2026",
-      "action": "Amendment #530 (Kennedy) adopted -see Roll Call #162 (Yeas 39 to Nays 0)",
-      "yeas": 39,
-      "nays": 0
-    },
-    {
-      "billNumber": "S4",
-      "title": "An Act making appropriations for the fiscal year 2027 for the maintenance of the departments, boards, commissions, institutions, and certain activities of the commonwealth, for interest, sinking fund, and serial bond requirements, and for certain permanent improvements",
-      "branch": "Senate",
-      "date": "5/19/2026",
-      "action": "Amendment #511 (Creem) adopted -see Roll Call #163 (Yeas 39 to Nays 0)",
-      "yeas": 39,
-      "nays": 0
-    },
-    {
-      "billNumber": "S3083",
-      "title": "Order relative to requesting the opinions of the Honorable Justices of the Supreme Judicial Court on important questions of law relative to promoting rule of law, oversight, trust and equal constitutional treatment",
-      "branch": "Senate",
-      "date": "5/7/2026",
-      "action": "Motion (Tarr) to suspend the rules does not prevail -- see Roll Call #153 (Yeas 5 to Nays 35)",
-      "yeas": 5,
-      "nays": 35
-    },
-    {
-      "billNumber": "S3072",
-      "title": "An Act promoting rule of law, oversight, trust and equal constitutional treatment",
-      "branch": "Senate",
-      "date": "5/7/2026",
-      "action": "Amendment #59 (Tarr) rejected -see Roll Call #154 (Yeas 5 to Nays 34)",
-      "yeas": 5,
-      "nays": 34
-    },
-    {
-      "billNumber": "S3072",
-      "title": "An Act promoting rule of law, oversight, trust and equal constitutional treatment",
-      "branch": "Senate",
-      "date": "5/7/2026",
-      "action": "Amendment #63 (Tarr) rejected -see Roll Call #155 (Yeas 7 to Nays 32)",
-      "yeas": 7,
-      "nays": 32
-    },
-    {
-      "billNumber": "S3072",
-      "title": "An Act promoting rule of law, oversight, trust and equal constitutional treatment",
-      "branch": "Senate",
-      "date": "5/7/2026",
-      "action": "Amendment #67 (Fattman) rejected -see Roll Call #156 (Yeas 10 to Nays 29)",
-      "yeas": 10,
-      "nays": 29
-    },
-    {
-      "billNumber": "S3050",
-      "title": "An Act to build resilience for Massachusetts communities",
-      "branch": "Senate",
-      "date": "4/15/2026",
-      "action": "Amendment #1 (Moore) adopted -see Roll Call #149 (Yeas 39 to Nays 0)",
-      "yeas": 39,
-      "nays": 0
-    },
-    {
-      "billNumber": "S3050",
-      "title": "An Act to build resilience for Massachusetts communities",
-      "branch": "Senate",
-      "date": "4/15/2026",
-      "action": "Amendment #2 (Lovely) adopted -see Roll Call #150 (Yeas 38 to Nays 0)",
-      "yeas": 38,
-      "nays": 0
-    },
-    {
-      "billNumber": "S2581",
-      "title": "An Act to promote student learning and mental health ",
-      "branch": "House",
-      "date": "4/8/2026",
-      "action": "Amendment 15 rejected - 27 YEAS to 128 NAYS ( See YEA and NAY No. 152 )",
-      "yeas": 27,
-      "nays": 128
-    },
-    {
-      "billNumber": "S2581",
-      "title": "An Act to promote student learning and mental health ",
-      "branch": "House",
-      "date": "4/8/2026",
-      "action": "Consolidated amendment A adopted - 155 YEAS to 0 NAYS ( See YEA and NAY No. 153 )",
-      "yeas": 155,
       "nays": 0
     }
   ],
   "recentVoicePasses": [
     {
-      "billNumber": "S334",
-      "title": "An Act relative to youth skin health",
+      "billNumber": "H5722",
+      "title": "An Act authorizing Michael Kane to continue serving the town of Hampden police department",
       "branch": "Senate",
       "date": "11/23/2026",
-      "action": "New draft substituted, see S3307"
+      "action": "Senate concurred"
     },
     {
-      "billNumber": "S2212",
-      "title": "An Act designating the first Wednesday in May as State Parks Day",
-      "branch": "Senate",
-      "date": "10/22/2026",
-      "action": "Read second, ordered to a third reading, read third and passed to be engrossed"
-    },
-    {
-      "billNumber": "H4755",
-      "title": "An Act amending the means tested senior citizen property tax exemption in the town of Sudbury",
+      "billNumber": "S3293",
+      "title": "An Act changing the term of the elected office of moderator in the town of Scituate",
       "branch": "House",
-      "date": "10/13/2026",
-      "action": "Enacted"
+      "date": "11/2/2026",
+      "action": "House concurred"
     },
     {
-      "billNumber": "H4755",
-      "title": "An Act amending the means tested senior citizen property tax exemption in the town of Sudbury",
+      "billNumber": "S2726",
+      "title": "An Act regarding free expression ",
+      "branch": "House",
+      "date": "7/31/2026",
+      "action": "House concurred in the Senate further amendment"
+    },
+    {
+      "billNumber": "S2726",
+      "title": "An Act regarding free expression ",
       "branch": "Senate",
-      "date": "10/13/2026",
+      "date": "7/31/2026",
       "action": "Enacted and laid before the Governor"
     },
     {
-      "billNumber": "H4755",
-      "title": "An Act amending the means tested senior citizen property tax exemption in the town of Sudbury",
+      "billNumber": "S2726",
+      "title": "An Act regarding free expression ",
+      "branch": "Senate",
+      "date": "7/30/2026",
+      "action": "Senate concurred in the House amendment with a further amendment, see S3241"
+    },
+    {
+      "billNumber": "S2726",
+      "title": "An Act regarding free expression ",
       "branch": "House",
-      "date": "10/8/2026",
-      "action": "House concurred in the Senate amendment"
+      "date": "6/10/2026",
+      "action": "Ordered to a third reading"
     },
     {
-      "billNumber": "S2939",
-      "title": "An Act relative to the appointment of retired police officers as special police officers in the town of Dighton",
-      "branch": "Senate",
-      "date": "10/5/2026",
-      "action": "New draft substituted (Dooner), see S3275"
+      "billNumber": "S2726",
+      "title": "An Act regarding free expression ",
+      "branch": "House",
+      "date": "6/10/2026",
+      "action": "Amendment 6 adopted, as changed"
     },
     {
-      "billNumber": "H4755",
-      "title": "An Act amending the means tested senior citizen property tax exemption in the town of Sudbury",
-      "branch": "Senate",
-      "date": "9/14/2026",
-      "action": "Passed to be engrossed"
+      "billNumber": "S2726",
+      "title": "An Act regarding free expression ",
+      "branch": "House",
+      "date": "6/10/2026",
+      "action": "Amendment 8 adopted"
     },
     {
-      "billNumber": "S2120",
-      "title": "An Act relative to removing the term hearing impaired from the general laws",
-      "branch": "Senate",
-      "date": "6/23/2026",
-      "action": "New draft substituted (Creem), see S3142"
-    },
-    {
-      "billNumber": "H4755",
-      "title": "An Act amending the means tested senior citizen property tax exemption in the town of Sudbury",
-      "branch": "Senate",
-      "date": "6/18/2026",
-      "action": "Read second and ordered to a third reading"
-    },
-    {
-      "billNumber": "H4755",
-      "title": "An Act amending the means tested senior citizen property tax exemption in the town of Sudbury",
+      "billNumber": "H4784",
+      "title": "An Act providing for a town administrator in the town of Hopedale",
       "branch": "House",
       "date": "5/7/2026",
-      "action": "Read third and passed to be engrossed"
-    },
-    {
-      "billNumber": "S2789",
-      "title": "An Act providing for recall elections in the town of Rutland",
-      "branch": "House",
-      "date": "5/4/2026",
       "action": "Enacted"
     },
     {
-      "billNumber": "S2789",
-      "title": "An Act providing for recall elections in the town of Rutland",
+      "billNumber": "H4784",
+      "title": "An Act providing for a town administrator in the town of Hopedale",
       "branch": "Senate",
-      "date": "5/4/2026",
+      "date": "5/7/2026",
       "action": "Enacted and laid before the Governor"
     },
     {
-      "billNumber": "S2789",
-      "title": "An Act providing for recall elections in the town of Rutland",
-      "branch": "House",
-      "date": "4/30/2026",
+      "billNumber": "H4784",
+      "title": "An Act providing for a town administrator in the town of Hopedale",
+      "branch": "Senate",
+      "date": "5/4/2026",
       "action": "Read third and passed to be engrossed"
     },
     {
@@ -411,115 +397,129 @@
       "action": "Read second and ordered to a third reading"
     },
     {
-      "billNumber": "S2789",
-      "title": "An Act providing for recall elections in the town of Rutland",
-      "branch": "House",
-      "date": "4/9/2026",
-      "action": "Read second and ordered to a third reading"
-    },
-    {
-      "billNumber": "H4755",
-      "title": "An Act amending the means tested senior citizen property tax exemption in the town of Sudbury",
-      "branch": "House",
-      "date": "4/2/2026",
-      "action": "Read second and ordered to a third reading"
-    },
-    {
-      "billNumber": "S2120",
-      "title": "An Act relative to removing the term hearing impaired from the general laws",
-      "branch": "Senate",
-      "date": "3/30/2026",
-      "action": "Read second and ordered to a third reading"
-    },
-    {
-      "billNumber": "S2789",
-      "title": "An Act providing for recall elections in the town of Rutland",
+      "billNumber": "H4784",
+      "title": "An Act providing for a town administrator in the town of Hopedale",
       "branch": "Senate",
       "date": "3/19/2026",
+      "action": "Read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "H4784",
+      "title": "An Act providing for a town administrator in the town of Hopedale",
+      "branch": "House",
+      "date": "2/17/2026",
       "action": "Read third and passed to be engrossed"
     },
     {
-      "billNumber": "H5263",
-      "title": "Order relative to extending until Monday, June 15, 2026 the time within which the committee on Health Care Financing is authorized to report on current House documents ",
-      "branch": "House",
-      "date": "3/18/2026",
-      "action": "Committee reported ought to be adopted"
-    },
-    {
-      "billNumber": "H5263",
-      "title": "Order relative to extending until Monday, June 15, 2026 the time within which the committee on Health Care Financing is authorized to report on current House documents ",
-      "branch": "House",
-      "date": "3/18/2026",
-      "action": "Adopted"
-    },
-    {
-      "billNumber": "H5221",
-      "title": "Order relative to extending until Friday, June 26, 2026 the time within which the committee on Revenue is authorized to report on current House documents",
-      "branch": "House",
-      "date": "3/9/2026",
-      "action": "Committee reported ought to be adopted"
-    },
-    {
-      "billNumber": "H5221",
-      "title": "Order relative to extending until Friday, June 26, 2026 the time within which the committee on Revenue is authorized to report on current House documents",
-      "branch": "House",
-      "date": "3/9/2026",
-      "action": "Adopted"
-    },
-    {
-      "billNumber": "S2956",
-      "title": "An Act amending the operations of the city of Boston Finance Commission to establish the Boston Inspector General Oversight Commission",
-      "branch": "House",
-      "date": "2/17/2026",
-      "action": "House concurred"
-    },
-    {
-      "billNumber": "H5094",
-      "title": "An Act enhancing disclosure requirements for synthetic media in political advertising",
-      "branch": "House",
-      "date": "2/11/2026",
-      "action": "Ordered to a third reading"
-    },
-    {
-      "billNumber": "H5094",
-      "title": "An Act enhancing disclosure requirements for synthetic media in political advertising",
-      "branch": "House",
-      "date": "2/11/2026",
-      "action": "Amendment 4 adopted"
-    },
-    {
-      "billNumber": "S2939",
-      "title": "An Act relative to the appointment of retired police officers as special police officers in the town of Dighton",
-      "branch": "House",
-      "date": "2/5/2026",
-      "action": "House concurred"
-    },
-    {
-      "billNumber": "H4663",
-      "title": "An Act authorizing the Town of Milford Select Board to appoint a highway surveyor",
+      "billNumber": "H5083",
+      "title": "An Act authorizing the City of Westfield to convert one seasonal off-premises all alcoholic beverages license to an annual license",
       "branch": "Senate",
-      "date": "1/27/2026",
-      "action": "Enacted and laid before the Governor"
+      "date": "2/12/2026",
+      "action": "Senate concurred"
     },
     {
-      "billNumber": "H4663",
-      "title": "An Act authorizing the Town of Milford Select Board to appoint a highway surveyor",
+      "billNumber": "H4784",
+      "title": "An Act providing for a town administrator in the town of Hopedale",
       "branch": "House",
-      "date": "1/23/2026",
+      "date": "1/29/2026",
+      "action": "Read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "S2679",
+      "title": "An Act relative to elected and appointed officials of the town of Plymouth",
+      "branch": "Senate",
+      "date": "1/22/2026",
+      "action": "New draft substituted (Fernandes), see S2925"
+    },
+    {
+      "billNumber": "H4916",
+      "title": "An Act authorizing ranked choice voting in the town of Bedford",
+      "branch": "Senate",
+      "date": "1/12/2026",
+      "action": "Senate concurred"
+    },
+    {
+      "billNumber": "S1425",
+      "title": "An Act further regulating the amendment of a conservation restriction in the town of Hanson",
+      "branch": "Senate",
+      "date": "12/22/2025",
+      "action": "New draft (Brady) substituted, see S2895"
+    },
+    {
+      "billNumber": "H4314",
+      "title": "An Act to allow the town of Hingham to use municipal property as the location for a center for active living",
+      "branch": "Senate",
+      "date": "12/18/2025",
+      "action": "Read third (title changed) and passed to be engrossed"
+    },
+    {
+      "billNumber": "H2582",
+      "title": "An Act relative to police certification",
+      "branch": "House",
+      "date": "12/18/2025",
+      "action": "Read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "H3916",
+      "title": "An Act to authorize the city of Westfield to establish an age limit for original appointment to the position of police officer",
+      "branch": "House",
+      "date": "12/11/2025",
       "action": "Enacted"
     },
     {
-      "billNumber": "H4663",
-      "title": "An Act authorizing the Town of Milford Select Board to appoint a highway surveyor",
+      "billNumber": "H3916",
+      "title": "An Act to authorize the city of Westfield to establish an age limit for original appointment to the position of police officer",
       "branch": "Senate",
-      "date": "1/22/2026",
+      "date": "12/11/2025",
+      "action": "Enacted and laid before the Governor"
+    },
+    {
+      "billNumber": "H3916",
+      "title": "An Act to authorize the city of Westfield to establish an age limit for original appointment to the position of police officer",
+      "branch": "Senate",
+      "date": "12/8/2025",
       "action": "Read third and passed to be engrossed"
     },
     {
-      "billNumber": "H4663",
-      "title": "An Act authorizing the Town of Milford Select Board to appoint a highway surveyor",
+      "billNumber": "H4784",
+      "title": "An Act providing for a town administrator in the town of Hopedale",
       "branch": "Senate",
-      "date": "1/15/2026",
+      "date": "11/26/2025",
+      "action": "Senate concurred"
+    },
+    {
+      "billNumber": "S2679",
+      "title": "An Act relative to elected and appointed officials of the town of Plymouth",
+      "branch": "Senate",
+      "date": "11/20/2025",
+      "action": "Read, rules suspended, read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "H4314",
+      "title": "An Act to allow the town of Hingham to use municipal property as the location for a center for active living",
+      "branch": "Senate",
+      "date": "11/19/2025",
+      "action": "Read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "S2616",
+      "title": "An Act relative to affordable car rentals",
+      "branch": "House",
+      "date": "11/17/2025",
+      "action": "Enacted"
+    },
+    {
+      "billNumber": "S2616",
+      "title": "An Act relative to affordable car rentals",
+      "branch": "Senate",
+      "date": "11/17/2025",
+      "action": "Enacted and laid before the Governor"
+    },
+    {
+      "billNumber": "H3916",
+      "title": "An Act to authorize the city of Westfield to establish an age limit for original appointment to the position of police officer",
+      "branch": "Senate",
+      "date": "11/13/2025",
       "action": "Read second and ordered to a third reading"
     }
   ],
@@ -527,22 +527,22 @@
     {
       "name": "bills.combined",
       "ok": true,
-      "count": 12129
+      "count": 12138
     },
     {
       "name": "bills.House",
       "ok": true,
-      "count": 5727
+      "count": 5733
     },
     {
       "name": "bills.Senate",
       "ok": true,
-      "count": 3309
+      "count": 3311
     },
     {
       "name": "rollcalls.enumerated",
       "ok": true,
-      "count": 501
+      "count": 506
     },
     {
       "name": "bills.actions",
