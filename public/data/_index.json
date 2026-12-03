@@ -1,18 +1,94 @@
 {
-  "generatedAt": "2026-12-03T08:48:00.427Z",
+  "generatedAt": "2026-12-03T11:04:35.447Z",
   "snapshots": [
     {
-      "file": "ma-ocpf-last-contributions.json",
-      "fetchedAt": "2026-12-03T08:48:00.028Z",
+      "file": "cthru-aggregates.json",
+      "fetchedAt": "2026-12-03T11:04:35.167Z",
       "fetchedAtSource": "fetchedAt",
-      "count": 1049,
+      "count": null,
       "preservedFromCache": false,
-      "sources": [],
-      "sizeBytes": 124439
+      "sources": [
+        {
+          "name": "spending.overTime",
+          "ok": true,
+          "count": 18
+        },
+        {
+          "name": "payroll.overTime",
+          "ok": true,
+          "count": 18
+        },
+        {
+          "name": "spending.byDepartment.2025",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "spending.byVendor.2025",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "spending.byDepartment.2026",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "spending.byVendor.2026",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "spending.byDepartment.2027",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "spending.byVendor.2027",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "payroll.byDepartment.2024",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "payroll.topEarners.2024",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "payroll.byDepartment.2025",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "payroll.topEarners.2025",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "payroll.byDepartment.2026",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "payroll.topEarners.2026",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "name": "quasi.byAgency",
+          "ok": true,
+          "count": 21
+        }
+      ],
+      "sizeBytes": 85715
     },
     {
       "file": "ma-sfi-crossref-pass1.json",
-      "fetchedAt": "2026-12-03T08:27:36.396Z",
+      "fetchedAt": "2026-12-03T11:04:12.848Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -21,7 +97,7 @@
     },
     {
       "file": "ma-municipal-debt.json",
-      "fetchedAt": "2026-12-03T08:27:36.366Z",
+      "fetchedAt": "2026-12-03T11:04:12.823Z",
       "fetchedAtSource": "mtime",
       "count": 1755,
       "preservedFromCache": false,
@@ -30,7 +106,7 @@
     },
     {
       "file": "ma-lobbying-lobbyist-details-2026.json",
-      "fetchedAt": "2026-12-03T08:27:36.340Z",
+      "fetchedAt": "2026-12-03T11:04:12.804Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -38,17 +114,8 @@
       "sizeBytes": 1905175
     },
     {
-      "file": "ma-lobbying-industries-2026.json",
-      "fetchedAt": "2026-12-03T08:27:36.337Z",
-      "fetchedAtSource": "mtime",
-      "count": null,
-      "preservedFromCache": false,
-      "sources": [],
-      "sizeBytes": 252444
-    },
-    {
       "file": "ma-lobbying-industries-2025.json",
-      "fetchedAt": "2026-12-03T08:27:36.336Z",
+      "fetchedAt": "2026-12-03T11:04:12.801Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -56,8 +123,17 @@
       "sizeBytes": 247067
     },
     {
+      "file": "ma-lobbying-industries-2026.json",
+      "fetchedAt": "2026-12-03T11:04:12.801Z",
+      "fetchedAtSource": "mtime",
+      "count": null,
+      "preservedFromCache": false,
+      "sources": [],
+      "sizeBytes": 252444
+    },
+    {
       "file": "ma-lobbying-firm-details-2026.json",
-      "fetchedAt": "2026-12-03T08:27:36.331Z",
+      "fetchedAt": "2026-12-03T11:04:12.798Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -66,7 +142,7 @@
     },
     {
       "file": "ma-lobbying-firm-details-2025.json",
-      "fetchedAt": "2026-12-03T08:27:36.329Z",
+      "fetchedAt": "2026-12-03T11:04:12.796Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -74,8 +150,17 @@
       "sizeBytes": 963210
     },
     {
+      "file": "ma-lobbying-firm-details-2022.json",
+      "fetchedAt": "2026-12-03T11:04:12.795Z",
+      "fetchedAtSource": "mtime",
+      "count": null,
+      "preservedFromCache": false,
+      "sources": [],
+      "sizeBytes": 896276
+    },
+    {
       "file": "ma-lobbying-firm-details-2023.json",
-      "fetchedAt": "2026-12-03T08:27:36.328Z",
+      "fetchedAt": "2026-12-03T11:04:12.795Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -84,7 +169,7 @@
     },
     {
       "file": "ma-lobbying-firm-details-2024.json",
-      "fetchedAt": "2026-12-03T08:27:36.328Z",
+      "fetchedAt": "2026-12-03T11:04:12.795Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -92,26 +177,8 @@
       "sizeBytes": 913894
     },
     {
-      "file": "ma-lobbying-firm-details-2022.json",
-      "fetchedAt": "2026-12-03T08:27:36.327Z",
-      "fetchedAtSource": "mtime",
-      "count": null,
-      "preservedFromCache": false,
-      "sources": [],
-      "sizeBytes": 896276
-    },
-    {
-      "file": "ma-lobbying-firm-details-2021.json",
-      "fetchedAt": "2026-12-03T08:27:36.319Z",
-      "fetchedAtSource": "mtime",
-      "count": null,
-      "preservedFromCache": false,
-      "sources": [],
-      "sizeBytes": 893181
-    },
-    {
       "file": "ma-lobbying-firm-details-2020.json",
-      "fetchedAt": "2026-12-03T08:27:36.318Z",
+      "fetchedAt": "2026-12-03T11:04:12.788Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -119,17 +186,17 @@
       "sizeBytes": 809159
     },
     {
-      "file": "ma-lobbying-firm-details-2019.json",
-      "fetchedAt": "2026-12-03T08:27:36.314Z",
+      "file": "ma-lobbying-firm-details-2021.json",
+      "fetchedAt": "2026-12-03T11:04:12.788Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
       "sources": [],
-      "sizeBytes": 904081
+      "sizeBytes": 893181
     },
     {
       "file": "ma-lobbying-firm-details-2017.json",
-      "fetchedAt": "2026-12-03T08:27:36.313Z",
+      "fetchedAt": "2026-12-03T11:04:12.784Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -138,7 +205,7 @@
     },
     {
       "file": "ma-lobbying-firm-details-2018.json",
-      "fetchedAt": "2026-12-03T08:27:36.313Z",
+      "fetchedAt": "2026-12-03T11:04:12.784Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -146,8 +213,17 @@
       "sizeBytes": 966697
     },
     {
+      "file": "ma-lobbying-firm-details-2019.json",
+      "fetchedAt": "2026-12-03T11:04:12.784Z",
+      "fetchedAtSource": "mtime",
+      "count": null,
+      "preservedFromCache": false,
+      "sources": [],
+      "sizeBytes": 904081
+    },
+    {
       "file": "ma-lobbying-firm-details-2016.json",
-      "fetchedAt": "2026-12-03T08:27:36.312Z",
+      "fetchedAt": "2026-12-03T11:04:12.783Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -156,7 +232,7 @@
     },
     {
       "file": "ma-lobbying-client-details-2026.json",
-      "fetchedAt": "2026-12-03T08:27:36.304Z",
+      "fetchedAt": "2026-12-03T11:04:12.777Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
@@ -165,12 +241,21 @@
     },
     {
       "file": "ma-lobbying-client-details-2025.json",
-      "fetchedAt": "2026-12-03T08:27:36.303Z",
+      "fetchedAt": "2026-12-03T11:04:12.776Z",
       "fetchedAtSource": "mtime",
       "count": null,
       "preservedFromCache": false,
       "sources": [],
       "sizeBytes": 2414509
+    },
+    {
+      "file": "ma-ocpf-last-contributions.json",
+      "fetchedAt": "2026-12-03T08:48:00.028Z",
+      "fetchedAtSource": "fetchedAt",
+      "count": 1049,
+      "preservedFromCache": false,
+      "sources": [],
+      "sizeBytes": 124439
     },
     {
       "file": "ma-disclosures.json",
@@ -256,91 +341,6 @@
         }
       ],
       "sizeBytes": 166933
-    },
-    {
-      "file": "cthru-aggregates.json",
-      "fetchedAt": "2026-12-02T06:39:35.707Z",
-      "fetchedAtSource": "fetchedAt",
-      "count": null,
-      "preservedFromCache": false,
-      "sources": [
-        {
-          "name": "spending.overTime",
-          "ok": true,
-          "count": 18
-        },
-        {
-          "name": "payroll.overTime",
-          "ok": true,
-          "count": 18
-        },
-        {
-          "name": "spending.byDepartment.2025",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "spending.byVendor.2025",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "spending.byDepartment.2026",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "spending.byVendor.2026",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "spending.byDepartment.2027",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "spending.byVendor.2027",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "payroll.byDepartment.2024",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "payroll.topEarners.2024",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "payroll.byDepartment.2025",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "payroll.topEarners.2025",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "payroll.byDepartment.2026",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "payroll.topEarners.2026",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "name": "quasi.byAgency",
-          "ok": true,
-          "count": 21
-        }
-      ],
-      "sizeBytes": 85714
     },
     {
       "file": "ma-nonprofits.json",

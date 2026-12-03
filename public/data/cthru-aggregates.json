@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T06:39:35.707Z",
+  "fetchedAt": "2026-12-03T11:04:35.167Z",
   "years": [
     "2025",
     "2026",
@@ -1992,7 +1992,7 @@
       },
       {
         "department": "BUNKER HILL COMMUNITY COLLEGE (BHC)",
-        "totalPay": 77042212.09,
+        "totalPay": 77042464.28,
         "employees": 2575
       },
       {
@@ -3103,8 +3103,8 @@
     },
     {
       "year": "2020",
-      "totalPayroll": 8195771018.83,
-      "headcount": 157032
+      "totalPayroll": 8195731599.11,
+      "headcount": 157031
     },
     {
       "year": "2021",
@@ -3133,7 +3133,7 @@
     },
     {
       "year": "2026",
-      "totalPayroll": 10523532592.5,
+      "totalPayroll": 10523537204.06,
       "headcount": 158157
     }
   ],
