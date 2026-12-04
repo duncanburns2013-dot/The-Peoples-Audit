@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T08:48:00.028Z",
+  "fetchedAt": "2026-12-04T15:51:15.510Z",
   "years": [
     "2026",
     "2025",
@@ -14,15 +14,15 @@
     "2016"
   ],
   "filerCount": 2513,
-  "count": 1049,
+  "count": 1051,
   "monthsSearched": 24,
   "preservedFromCache": false,
   "warnings": [],
   "dates": {
     "10176": {
-      "date": "11/23/2026",
+      "date": "12/3/2026",
       "amount": "$500.00",
-      "contributor": "SEIU Mass State Council"
+      "contributor": "Carpenters Local Union #336 Political Action Committee"
     },
     "10250": {
       "date": "1/15/2026",
@@ -75,9 +75,9 @@
       "contributor": "Coleman, William S."
     },
     "11071": {
-      "date": "6/29/2026",
-      "amount": "$250.00",
-      "contributor": "Loukas, Ronald"
+      "date": "12/3/2026",
+      "amount": "$500.00",
+      "contributor": "Boston Police Patrolmens Assoc. Pol Action Comm."
     },
     "11102": {
       "date": "3/27/2026",
@@ -135,9 +135,9 @@
       "contributor": "Reinstein, Kathi"
     },
     "12171": {
-      "date": "8/17/2026",
-      "amount": "$250.00",
-      "contributor": "Amorello, Matthew"
+      "date": "11/9/2026",
+      "amount": "$300.00",
+      "contributor": "Battistelli, Glenn"
     },
     "12242": {
       "date": "8/4/2026",
@@ -245,14 +245,14 @@
       "contributor": "Balise, James"
     },
     "12942": {
-      "date": "11/7/2025",
-      "amount": "$200.00",
-      "contributor": "Ali, Mehmed"
+      "date": "11/25/2026",
+      "amount": "$50.00",
+      "contributor": "Chau, Sokhary"
     },
     "12978": {
-      "date": "11/14/2026",
+      "date": "12/4/2026",
       "amount": "$1,000.00",
-      "contributor": "Abele, Emma"
+      "contributor": "Apfelbaum, Nathan"
     },
     "13045": {
       "date": "12/2/2026",
@@ -360,9 +360,9 @@
       "contributor": "Carrigan, James"
     },
     "13578": {
-      "date": "12/2/2026",
-      "amount": "$200.00",
-      "contributor": "Dempsey, Brian"
+      "date": "12/3/2026",
+      "amount": "$100.00",
+      "contributor": "Abdella, Charles"
     },
     "13596": {
       "date": "4/1/2025",
@@ -400,9 +400,9 @@
       "contributor": "Brown, Barbara"
     },
     "13681": {
-      "date": "10/20/2026",
-      "amount": "$25.00",
-      "contributor": "Busch, Amy"
+      "date": "12/3/2026",
+      "amount": "$100.00",
+      "contributor": "Aft Mass Afl CIO"
     },
     "13724": {
       "date": "10/15/2026",
@@ -560,9 +560,9 @@
       "contributor": "Beck, Henry"
     },
     "14391": {
-      "date": "12/2/2026",
-      "amount": "$1,000.00",
-      "contributor": "Caraboolad, Geoffrey"
+      "date": "12/3/2026",
+      "amount": "$100.00",
+      "contributor": "Allison, John"
     },
     "14392": {
       "date": "5/18/2026",
@@ -585,9 +585,9 @@
       "contributor": "Erika Uyterhoeven Committee"
     },
     "14454": {
-      "date": "11/4/2026",
-      "amount": "$15.00",
-      "contributor": "Boogdanian, Delorez"
+      "date": "11/25/2026",
+      "amount": "$250.00",
+      "contributor": "Alcock, John"
     },
     "14464": {
       "date": "12/20/2024",
@@ -1335,9 +1335,9 @@
       "contributor": "Peter, Phillips"
     },
     "15830": {
-      "date": "10/20/2026",
-      "amount": "$25.00",
-      "contributor": "Lambert, Paul"
+      "date": "12/3/2026",
+      "amount": "$500.00",
+      "contributor": "Chalupka, Norman"
     },
     "15838": {
       "date": "12/1/2026",
@@ -1639,6 +1639,11 @@
       "amount": "$100.00",
       "contributor": "McCormack, Robert"
     },
+    "16159": {
+      "date": "12/3/2026",
+      "amount": "$1,000.00",
+      "contributor": "Forte, Cheryl"
+    },
     "16165": {
       "date": "7/25/2025",
       "amount": "$105.00",
@@ -1690,8 +1695,8 @@
       "contributor": "Mendez, Alexander"
     },
     "16243": {
-      "date": "10/31/2026",
-      "amount": "$0.31",
+      "date": "11/30/2026",
+      "amount": "$0.32",
       "contributor": "Cape Ann Savings Bank"
     },
     "16266": {
@@ -1885,9 +1890,9 @@
       "contributor": "Gebru, Samuel M."
     },
     "16536": {
-      "date": "11/11/2026",
-      "amount": "$40.00",
-      "contributor": "Adams, Katherine"
+      "date": "12/4/2026",
+      "amount": "$50.00",
+      "contributor": "Brune, Eugene"
     },
     "16538": {
       "date": "1/7/2026",
@@ -2180,9 +2185,9 @@
       "contributor": "Ahrens, Lois"
     },
     "16971": {
-      "date": "11/24/2026",
-      "amount": "$5.00",
-      "contributor": "Hartford, Kate"
+      "date": "12/1/2026",
+      "amount": "$10.00",
+      "contributor": "Adams Allison, Edith"
     },
     "16978": {
       "date": "10/28/2026",
@@ -2430,8 +2435,8 @@
       "contributor": "McDevitt, Kevin"
     },
     "17289": {
-      "date": "10/28/2026",
-      "amount": "$0.22",
+      "date": "11/26/2026",
+      "amount": "$0.48",
       "contributor": "Stripe"
     },
     "17297": {
@@ -2490,9 +2495,9 @@
       "contributor": "Crossman, Daryl"
     },
     "17401": {
-      "date": "10/29/2026",
-      "amount": "$250.00",
-      "contributor": "Garland, Susan"
+      "date": "11/18/2026",
+      "amount": "$100.00",
+      "contributor": "Kenney, Brian"
     },
     "17403": {
       "date": "11/9/2026",
@@ -3165,9 +3170,9 @@
       "contributor": "Lima, Alexandre"
     },
     "18008": {
-      "date": "10/27/2026",
-      "amount": "$400.00",
-      "contributor": "Bellucci, Mark"
+      "date": "10/30/2026",
+      "amount": "$200.00",
+      "contributor": "Andoscia, Lisa"
     },
     "18009": {
       "date": "12/2/2024",
@@ -3454,6 +3459,11 @@
       "amount": "$400.00",
       "contributor": "Caro, Humberto"
     },
+    "18289": {
+      "date": "12/4/2026",
+      "amount": "$210.00",
+      "contributor": "Bacon, Todd"
+    },
     "18294": {
       "date": "3/2/2026",
       "amount": "$3,278.28",
@@ -3465,9 +3475,9 @@
       "contributor": "Norford, Katia"
     },
     "18326": {
-      "date": "10/19/2026",
-      "amount": "$25.00",
-      "contributor": "Abbott, Norman"
+      "date": "11/30/2026",
+      "amount": "$200.00",
+      "contributor": "Gaeta, Charles"
     },
     "18330": {
       "date": "9/24/2026",
@@ -3490,9 +3500,9 @@
       "contributor": "Espinola, Joseph"
     },
     "18344": {
-      "date": "10/28/2026",
-      "amount": "$2,656.25",
-      "contributor": "Connolly Printing"
+      "date": "11/20/2026",
+      "amount": "$25.00",
+      "contributor": "Arnold, Janis"
     },
     "18345": {
       "date": "11/30/2026",
@@ -3795,9 +3805,9 @@
       "contributor": "Obrien, Daniel"
     },
     "18678": {
-      "date": "11/8/2026",
-      "amount": "$10.00",
-      "contributor": "Mannila, Eric"
+      "date": "12/3/2026",
+      "amount": "$500.00",
+      "contributor": "Teamsters Local 127"
     },
     "18680": {
       "date": "11/23/2026",
@@ -3850,9 +3860,9 @@
       "contributor": "Ali, Hussein"
     },
     "18740": {
-      "date": "10/28/2026",
-      "amount": "$1,000.00",
-      "contributor": "Jennis, Wendy"
+      "date": "11/25/2026",
+      "amount": "$50.00",
+      "contributor": "Clark, Jennifer"
     },
     "18745": {
       "date": "10/28/2026",
@@ -4150,7 +4160,7 @@
       "contributor": "Dombrowski, David"
     },
     "18958": {
-      "date": "7/31/2026",
+      "date": "11/17/2026",
       "amount": "$250.00",
       "contributor": "Epstein, Geoffrey"
     },
@@ -4205,9 +4215,9 @@
       "contributor": "Ameyaw, Emmanuel"
     },
     "18985": {
-      "date": "10/28/2026",
-      "amount": "$25.00",
-      "contributor": "Andrews, Denise"
+      "date": "11/9/2026",
+      "amount": "$50.00",
+      "contributor": "Newton, Donna"
     },
     "18986": {
       "date": "12/3/2025",
@@ -4820,9 +4830,9 @@
       "contributor": "Meins, Gwen"
     },
     "19426": {
-      "date": "11/25/2026",
-      "amount": "$6.00",
-      "contributor": "Coyle, Marianne"
+      "date": "12/2/2026",
+      "amount": "$50.00",
+      "contributor": "Hinkle, William"
     },
     "19431": {
       "date": "10/30/2026",
@@ -5030,9 +5040,9 @@
       "contributor": "Recupero, Thomas"
     },
     "19681": {
-      "date": "11/20/2026",
-      "amount": "$154.78",
-      "contributor": "Andrade, Peter"
+      "date": "11/27/2026",
+      "amount": "$51.80",
+      "contributor": "Flynn Pava, Michael"
     },
     "19682": {
       "date": "11/25/2026",
@@ -5110,9 +5120,9 @@
       "contributor": "NOW, Deposit"
     },
     "19722": {
-      "date": "10/29/2026",
-      "amount": "$50.00",
-      "contributor": "Eshelman, Jill"
+      "date": "11/20/2026",
+      "amount": "$100.00",
+      "contributor": "Aubuchon, Gretchen"
     },
     "19723": {
       "date": "11/2/2026",
@@ -5245,9 +5255,9 @@
       "contributor": "Foley, Stephen"
     },
     "19866": {
-      "date": "10/10/2026",
-      "amount": "$38.25",
-      "contributor": "Candelario Gonzalez, Jose"
+      "date": "11/18/2026",
+      "amount": "$500.00",
+      "contributor": "Candelario Gonzalez Committee"
     },
     "19867": {
       "date": "10/7/2026",
