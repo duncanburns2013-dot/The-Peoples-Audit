@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T17:47:49.237Z",
+  "fetchedAt": "2026-12-05T17:50:17.535Z",
   "years": [
     "2025",
     "2026",
@@ -295,23 +295,23 @@
     "2026": [
       {
         "name": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-        "value": 29060790890.45
+        "value": 29060677955.91
       },
       {
         "name": "EXECUTIVE OFFICE OF LABOR AND WORKFORCE DEVELOPMENT (EOL)",
-        "value": 11133161709.54
+        "value": 11133154707.76
       },
       {
         "name": "OFFICE OF THE STATE TREASURER (TRE)",
-        "value": 9743094928.63
+        "value": 9742982943.99
       },
       {
         "name": "DEPARTMENT OF REVENUE (DOR)",
-        "value": 9599761706.56
+        "value": 9599760652.76
       },
       {
         "name": "MASSACHUSETTS DEPARTMENT OF TRANSPORTATION (DOT)",
-        "value": 4689308807.14
+        "value": 4689266045.08
       },
       {
         "name": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
@@ -327,19 +327,19 @@
       },
       {
         "name": "DEPARTMENT OF DEVELOPMENTAL SERVICES (DMR)",
-        "value": 3321508318.15
+        "value": 3321505579.43
       },
       {
         "name": "DEPARTMENT OF PUBLIC HEALTH (DPH)",
-        "value": 1446525217.46
+        "value": 1446419624.09
       },
       {
         "name": "DEPARTMENT OF ELEMENTARY & SECONDARY EDUCATION (DOE)",
-        "value": 1304430959.73
+        "value": 1297761225.79
       },
       {
         "name": "DEPARTMENT OF MENTAL HEALTH (DMH)",
-        "value": 1146676159.27
+        "value": 1146655713.98
       },
       {
         "name": "DEPARTMENT OF CHILDREN AND FAMILIES (DSS)",
@@ -351,7 +351,7 @@
       },
       {
         "name": "DEPARTMENT OF EARLY EDUCATION & CARE (EEC)",
-        "value": 991682139.54
+        "value": 991681104.54
       },
       {
         "name": "EXECUTIVE OFFICE OF HOUSING AND LIVABLE COMMUNITIES (OCD)",
@@ -371,7 +371,7 @@
       },
       {
         "name": "TRIAL COURT (TRC)",
-        "value": 661534915.33
+        "value": 661413115.43
       },
       {
         "name": "MASSACHUSETTS BAY TRANSPORTATION AUTHORITY (MBT)",
@@ -383,15 +383,15 @@
       },
       {
         "name": "DEPARTMENT OF CORRECTION (DOC)",
-        "value": 482595999.13
+        "value": 482590242.1
       },
       {
         "name": "EXECUTIVE OFFICE OF ECONOMIC DEVELOPMENT (EED)",
-        "value": 454091996.99
+        "value": 453582843.52
       },
       {
         "name": "DEPARTMENT OF STATE POLICE (POL)",
-        "value": 407051274.13
+        "value": 407046016.73
       },
       {
         "name": "BRIDGEWATER STATE UNIVERSITY (BSC)",
@@ -399,11 +399,11 @@
       },
       {
         "name": "COMMITTEE FOR PUBLIC COUNSEL SERVICES (CPC)",
-        "value": 343213499.71
+        "value": 343205891.1
       },
       {
         "name": "DEPARTMENT CONSERVATION AND RECREATION (DCR)",
-        "value": 342732503.48
+        "value": 342737143.48
       },
       {
         "name": "EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD)",
@@ -411,7 +411,7 @@
       },
       {
         "name": "EXECUTIVE OFFICE OF PUBLIC SAFETY & HOMELAND SECURITY (EPS)",
-        "value": 278898615.83
+        "value": 278891595.83
       },
       {
         "name": "DEPARTMENT OF ENERGY RESOURCES (ENE)",
@@ -423,15 +423,15 @@
       },
       {
         "name": "BUNKER HILL COMMUNITY COLLEGE (BHC)",
-        "value": 184608723.92
+        "value": 184606043.92
       },
       {
         "name": "DEPARTMENT OF ENVIRONMENTAL PROTECTION (EQE)",
-        "value": 176611665.12
+        "value": 176611744.12
       },
       {
         "name": "MASS REHABILITATION COMMISSION (MRC)",
-        "value": 171870844.08
+        "value": 171870684.08
       },
       {
         "name": "EXECUTIVE OFFICE OF ENVIRONMENTAL AFFAIRS (ENV)",
@@ -479,7 +479,7 @@
       },
       {
         "name": "SHERIFF DEPARTMENT HAMPDEN (SDH)",
-        "value": 94542133.74
+        "value": 94541791.69
       },
       {
         "name": "NORTH SHORE COMMUNITY COLLEGE (NSC)",
@@ -497,119 +497,119 @@
     "2027": [
       {
         "name": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-        "value": 11872017969.24
+        "value": 11876226721.13
       },
       {
         "name": "OFFICE OF THE STATE TREASURER (TRE)",
-        "value": 4789229045.87
+        "value": 5069942698.92
       },
       {
         "name": "DEPARTMENT OF REVENUE (DOR)",
-        "value": 4034026584.29
+        "value": 4068361602.65
       },
       {
         "name": "EXECUTIVE OFFICE OF LABOR AND WORKFORCE DEVELOPMENT (EOL)",
-        "value": 2819195549.52
+        "value": 2846547248.86
       },
       {
         "name": "MASSACHUSETTS DEPARTMENT OF TRANSPORTATION (DOT)",
-        "value": 1904861607.1
+        "value": 1947539583.28
       },
       {
         "name": "TEACHERS RETIREMENT BOARD (TRB)",
-        "value": 1737912757.95
+        "value": 1737697449.59
       },
       {
         "name": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "value": 1605970530.19
+        "value": 1643682674.47
       },
       {
         "name": "GROUP INSURANCE COMMISSION (GIC)",
-        "value": 1378889134.73
+        "value": 1399725621.38
       },
       {
         "name": "DEPARTMENT OF DEVELOPMENTAL SERVICES (DMR)",
-        "value": 1144835341.33
+        "value": 1148225443.89
       },
       {
         "name": "LOTTERY AND GAMING COMMISSION (LOT)",
-        "value": 399537736.89
+        "value": 401448404.94
       },
       {
         "name": "DEPARTMENT OF PUBLIC HEALTH (DPH)",
-        "value": 383846752.1
+        "value": 392733951.86
       },
       {
         "name": "EXECUTIVE OFFICE FOR ADMINISTRATION AND FINANCE (ANF)",
-        "value": 323428458.78
-      },
-      {
-        "name": "DEPARTMENT OF EARLY EDUCATION & CARE (EEC)",
-        "value": 312829478.45
+        "value": 323447052.55
       },
       {
         "name": "DEPARTMENT OF MENTAL HEALTH (DMH)",
-        "value": 312344001.92
+        "value": 318763648.56
       },
       {
-        "name": "DEPARTMENT OF ELEMENTARY & SECONDARY EDUCATION (DOE)",
-        "value": 307202310.31
+        "name": "DEPARTMENT OF EARLY EDUCATION & CARE (EEC)",
+        "value": 315407256.65
       },
       {
         "name": "DEPARTMENT OF ELDER AFFAIRS (ELD)",
-        "value": 300353261.56
+        "value": 314308826.29
+      },
+      {
+        "name": "DEPARTMENT OF ELEMENTARY & SECONDARY EDUCATION (DOE)",
+        "value": 306535122.83
       },
       {
         "name": "DEPARTMENT OF CHILDREN AND FAMILIES (DSS)",
-        "value": 256553935.36
+        "value": 264040772.62
       },
       {
         "name": "EXECUTIVE OFFICE OF HOUSING AND LIVABLE COMMUNITIES (OCD)",
-        "value": 226353230.67
+        "value": 233342030.93
       },
       {
         "name": "OFFICE OF THE COMPTROLLER (CTR)",
-        "value": 215477139.35
+        "value": 215514444.45
       },
       {
         "name": "DEPARTMENT OF ENERGY RESOURCES (ENE)",
-        "value": 162139838.31
+        "value": 163563522.36
       },
       {
         "name": "CAPITAL ASSET MANAGEMENT AND MAINTENANCE DIVISION (DCP)",
-        "value": 125944537.47
+        "value": 137278040.62
       },
       {
         "name": "EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD)",
-        "value": 109247519.06
+        "value": 112165676.32
       },
       {
         "name": "COMMITTEE FOR PUBLIC COUNSEL SERVICES (CPC)",
-        "value": 100404986.01
+        "value": 101909892.64
       },
       {
         "name": "BRIDGEWATER STATE UNIVERSITY (BSC)",
-        "value": 90011945.32
+        "value": 90014194.03
       },
       {
         "name": "EXECUTIVE OFFICE OF PUBLIC SAFETY & HOMELAND SECURITY (EPS)",
-        "value": 86748373.53
+        "value": 87750227.39
       },
       {
         "name": "EXECUTIVE OFFICE OF ECONOMIC DEVELOPMENT (EED)",
-        "value": 83782246.02
+        "value": 84860291.32
       },
       {
         "name": "TRIAL COURT (TRC)",
-        "value": 74365751.96
+        "value": 77460257.52
       },
       {
         "name": "DEPARTMENT CONSERVATION AND RECREATION (DCR)",
-        "value": 63172445.62
+        "value": 64130614.09
       },
       {
         "name": "DEPARTMENT OF CORRECTION (DOC)",
-        "value": 50879795.96
+        "value": 53665415.86
       },
       {
         "name": "WESTFIELD STATE UNIVERSITY (WSC)",
@@ -620,44 +620,44 @@
         "value": 45875116.47
       },
       {
+        "name": "MASS REHABILITATION COMMISSION (MRC)",
+        "value": 36887450.94
+      },
+      {
+        "name": "DEPARTMENT OF TRANSITIONAL ASSISTANCE (WEL)",
+        "value": 35935737.7
+      },
+      {
         "name": "FRAMINGHAM STATE UNIVERSITY (FRC)",
         "value": 35736587.16
       },
       {
-        "name": "DEPARTMENT OF TRANSITIONAL ASSISTANCE (WEL)",
-        "value": 34981230.47
-      },
-      {
-        "name": "MASS REHABILITATION COMMISSION (MRC)",
-        "value": 34771753.19
-      },
-      {
         "name": "EMERGENCY MANAGEMENT AGENCY (CDA)",
-        "value": 33951731.32
+        "value": 34060139.81
       },
       {
         "name": "SUPREME JUDICIAL COURT (SJC)",
-        "value": 30991091.45
-      },
-      {
-        "name": "DEPARTMENT OF STATE POLICE (POL)",
-        "value": 29132419.45
-      },
-      {
-        "name": "DEPARTMENT OF ENVIRONMENTAL PROTECTION (EQE)",
-        "value": 27436606.3
+        "value": 31071864.79
       },
       {
         "name": "DEPARTMENT OF AGRICULTURAL RESOURCES (AGR)",
-        "value": 26495182.83
+        "value": 30486102.18
+      },
+      {
+        "name": "DEPARTMENT OF STATE POLICE (POL)",
+        "value": 30383663.22
+      },
+      {
+        "name": "DEPARTMENT OF ENVIRONMENTAL PROTECTION (EQE)",
+        "value": 28241878.82
       },
       {
         "name": "DEPARTMENT OF YOUTH SERVICES (DYS)",
-        "value": 26092894.16
+        "value": 27602422.96
       },
       {
         "name": "BOARD OF LIBRARY COMMISSIONERS (BLC)",
-        "value": 25721858.14
+        "value": 25765306.95
       },
       {
         "name": "WORCESTER STATE UNIVERSITY (WOR)",
@@ -665,19 +665,19 @@
       },
       {
         "name": "SALEM STATE UNIVERSITY (SSA)",
-        "value": 23881662.65
+        "value": 23901263.38
       },
       {
         "name": "QUINSIGAMOND COMMUNITY COLLEGE (QCC)",
-        "value": 23524766.18
+        "value": 23526314.2
       },
       {
         "name": "BRISTOL COMMUNITY COLLEGE (BRC)",
-        "value": 22487870.34
+        "value": 22487892.54
       },
       {
         "name": "SPRINGFIELD TECH COMM COLLEGE (STC)",
-        "value": 21491119.97
+        "value": 21510008.52
       },
       {
         "name": "MASSACHUSETTS MARITIME ACADEMY (MMA)",
@@ -685,15 +685,15 @@
       },
       {
         "name": "SECRETARY OF STATE (SEC)",
-        "value": 19141558.58
+        "value": 19655457.21
       },
       {
         "name": "MASSACHUSETTS GAMING COMMISSION (MGC)",
-        "value": 16880931.45
+        "value": 17041447.43
       },
       {
-        "name": "HUMAN RESOURCES DIVISION (HRD)",
-        "value": 14759631.57
+        "name": "DEPARTMENT OF HIGHER EDUCATION (RGT)",
+        "value": 14876236.9
       }
     ]
   },
@@ -1055,7 +1055,7 @@
       },
       {
         "name": "CITY OF LYNN",
-        "value": 343774545.99
+        "value": 343774512.99
       },
       {
         "name": "PAYMENT TO REFUND BOND ESCROW AGENT",
@@ -1075,7 +1075,7 @@
       },
       {
         "name": "CITY OF BROCKTON",
-        "value": 306038352.52
+        "value": 305934830.52
       },
       {
         "name": "CITY OF NEW BEDFORD",
@@ -1116,12 +1116,12 @@
         "value": 1735125229.98
       },
       {
-        "name": "RETIREMENT ALLOWANCE-STATE EMPLOYEES",
-        "value": 1577352302.4
+        "name": "BOND REDEMPTION (PRINCIPAL)",
+        "value": 1709864396.36
       },
       {
-        "name": "BOND REDEMPTION (PRINCIPAL)",
-        "value": 1429751890.79
+        "name": "RETIREMENT ALLOWANCE-STATE EMPLOYEES",
+        "value": 1577352302.4
       },
       {
         "name": "UMS - SUMMARY TRUST PAYMENT",
@@ -1145,7 +1145,7 @@
       },
       {
         "name": "MBTA",
-        "value": 605620070.61
+        "value": 605625110.61
       },
       {
         "name": "TUFTS HEALTH PUBLIC PLANS INC",
@@ -1168,12 +1168,16 @@
         "value": 436642592.84
       },
       {
+        "name": "HARVARD PILGRIM HEALTH CARE",
+        "value": 422392780.03
+      },
+      {
         "name": "BOND REDEMPTION (INTEREST)",
         "value": 403827150.25
       },
       {
-        "name": "HARVARD PILGRIM HEALTH CARE",
-        "value": 403360980.88
+        "name": "SUMMARY UMASS PAYROLL",
+        "value": 352522501.74
       },
       {
         "name": "MASS STATE LOTTERY COMMISSION",
@@ -1181,11 +1185,7 @@
       },
       {
         "name": "MASSACHUSETTS BEH HLTH PRT",
-        "value": 328636958.04
-      },
-      {
-        "name": "SUMMARY UMASS PAYROLL",
-        "value": 319938817.2
+        "value": 331447751.57
       },
       {
         "name": "HEALTH NEW ENGLAND INC",
@@ -1193,7 +1193,7 @@
       },
       {
         "name": "CITY OF SPRINGFIELD",
-        "value": 245585803.81
+        "value": 249265506.81
       },
       {
         "name": "UNITED HEALTHCARE INS CO",
@@ -1205,7 +1205,7 @@
       },
       {
         "name": "CITY OF WORCESTER",
-        "value": 207357168.88
+        "value": 207849689.36
       },
       {
         "name": "TUFTS ASSOCIATED HEALTH MAINT ORG INC",
@@ -1221,15 +1221,15 @@
       },
       {
         "name": "CITY OF BOSTON",
-        "value": 179149402.78
+        "value": 179222602.78
       },
       {
         "name": "BOSTON MEDICAL CENTER CORP",
-        "value": 173321066.58
+        "value": 173321076.58
       },
       {
         "name": "UMASS MEMORIAL MEDICAL CENTER INC",
-        "value": 169286237.1
+        "value": 169286687.1
       },
       {
         "name": "COMMONWEALTH HEALTH INS CONN AUTHORITY",
@@ -1237,7 +1237,7 @@
       },
       {
         "name": "MONTACHUSETT REGIONAL",
-        "value": 159496862.93
+        "value": 159525902.72
       },
       {
         "name": "SILVERSCRIPT INSURANCE COMPANY",
@@ -1249,11 +1249,11 @@
       },
       {
         "name": "CITY OF LYNN",
-        "value": 143643055.93
+        "value": 144453858.23
       },
       {
         "name": "CITY OF LAWRENCE",
-        "value": 141242945.04
+        "value": 142960703.7
       },
       {
         "name": "CHILDRENS HOSPITALCORPORATION",
@@ -1261,7 +1261,7 @@
       },
       {
         "name": "CITY OF BROCKTON",
-        "value": 130820173.68
+        "value": 129872400.2
       },
       {
         "name": "COMMUNITY CARE COOPERATIVE, INC.",
@@ -1269,19 +1269,23 @@
       },
       {
         "name": "CITY OF NEW BEDFORD",
-        "value": 120278618.55
-      },
-      {
-        "name": "CITY OF LOWELL",
-        "value": 118535271.04
+        "value": 121357420.55
       },
       {
         "name": "CITY OF FALL RIVER",
-        "value": 112537130.21
+        "value": 120431882.21
+      },
+      {
+        "name": "CITY OF LOWELL",
+        "value": 118702897.26
       },
       {
         "name": "VINFEN CORPORATION",
-        "value": 102215300.51
+        "value": 102553413.98
+      },
+      {
+        "name": "PAYMENT TO REFUND BOND ESCROW AGENT",
+        "value": 90740308.51
       },
       {
         "name": "BSC - SUMMARY TRUST PAYMENT",
@@ -1293,15 +1297,11 @@
       },
       {
         "name": "LAWRENCE GENERAL HOSPITAL INC",
-        "value": 75070473.7
+        "value": 75070765.41
       },
       {
         "name": "US DEPARTMENT OF LABOR",
         "value": 70868049.82
-      },
-      {
-        "name": "MASS GENERAL BRIGHAM HEALTH INSURANCE CO",
-        "value": 70329207.1
       }
     ]
   },
@@ -1372,11 +1372,11 @@
     },
     {
       "year": "2026",
-      "total": 100892759030.67
+      "total": 100884351235.35
     },
     {
       "year": "2027",
-      "total": 36154893626.12
+      "total": 36705582026.59
     }
   ],
   "payrollByDepartment": {
