@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T17:43:14.915Z",
+  "fetchedAt": "2026-12-07T22:37:31.638Z",
   "years": [
     "2025",
     "2026",
@@ -1646,7 +1646,7 @@
       {
         "department": "TRIAL COURT (TRC)",
         "totalPay": 681030351.86,
-        "employees": 7743
+        "employees": 7742
       },
       {
         "department": "DEPARTMENT OF DEVELOPMENTAL SERVICES (DMR)",
@@ -1887,8 +1887,8 @@
     "2026": [
       {
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "totalPay": 1762110171.46,
-        "employees": 29480
+        "totalPay": 1834139600.29,
+        "employees": 29594
       },
       {
         "department": "Massachusetts Bay Transportation Authority (MBT)",
@@ -1898,7 +1898,7 @@
       {
         "department": "TRIAL COURT (TRC)",
         "totalPay": 665057875.62,
-        "employees": 7572
+        "employees": 7573
       },
       {
         "department": "DEPARTMENT OF DEVELOPMENTAL SERVICES (DMR)",
@@ -1923,7 +1923,7 @@
       {
         "department": "DEPARTMENT OF MENTAL HEALTH (DMH)",
         "totalPay": 398780710.68,
-        "employees": 4642
+        "employees": 4643
       },
       {
         "department": "DEPARTMENT OF CHILDREN AND FAMILIES (DSS)",
@@ -2747,97 +2747,97 @@
         "name": "Francisco Martin",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Head Basketball Coach",
-        "totalPay": 2230929.74
+        "totalPay": 2443872.2
       },
       {
         "name": "Joseph Harasymiak",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Head Football Coach",
-        "totalPay": 1340852.46
+        "totalPay": 1487091.4
       },
       {
         "name": "Terence Flotte",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Exec Dep Chanc Provost & Dean",
-        "totalPay": 1126474.24
+        "totalPay": 1161897.96
       },
       {
         "name": "Martin Meehan",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "President, University of Mass",
-        "totalPay": 938849.76
+        "totalPay": 970717.34
       },
       {
         "name": "Ryan Bamford",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Athletic Director",
-        "totalPay": 846162.77
+        "totalPay": 875347.77
       },
       {
         "name": "Lisa Colombo",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Exec VC, ForHealth Consulting",
-        "totalPay": 826565.3
+        "totalPay": 852142.22
       },
       {
         "name": "Marcelo Suarez-Orozco",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chancellor",
-        "totalPay": 720056.68
+        "totalPay": 744287.46
       },
       {
         "name": "Javier Reyes",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chancellor",
-        "totalPay": 706651.89
+        "totalPay": 731990.49
       },
       {
         "name": "Gregory Carvel",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Athletic Coach",
-        "totalPay": 672215.36
+        "totalPay": 700706.4
       },
       {
         "name": "Julie Chen",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chancellor",
-        "totalPay": 660129.34
+        "totalPay": 683329.34
       },
       {
         "name": "Mark Fuller",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chancellor",
-        "totalPay": 650566.83
-      },
-      {
-        "name": "Kenneth Rock",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Chair of Dept Tenured/Tn Track",
-        "totalPay": 596572.2
+        "totalPay": 673759.65
       },
       {
         "name": "Donald Brown",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Head Football Coach",
-        "totalPay": 593586.29
+        "totalPay": 647548.64
       },
       {
         "name": "Michael Collins",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Professor Tenured/Tenure Track",
-        "totalPay": 586569.2
+        "totalPay": 632446.12
+      },
+      {
+        "name": "Kenneth Rock",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Chair of Dept Tenured/Tn Track",
+        "totalPay": 621283.32
       },
       {
         "name": "Anne Massey",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Dean, School of Management",
-        "totalPay": 577814.38
+        "totalPay": 602247.96
       },
       {
         "name": "Peter Reinhart",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Dir Inst Applied Life Sciences",
-        "totalPay": 554435
+        "totalPay": 577928.4
       },
       {
         "name": "Stephen O'Toole",
@@ -2849,25 +2849,31 @@
         "name": "Donald Towsley",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Distinguished Professor",
-        "totalPay": 518219.76
+        "totalPay": 534255.08
       },
       {
         "name": "Hong Yu",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Professor (FRRP/Director)",
-        "totalPay": 510142.14
+        "totalPay": 526199.2
       },
       {
         "name": "David Flanagan",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Dep EVC, Facilities Management",
-        "totalPay": 507371.27
+        "totalPay": 524746.99
       },
       {
         "name": "Fouad Abd-El-Khalick",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Provost/VC for Academic Aff",
-        "totalPay": 498128.05
+        "totalPay": 519240.49
+      },
+      {
+        "name": "Lisa Calise",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Senior Vice President",
+        "totalPay": 514146.02
       },
       {
         "name": "Thomas Connolly",
@@ -2876,10 +2882,10 @@
         "totalPay": 494729.22
       },
       {
-        "name": "Lisa Calise",
+        "name": "Lee Leiber",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Senior Vice President",
-        "totalPay": 493268.6
+        "title": "Dep EVC, CIO",
+        "totalPay": 493654
       },
       {
         "name": "Phillip Eng",
@@ -2888,16 +2894,58 @@
         "totalPay": 487970.03
       },
       {
-        "name": "Lee Leiber",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Dep EVC, CIO",
-        "totalPay": 477307.84
-      },
-      {
         "name": "Michael Sullivan",
         "department": "DEPARTMENT OF STATE POLICE (POL)",
         "title": "State Police Trooper,1st Class",
         "totalPay": 474841
+      },
+      {
+        "name": "Roger Davis",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Chair of Dept Tenured/Tn Track",
+        "totalPay": 474209
+      },
+      {
+        "name": "Marcy Culverwell",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Sr Assoc VC, Admin & Finance",
+        "totalPay": 472076.89
+      },
+      {
+        "name": "Sanjay Raman",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Dean, Engineering",
+        "totalPay": 471324.79
+      },
+      {
+        "name": "David Lowy",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "General Counsel",
+        "totalPay": 470651.91
+      },
+      {
+        "name": "Normand Bazin",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Head Coach - Men's Ice Hockey",
+        "totalPay": 469615.53
+      },
+      {
+        "name": "Celia Schiffer",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Chair of Dept Tenured/Tn Track",
+        "totalPay": 466647
+      },
+      {
+        "name": "Jeroan Allison",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Chair of Dept Tenured/Tn Track",
+        "totalPay": 465962.44
+      },
+      {
+        "name": "Adam Wise",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "VC-University Advancement",
+        "totalPay": 465923.35
       },
       {
         "name": "Dana Atkinson",
@@ -2906,28 +2954,58 @@
         "totalPay": 465203.56
       },
       {
+        "name": "Craig Mello",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Professor Tenured/Tenure Track",
+        "totalPay": 465192.5
+      },
+      {
+        "name": "Abdallah Georges Assaf",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Professor U of M",
+        "totalPay": 464828.72
+      },
+      {
+        "name": "Nefertiti Walker",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Sr.VP Academic&Stud Affair",
+        "totalPay": 464747.35
+      },
+      {
         "name": "Mindy Hull",
         "department": "CHIEF MEDICAL EXAMINER (CME)",
         "title": "Chief Medical Examiner",
         "totalPay": 464664.18
       },
       {
-        "name": "Marcy Culverwell",
+        "name": "Mary Ahn",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Sr Assoc VC, Admin & Finance",
-        "totalPay": 455999.96
+        "title": "Vice Provost Faculty Affairs",
+        "totalPay": 462856
       },
       {
-        "name": "Roger Davis",
+        "name": "Richard Gregory",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chair of Dept Tenured/Tn Track",
-        "totalPay": 455240.64
+        "totalPay": 458293.5
       },
       {
-        "name": "Sanjay Raman",
+        "name": "Fousseni Chabi-Yo",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Dean, Engineering",
-        "totalPay": 452202.84
+        "title": "Assoc Dean, School of Mgmt",
+        "totalPay": 453220.9
+      },
+      {
+        "name": "Patrick Gallagher",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Dep EVC Chief HR Officer",
+        "totalPay": 453000
+      },
+      {
+        "name": "Mark Johnson",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Chair of Dept Tenured/Ten Trk",
+        "totalPay": 452839.41
       },
       {
         "name": "Paul Burns",
@@ -2936,58 +3014,10 @@
         "totalPay": 451938.05
       },
       {
-        "name": "David Lowy",
+        "name": "Murugappan Muthukumar",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "General Counsel",
-        "totalPay": 451067.09
-      },
-      {
-        "name": "Normand Bazin",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Head Coach - Men's Ice Hockey",
-        "totalPay": 448846.29
-      },
-      {
-        "name": "Adam Wise",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "VC-University Advancement",
-        "totalPay": 448810.73
-      },
-      {
-        "name": "Abdallah Georges Assaf",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Professor U of M",
-        "totalPay": 448322.5
-      },
-      {
-        "name": "Celia Schiffer",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Chair of Dept Tenured/Tn Track",
-        "totalPay": 447981.12
-      },
-      {
-        "name": "Jeroan Allison",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Chair of Dept Tenured/Tn Track",
-        "totalPay": 447323.94
-      },
-      {
-        "name": "Craig Mello",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Professor Tenured/Tenure Track",
-        "totalPay": 446584.8
-      },
-      {
-        "name": "Nefertiti Walker",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Sr.VP Academic&Stud Affair",
-        "totalPay": 445875.81
-      },
-      {
-        "name": "Mary Ahn",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Vice Provost Faculty Affairs",
-        "totalPay": 444341.76
+        "title": "Wilmer D. Barrett Professor",
+        "totalPay": 451250.58
       },
       {
         "name": "John Strazzullo",
@@ -3002,46 +3032,16 @@
         "totalPay": 443297.72
       },
       {
-        "name": "Richard Gregory",
+        "name": "James Watkins",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Chair of Dept Tenured/Tn Track",
-        "totalPay": 439961.76
-      },
-      {
-        "name": "Patrick Gallagher",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Dep EVC Chief HR Officer",
-        "totalPay": 438000
-      },
-      {
-        "name": "Murugappan Muthukumar",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Wilmer D. Barrett Professor",
-        "totalPay": 437122.16
-      },
-      {
-        "name": "Mark Johnson",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Chair of Dept Tenured/Ten Trk",
-        "totalPay": 434828.03
-      },
-      {
-        "name": "Fousseni Chabi-Yo",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Assoc Dean, School of Mgmt",
-        "totalPay": 432900.72
+        "title": "Associate Vice Chancellor",
+        "totalPay": 440508.66
       },
       {
         "name": "Maxwell Mayer",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Asst Professor",
-        "totalPay": 430535.72
-      },
-      {
-        "name": "Sankaran Thayumanavan",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Distinguished Professor",
-        "totalPay": 425356.44
+        "totalPay": 440052
       }
     ]
   },
@@ -3129,12 +3129,12 @@
     {
       "year": "2025",
       "totalPayroll": 10885746355.39,
-      "headcount": 162458
+      "headcount": 162457
     },
     {
       "year": "2026",
-      "totalPayroll": 10898056509.7,
-      "headcount": 158845
+      "totalPayroll": 10970085938.53,
+      "headcount": 158962
     }
   ],
   "quasiByAgency": [
