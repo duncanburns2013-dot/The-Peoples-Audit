@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T20:42:45.577Z",
+  "fetchedAt": "2026-12-08T19:32:27.188Z",
   "years": [
     "2026",
     "2025",
@@ -14,15 +14,15 @@
     "2016"
   ],
   "filerCount": 2513,
-  "count": 1051,
+  "count": 1052,
   "monthsSearched": 24,
   "preservedFromCache": false,
   "warnings": [],
   "dates": {
     "10176": {
-      "date": "12/3/2026",
+      "date": "12/4/2026",
       "amount": "$500.00",
-      "contributor": "Carpenters Local Union #336 Political Action Committee"
+      "contributor": "I B E W #455 P A C"
     },
     "10250": {
       "date": "1/15/2026",
@@ -35,9 +35,9 @@
       "contributor": "Morrissey, Michael"
     },
     "10328": {
-      "date": "11/9/2026",
-      "amount": "$200.00",
-      "contributor": "Ironworkers Union Local 7 Pol Action Comm"
+      "date": "12/7/2026",
+      "amount": "$500.00",
+      "contributor": "Boston Police Patrolmens Assoc. Pol Action Comm."
     },
     "10595": {
       "date": "10/15/2026",
@@ -235,9 +235,9 @@
       "contributor": "Anderson, Roy"
     },
     "12894": {
-      "date": "11/2/2026",
-      "amount": "$250.00",
-      "contributor": "Bolduc, Robert"
+      "date": "12/3/2026",
+      "amount": "$300.00",
+      "contributor": "Cignoli, Anthony"
     },
     "12909": {
       "date": "11/30/2026",
@@ -370,9 +370,9 @@
       "contributor": "Riordan, John"
     },
     "13597": {
-      "date": "12/1/2026",
-      "amount": "$250.00",
-      "contributor": "Sousa, Antonio"
+      "date": "12/8/2026",
+      "amount": "$500.00",
+      "contributor": "Painters & Allied Trades District Council No. 35"
     },
     "13624": {
       "date": "9/11/2025",
@@ -430,9 +430,9 @@
       "contributor": "Bethony, Theresa"
     },
     "13811": {
-      "date": "11/25/2026",
-      "amount": "$500.00",
-      "contributor": "Ironworkers Union Local 7 Pol Action Comm"
+      "date": "12/2/2026",
+      "amount": "$25.00",
+      "contributor": "Angekats, Dorita"
     },
     "13828": {
       "date": "1/21/2026",
@@ -620,9 +620,9 @@
       "contributor": "Ash, Jay"
     },
     "14543": {
-      "date": "11/18/2026",
-      "amount": "$250.00",
-      "contributor": "Seiu Local 888"
+      "date": "12/8/2026",
+      "amount": "$200.00",
+      "contributor": "Andoscia, Lisa"
     },
     "14589": {
       "date": "12/12/2025",
@@ -650,9 +650,9 @@
       "contributor": "Athy, Anthony"
     },
     "14680": {
-      "date": "12/4/2026",
+      "date": "12/6/2026",
       "amount": "$200.00",
-      "contributor": "Bartley, John"
+      "contributor": "Basile, Carlo"
     },
     "14681": {
       "date": "10/8/2026",
@@ -660,9 +660,9 @@
       "contributor": "AFT Massachusetts PAC"
     },
     "14687": {
-      "date": "11/18/2026",
-      "amount": "$150.00",
-      "contributor": "Abdulky, Obaida"
+      "date": "12/4/2026",
+      "amount": "$36.00",
+      "contributor": "Abamowitz, Aliyohu"
     },
     "14713": {
       "date": "10/9/2026",
@@ -945,9 +945,9 @@
       "contributor": "Livie, Patricia"
     },
     "15236": {
-      "date": "10/30/2026",
-      "amount": "$250.00",
-      "contributor": "Boston Carmen's Union PAC"
+      "date": "12/2/2026",
+      "amount": "$25.00",
+      "contributor": "Reinstein, Kathy"
     },
     "15262": {
       "date": "11/19/2025",
@@ -1000,9 +1000,9 @@
       "contributor": "Abreu, Heidy"
     },
     "15319": {
-      "date": "10/10/2026",
-      "amount": "$200.00",
-      "contributor": "Aggregated Unitemized Receipts"
+      "date": "12/4/2026",
+      "amount": "$100.00",
+      "contributor": "Brennan, Edmund"
     },
     "15320": {
       "date": "11/5/2025",
@@ -1805,7 +1805,7 @@
       "contributor": "Camancho, Angelina"
     },
     "16410": {
-      "date": "10/7/2026",
+      "date": "11/9/2026",
       "amount": "$25.00",
       "contributor": "Muzquiz, Daniel"
     },
@@ -2205,9 +2205,9 @@
       "contributor": "Hannigan, Joseph"
     },
     "16987": {
-      "date": "12/2/2026",
-      "amount": "$10.00",
-      "contributor": "Lomax, Pamela"
+      "date": "12/8/2026",
+      "amount": "$50.00",
+      "contributor": "Easterling, Jaclyn"
     },
     "17001": {
       "date": "4/24/2026",
@@ -2315,9 +2315,9 @@
       "contributor": "Colorio, Donna M."
     },
     "17143": {
-      "date": "11/16/2026",
-      "amount": "$25.00",
-      "contributor": "Kovacs, Alan"
+      "date": "12/7/2026",
+      "amount": "$1,000.00",
+      "contributor": "Forte, Cheryl"
     },
     "17146": {
       "date": "11/3/2026",
@@ -2363,6 +2363,11 @@
       "date": "10/30/2026",
       "amount": "$0.52",
       "contributor": "Polish National Credit Union"
+    },
+    "17199": {
+      "date": "11/23/2026",
+      "amount": "$500.00",
+      "contributor": "Ottaviani Sr., Phil"
     },
     "17206": {
       "date": "11/6/2026",
@@ -3110,9 +3115,9 @@
       "contributor": "Griffin, Brandon James"
     },
     "17971": {
-      "date": "11/25/2026",
+      "date": "11/29/2026",
       "amount": "$100.00",
-      "contributor": "Ahern, Charles"
+      "contributor": "Aiello, Joseph"
     },
     "17975": {
       "date": "3/3/2025",
@@ -3135,9 +3140,9 @@
       "contributor": "DeLorey, James"
     },
     "17981": {
-      "date": "11/24/2026",
-      "amount": "$100.00",
-      "contributor": "Bridges, Mary"
+      "date": "12/7/2026",
+      "amount": "$500.00",
+      "contributor": "Abramson, Joel"
     },
     "17984": {
       "date": "5/5/2025",
@@ -3160,9 +3165,9 @@
       "contributor": "Yanovsky, Vladislav"
     },
     "17993": {
-      "date": "11/17/2026",
-      "amount": "$0.46",
-      "contributor": "Td Bank"
+      "date": "12/8/2026",
+      "amount": "$25.00",
+      "contributor": "Amicone, Danny"
     },
     "17996": {
       "date": "1/6/2025",
@@ -4590,9 +4595,9 @@
       "contributor": "Enchanted Lion"
     },
     "19260": {
-      "date": "11/20/2026",
-      "amount": "$50.00",
-      "contributor": "Balsamo, Salvatore"
+      "date": "12/8/2026",
+      "amount": "$1,000.00",
+      "contributor": "Jacobs, Gail"
     },
     "19261": {
       "date": "12/31/2025",
