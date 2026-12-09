@@ -1,16 +1,11 @@
 {
-  "fetchedAt": "2026-12-09T03:17:13.957Z",
+  "fetchedAt": "2026-12-09T20:00:18.907Z",
   "preservedFromCache": false,
   "sources": [
     {
       "name": "massbondholder.com · News",
       "ok": true,
       "count": 15
-    },
-    {
-      "name": "massbondholder.com · Official Statements",
-      "ok": true,
-      "count": 74
     },
     {
       "name": "mass.gov · Debt Management",
@@ -21,21 +16,16 @@
       "name": "mass.gov · Office of the Treasurer",
       "ok": true,
       "count": 0
+    },
+    {
+      "name": "massbondholder.com · Official Statements",
+      "ok": true,
+      "count": 74
     }
   ],
   "warnings": [],
   "count": 30,
   "items": [
-    {
-      "id": "mbh:/december-2026-bond-sale-mdfa-bonds-whitehead-institute-biomedical-research-issue-series-2026",
-      "title": "Read more about December 2026 Bond Sale: MDFA Bonds, Whitehead Institute for Biomedical Research Issue, Series 2026",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "News / Disclosure",
-      "date": "2026-12-01",
-      "url": "https://www.massbondholder.com/december-2026-bond-sale-mdfa-bonds-whitehead-institute-biomedical-research-issue-series-2026",
-      "summary": "",
-      "source": "MassBondHolder"
-    },
     {
       "id": "mbh:/december-2026-bond-sale-senior-national-charter-school-revolving-loan-fund-revenue-bonds-series",
       "title": "Read more about December 2026 Bond Sale: Senior National Charter School Revolving Loan Fund Revenue Bonds Series 2026C",
@@ -93,6 +83,16 @@
       "type": "News / Disclosure",
       "date": "2026-10-01",
       "url": "https://www.massbondholder.com/october-2026-socioeconomic-indicators-report-now-available",
+      "summary": "",
+      "source": "MassBondHolder"
+    },
+    {
+      "id": "mbh:/october-2026-bond-sales-dedicated-transportation-revenue-bonds-and-grant-anticipation-notes",
+      "title": "Read more about October 2026 Bond Sales: Dedicated Transportation Revenue Bonds and Grant Anticipation Notes",
+      "issuer": "Commonwealth of Massachusetts",
+      "type": "Revenue Update",
+      "date": "2026-10-01",
+      "url": "https://www.massbondholder.com/october-2026-bond-sales-dedicated-transportation-revenue-bonds-and-grant-anticipation-notes",
       "summary": "",
       "source": "MassBondHolder"
     },
