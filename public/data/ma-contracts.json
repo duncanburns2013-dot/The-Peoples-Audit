@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T21:30:41.296Z",
+  "fetchedAt": "2026-12-10T00:17:45.800Z",
   "fiscalYear": "2027",
   "note": "Top contracts/encumbrances by total payments, derived from CTHRU spending. COMMBUYS does not expose a public API; this is the closest open-data view of where state contract dollars flow.",
   "preservedFromCache": false,
@@ -31,6 +31,34 @@
       "paymentCount": 28,
       "firstDate": "2026-08-06",
       "lastDate": "2026-11-04"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "EOL - SUMMARY TRUST PAYMENT",
+      "department": "EXECUTIVE OFFICE OF LABOR AND WORKFORCE DEVELOPMENT (EOL)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF LABOR AND WORKFORCE DEVELOPMENT",
+      "appropriation": "(70036605) PAYMENTS TO DIRECTOR OF EMPLOYMENT",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 937698711.97,
+      "paymentCount": 5,
+      "firstDate": "2026-08-06",
+      "lastDate": "2026-12-04"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "BOSTON MEDICAL CENTER HEALTH P",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 922955153.98,
+      "paymentCount": 83,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -92,20 +120,6 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
-      "vendor": "EOL - SUMMARY TRUST PAYMENT",
-      "department": "EXECUTIVE OFFICE OF LABOR AND WORKFORCE DEVELOPMENT (EOL)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF LABOR AND WORKFORCE DEVELOPMENT",
-      "appropriation": "(70036605) PAYMENTS TO DIRECTOR OF EMPLOYMENT",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 767411541.65,
-      "paymentCount": 4,
-      "firstDate": "2026-08-06",
-      "lastDate": "2026-11-04"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
       "vendor": "RETIREMENT ALLOWANCE-TEACHERS",
       "department": "TEACHERS RETIREMENT BOARD (TRB)",
       "cabinetSecretariat": "EXECUTIVE OFFICE FOR ADMINSTRATION & FINANCE",
@@ -129,20 +143,6 @@
       "paymentCount": 7,
       "firstDate": "2026-07-27",
       "lastDate": "2026-08-25"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "BOSTON MEDICAL CENTER HEALTH P",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 610527366.72,
-      "paymentCount": 56,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-17"
     },
     {
       "encumbranceId": "(CT) INTF00X02027S0136193",
@@ -207,6 +207,20 @@
       "vendor": "BOSTON MEDICAL CENTER HEALTH P",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 331964788.99,
+      "paymentCount": 88,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "BOSTON MEDICAL CENTER HEALTH P",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
       "appropriation": "(40000940) ACA EXPANSION POPULATIONS",
       "objectClass": "(RR) BENEFIT PROGRAMS",
       "totalAmount": 321863550.8,
@@ -241,6 +255,20 @@
       "paymentCount": 21,
       "firstDate": "2026-08-11",
       "lastDate": "2026-11-13"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "MASS GENERAL BRIGHAM HEALTH PLAN INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 242151968.86,
+      "paymentCount": 14,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -325,20 +353,6 @@
       "paymentCount": 3,
       "firstDate": "2026-09-24",
       "lastDate": "2026-11-20"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "BOSTON MEDICAL CENTER HEALTH P",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 204295875.22,
-      "paymentCount": 55,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-17"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -470,15 +484,15 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
-      "vendor": "MASS GENERAL BRIGHAM HEALTH PLAN INC",
+      "vendor": "FALLON COMMUNITY HEALTH PLAN",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
       "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
       "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 156458748.86,
-      "paymentCount": 10,
+      "totalAmount": 165320594.92,
+      "paymentCount": 29,
       "firstDate": "2026-10-13",
-      "lastDate": "2026-11-17"
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -507,6 +521,20 @@
       "paymentCount": 18,
       "firstDate": "2026-10-23",
       "lastDate": "2026-11-10"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "TUFTS HEALTH PUBLIC PLANS INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 146274377.49,
+      "paymentCount": 28,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "(EAV) 07012700000000000001",
@@ -764,6 +792,20 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
+      "vendor": "MASS GENERAL BRIGHAM HEALTH PLAN INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 111950974.06,
+      "paymentCount": 10,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
       "vendor": "TUFTS ASSOCIATED HEALTH MAINT ORG INC",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
@@ -783,10 +825,10 @@
       "cabinetSecretariat": "EXECUTIVE OFFICE FOR ADMINSTRATION & FINANCE",
       "appropriation": "(UNASSIGNED) GROUP INSURANCE PREMIUM AND PLAN COSTS,",
       "objectClass": "(DD) PENSION & INSURANCE RELATED EX",
-      "totalAmount": 107034636.08,
-      "paymentCount": 14,
+      "totalAmount": 108253994.04,
+      "paymentCount": 15,
       "firstDate": "2026-10-06",
-      "lastDate": "2026-12-02"
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "(GAE) 27MEDICAREPARTD00001",
@@ -859,20 +901,6 @@
       "lastDate": "2026-09-15"
     },
     {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "FALLON COMMUNITY HEALTH PLAN",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 101255180.42,
-      "paymentCount": 20,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-17"
-    },
-    {
       "encumbranceId": "(CT) 06302300000000003500",
       "encumbranceType": "CT",
       "encumbranceBody": "06302300000000003500",
@@ -899,6 +927,20 @@
       "paymentCount": 4,
       "firstDate": "2026-09-23",
       "lastDate": "2026-10-14"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "MASSACHUSETTS BEH HLTH PRT",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 98604025.63,
+      "paymentCount": 10,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -960,20 +1002,6 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
-      "vendor": "TUFTS HEALTH PUBLIC PLANS INC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 93574004.53,
-      "paymentCount": 20,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-17"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
       "vendor": "UNITED HEALTHCARE INS CO",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
@@ -1030,6 +1058,20 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
+      "vendor": "HEALTH NEW ENGLAND INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 86401564.91,
+      "paymentCount": 9,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
       "vendor": "CHILDRENS HOSPITALCORPORATION",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
@@ -1039,6 +1081,34 @@
       "paymentCount": 11,
       "firstDate": "2026-09-29",
       "lastDate": "2026-11-10"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "FALLON COMMUNITY HEALTH PLAN",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 84457850.14,
+      "paymentCount": 31,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "TEMPUS UNLIMITED INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MASSHEALTH SENIOR CARE",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 83718842.77,
+      "paymentCount": 71,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "(GAE) 27LOCALAIDPAYMENT001",
@@ -1086,6 +1156,34 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
+      "vendor": "TEMPUS UNLIMITED INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 79683536.31,
+      "paymentCount": 66,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "TUFTS HEALTH PUBLIC PLANS INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 77944153,
+      "paymentCount": 24,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
       "vendor": "MASS BAY TRANSPORTATION AUTH",
       "department": "OFFICE OF THE COMPTROLLER (CTR)",
       "cabinetSecretariat": "CTR/FAD ACCOUNTING ENTITIES",
@@ -1095,20 +1193,6 @@
       "paymentCount": 2,
       "firstDate": "2026-08-05",
       "lastDate": "2026-09-01"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "TEMPUS UNLIMITED INC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MASSHEALTH SENIOR CARE",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 76748453.71,
-      "paymentCount": 65,
-      "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -1142,15 +1226,15 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
-      "vendor": "TEMPUS UNLIMITED INC",
+      "vendor": "COMMUNITY CARE COOPERATIVE, INC.",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
       "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
       "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 73142959.68,
-      "paymentCount": 62,
-      "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
+      "totalAmount": 74197168.85,
+      "paymentCount": 6,
+      "firstDate": "2026-11-09",
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -1226,29 +1310,15 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
-      "vendor": "MASS GENERAL BRIGHAM HEALTH PLAN INC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 69319352.88,
-      "paymentCount": 6,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-17"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
       "vendor": "BOSTON MEDICAL CENTER CORP",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
       "appropriation": "(UNASSIGNED) INDEMNITY / THIRD PARTY LIABILITY PLAN",
       "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 68554029.61,
-      "paymentCount": 174,
+      "totalAmount": 68645441.95,
+      "paymentCount": 188,
       "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -1335,20 +1405,6 @@
       "lastDate": "2026-11-13"
     },
     {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "HEALTH NEW ENGLAND INC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 61252864.76,
-      "paymentCount": 6,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-17"
-    },
-    {
       "encumbranceId": "(GAE) 27LOCALAIDPAYMENT001",
       "encumbranceType": "GAE",
       "encumbranceBody": "27LOCALAIDPAYMENT001",
@@ -1361,20 +1417,6 @@
       "paymentCount": 5,
       "firstDate": "2026-09-30",
       "lastDate": "2026-12-03"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "MASSACHUSETTS BEH HLTH PRT",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 60355664.67,
-      "paymentCount": 5,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-10"
     },
     {
       "encumbranceId": "(CT) INTF00X02027S0136192",
@@ -1419,6 +1461,20 @@
       "lastDate": "2026-09-08"
     },
     {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "TEMPUS UNLIMITED INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) INDEMNITY / THIRD PARTY LIABILITY PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 58977250.25,
+      "paymentCount": 1613,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
+    },
+    {
       "encumbranceId": "(GAE) 27LOCALAIDPAYMENT001",
       "encumbranceType": "GAE",
       "encumbranceBody": "27LOCALAIDPAYMENT001",
@@ -1431,6 +1487,20 @@
       "paymentCount": 9,
       "firstDate": "2026-09-30",
       "lastDate": "2026-12-03"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "MASSACHUSETTS BEH HLTH PRT",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 58365636.66,
+      "paymentCount": 6,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -1517,20 +1587,6 @@
       "lastDate": "2026-09-03"
     },
     {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "TEMPUS UNLIMITED INC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) INDEMNITY / THIRD PARTY LIABILITY PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 54202976.47,
-      "paymentCount": 1608,
-      "firstDate": "2026-09-21",
-      "lastDate": "2026-12-01"
-    },
-    {
       "encumbranceId": "(GAE) 27LOCALAIDPAYMENT001",
       "encumbranceType": "GAE",
       "encumbranceBody": "27LOCALAIDPAYMENT001",
@@ -1543,20 +1599,6 @@
       "paymentCount": 13,
       "firstDate": "2026-09-30",
       "lastDate": "2026-12-03"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "FALLON COMMUNITY HEALTH PLAN",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 52736524.2,
-      "paymentCount": 19,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-17"
     },
     {
       "encumbranceId": "(GAE) FY2027ROOMSCONSOLIDA",
@@ -1585,20 +1627,6 @@
       "paymentCount": 24,
       "firstDate": "2026-08-11",
       "lastDate": "2026-11-13"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "TUFTS HEALTH PUBLIC PLANS INC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 51370547.16,
-      "paymentCount": 15,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-17"
     },
     {
       "encumbranceId": "(GAE) FY2027MBTALOCALAID00",
@@ -1791,24 +1819,10 @@
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
       "appropriation": "(UNASSIGNED) INDEMNITY / THIRD PARTY LIABILITY PLAN",
       "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 41322443.79,
-      "paymentCount": 36,
+      "totalAmount": 41468301.53,
+      "paymentCount": 38,
       "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "COMMUNITY CARE COOPERATIVE, INC.",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 40729936.44,
-      "paymentCount": 4,
-      "firstDate": "2026-11-09",
-      "lastDate": "2026-11-17"
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -1837,20 +1851,6 @@
       "paymentCount": 8,
       "firstDate": "2026-07-13",
       "lastDate": "2026-09-14"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "MASSACHUSETTS BEH HLTH PRT",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 38895966.79,
-      "paymentCount": 4,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-09"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -2055,6 +2055,20 @@
       "vendor": "HEALTH NEW ENGLAND INC",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 29740967.26,
+      "paymentCount": 8,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "HEALTH NEW ENGLAND INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
       "appropriation": "(UNASSIGNED) HOSPITAL INVESTMENT AND PERFORMANCE TRUST FUND",
       "objectClass": "(RR) BENEFIT PROGRAMS",
       "totalAmount": 29645015.77,
@@ -2071,10 +2085,38 @@
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
       "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
       "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 28658965.37,
-      "paymentCount": 9,
+      "totalAmount": 28673881.04,
+      "paymentCount": 10,
       "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "RHG MEDICAID NETWORK LLC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 28337578.36,
+      "paymentCount": 7,
+      "firstDate": "2026-10-13",
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "COMMUNITY CARE COOPERATIVE, INC.",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 27558840.26,
+      "paymentCount": 6,
+      "firstDate": "2026-11-09",
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "(CT) 06302300000000003494",
@@ -2094,15 +2136,29 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
+      "vendor": "CVS PHARMACY INC.",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) INDEMNITY / THIRD PARTY LIABILITY PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 27415367.18,
+      "paymentCount": 4564,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
       "vendor": "MONTACHUSETT REGIONAL",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
       "appropriation": "(UNASSIGNED) INDEMNITY / THIRD PARTY LIABILITY PLAN",
       "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 27264318.03,
-      "paymentCount": 9,
+      "totalAmount": 27279699.98,
+      "paymentCount": 10,
       "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "(CT) 06302300000000003494",
@@ -2206,20 +2262,6 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
-      "vendor": "CVS PHARMACY INC.",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) INDEMNITY / THIRD PARTY LIABILITY PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 25199408.16,
-      "paymentCount": 4182,
-      "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
       "vendor": "UMASS MEMORIAL MEDICAL GROUP",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
@@ -2239,10 +2281,10 @@
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
       "appropriation": "(UNASSIGNED) INDEMNITY / THIRD PARTY LIABILITY PLAN",
       "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 24895989.37,
-      "paymentCount": 6,
+      "totalAmount": 24997284.02,
+      "paymentCount": 8,
       "firstDate": "2026-10-13",
-      "lastDate": "2026-11-16"
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -2444,20 +2486,6 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
-      "vendor": "HEALTH NEW ENGLAND INC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 20454418.26,
-      "paymentCount": 6,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-17"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
       "vendor": "TUFTS HEALTH PUBLIC PLANS INC",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
@@ -2537,6 +2565,20 @@
       "paymentCount": 1,
       "firstDate": "2026-09-17",
       "lastDate": "2026-09-17"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "UMASS MEMORIAL MEDICAL CENTER INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 19425435.28,
+      "paymentCount": 92,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -2763,6 +2805,20 @@
       "lastDate": "2026-11-30"
     },
     {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "CHILDRENS HOSPITALCORPORATION",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 17228567.86,
+      "paymentCount": 45,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
+    },
+    {
       "encumbranceId": "(GAE) 27LOCALAIDPAYMENT001",
       "encumbranceType": "GAE",
       "encumbranceBody": "27LOCALAIDPAYMENT001",
@@ -2775,20 +2831,6 @@
       "paymentCount": 2,
       "firstDate": "2026-07-31",
       "lastDate": "2026-08-31"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "UMASS MEMORIAL MEDICAL CENTER INC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 17139072.88,
-      "paymentCount": 85,
-      "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -3032,15 +3074,15 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
-      "vendor": "CHILDRENS HOSPITALCORPORATION",
+      "vendor": "CVS PHARMACY INC.",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
       "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 15177633.76,
-      "paymentCount": 42,
+      "totalAmount": 15146128.52,
+      "paymentCount": 4474,
       "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "(CT) FY27MCCANETOPSCAP001",
@@ -3239,6 +3281,20 @@
       "lastDate": "2026-09-03"
     },
     {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "UMASS MEMORIAL MEDICAL CENTER INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) INDEMNITY / THIRD PARTY LIABILITY PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 13891585.57,
+      "paymentCount": 155,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
+    },
+    {
       "encumbranceId": "(PC) INTF5120W40385048735",
       "encumbranceType": "PC",
       "encumbranceBody": "INTF5120W40385048735",
@@ -3267,20 +3323,6 @@
       "lastDate": "2026-10-06"
     },
     {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "CVS PHARMACY INC.",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 13838494.93,
-      "paymentCount": 4100,
-      "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
-    },
-    {
       "encumbranceId": "(CT) CHOICESSFY2700000000",
       "encumbranceType": "CT",
       "encumbranceBody": "CHOICESSFY2700000000",
@@ -3307,20 +3349,6 @@
       "paymentCount": 2,
       "firstDate": "2026-07-31",
       "lastDate": "2026-08-31"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "COMMUNITY CARE COOPERATIVE, INC.",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 13505949.44,
-      "paymentCount": 4,
-      "firstDate": "2026-11-09",
-      "lastDate": "2026-11-17"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -3441,20 +3469,6 @@
       "vendor": "MASSACHUSETTS LEGAL ASSISTANCE CORP",
       "department": "SUPREME JUDICIAL COURT (SJC)",
       "cabinetSecretariat": "JUDICIARY",
-      "appropriation": "(UNASSIGNED) MASSACHUSETTS LEGAL ASSISTANCE CORP.",
-      "objectClass": "(PP) STATE AID/POL SUB",
-      "totalAmount": 12750000,
-      "paymentCount": 1,
-      "firstDate": "2026-11-13",
-      "lastDate": "2026-11-13"
-    },
-    {
-      "encumbranceId": "(CT) 20270721266000202301",
-      "encumbranceType": "CT",
-      "encumbranceBody": "20270721266000202301",
-      "vendor": "MASSACHUSETTS LEGAL ASSISTANCE CORP",
-      "department": "SUPREME JUDICIAL COURT (SJC)",
-      "cabinetSecretariat": "JUDICIARY",
       "appropriation": "(03211600) MASSACHUSETTS LEGAL ASSISTANCE CORP.",
       "objectClass": "(PP) STATE AID/POL SUB",
       "totalAmount": 12750000,
@@ -3463,32 +3477,32 @@
       "lastDate": "2026-08-12"
     },
     {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "RHG MEDICAID NETWORK LLC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 12651227.92,
-      "paymentCount": 5,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-17"
+      "encumbranceId": "(CT) 20270721266000202301",
+      "encumbranceType": "CT",
+      "encumbranceBody": "20270721266000202301",
+      "vendor": "MASSACHUSETTS LEGAL ASSISTANCE CORP",
+      "department": "SUPREME JUDICIAL COURT (SJC)",
+      "cabinetSecretariat": "JUDICIARY",
+      "appropriation": "(UNASSIGNED) MASSACHUSETTS LEGAL ASSISTANCE CORP.",
+      "objectClass": "(PP) STATE AID/POL SUB",
+      "totalAmount": 12750000,
+      "paymentCount": 1,
+      "firstDate": "2026-11-13",
+      "lastDate": "2026-11-13"
     },
     {
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
-      "vendor": "UMASS MEMORIAL MEDICAL CENTER INC",
+      "vendor": "HEBREW REHABILITATION CENTER",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) INDEMNITY / THIRD PARTY LIABILITY PLAN",
+      "appropriation": "(UNASSIGNED) MASSHEALTH SENIOR CARE",
       "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 12616134.49,
-      "paymentCount": 143,
+      "totalAmount": 12467705.53,
+      "paymentCount": 27,
       "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "(GAE) 27LOCALAIDPAYMENT001",
@@ -3547,6 +3561,20 @@
       "lastDate": "2026-10-26"
     },
     {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "UMASS MEMORIAL MEDICAL CENTER INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 12246954.45,
+      "paymentCount": 136,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
+    },
+    {
       "encumbranceId": "(CT) CHOICESSFY2700000000",
       "encumbranceType": "CT",
       "encumbranceBody": "CHOICESSFY2700000000",
@@ -3559,20 +3587,6 @@
       "paymentCount": 8,
       "firstDate": "2026-10-02",
       "lastDate": "2026-11-20"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "HEBREW REHABILITATION CENTER",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MASSHEALTH SENIOR CARE",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 12151485.52,
-      "paymentCount": 24,
-      "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -3687,6 +3701,20 @@
       "lastDate": "2026-11-30"
     },
     {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "TEMPUS UNLIMITED INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) COMMONHEALTH SUPPLEMENTAL CARE FOR",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 11811321.85,
+      "paymentCount": 48,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
+    },
+    {
       "encumbranceId": "(GAE) 06292600000000000963",
       "encumbranceType": "GAE",
       "encumbranceBody": "06292600000000000963",
@@ -3699,6 +3727,20 @@
       "paymentCount": 1,
       "firstDate": "2026-08-24",
       "lastDate": "2026-08-24"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "CENTRUS PREMIER HOME CARE",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 11746574.7,
+      "paymentCount": 63,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -3723,10 +3765,24 @@
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
       "appropriation": "(UNASSIGNED) MASSHEALTH SENIOR CARE",
       "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 11572021.44,
-      "paymentCount": 10,
+      "totalAmount": 11591983.03,
+      "paymentCount": 11,
       "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "SOUTHCOAST HOSPITALS GROUP INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 11582203.71,
+      "paymentCount": 101,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
     },
     {
       "encumbranceId": "(GAE) 27LOCALAIDPAYMENT008",
@@ -3755,20 +3811,6 @@
       "paymentCount": 3,
       "firstDate": "2026-07-13",
       "lastDate": "2026-09-08"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "UMASS MEMORIAL MEDICAL CENTER INC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) ACA EXPANSION POPULATIONS",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 11344119.15,
-      "paymentCount": 124,
-      "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
     },
     {
       "encumbranceId": "UNASSIGNED",
@@ -3886,20 +3928,6 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
-      "vendor": "TEMPUS UNLIMITED INC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) COMMONHEALTH SUPPLEMENTAL CARE FOR",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 10901982.15,
-      "paymentCount": 45,
-      "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
       "vendor": "LIFESPAN OF MASSACHUSETTS TAUNTON INC",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
@@ -3928,6 +3956,20 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
+      "vendor": "BAYSTATE MEDICAL CENTER",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 10625899,
+      "paymentCount": 24,
+      "firstDate": "2026-09-21",
+      "lastDate": "2026-12-07"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
       "vendor": "WSC - SUMMARY TRUST PAYMENT",
       "department": "WESTFIELD STATE UNIVERSITY (WSC)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF EDUCATION",
@@ -3951,20 +3993,6 @@
       "paymentCount": 23,
       "firstDate": "2026-07-13",
       "lastDate": "2026-09-14"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "SOUTHCOAST HOSPITALS GROUP INC",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 10512514.03,
-      "paymentCount": 94,
-      "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
     },
     {
       "encumbranceId": "(GAE) 27LOCALAIDPAYMENT003",
@@ -4082,20 +4110,6 @@
       "encumbranceId": "UNASSIGNED",
       "encumbranceType": "",
       "encumbranceBody": "UNASSIGNED",
-      "vendor": "CENTRUS PREMIER HOME CARE",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MANAGED CARE PLAN",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 10203472.5,
-      "paymentCount": 57,
-      "firstDate": "2026-09-21",
-      "lastDate": "2026-11-30"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
       "vendor": "UNITED HEALTHCARE INS CO",
       "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
       "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
@@ -4119,6 +4133,20 @@
       "paymentCount": 2,
       "firstDate": "2026-09-17",
       "lastDate": "2026-11-13"
+    },
+    {
+      "encumbranceId": "UNASSIGNED",
+      "encumbranceType": "",
+      "encumbranceBody": "UNASSIGNED",
+      "vendor": "LIFESPAN OF MASSACHUSETTS TAUNTON INC",
+      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
+      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
+      "appropriation": "(UNASSIGNED) INDEMNITY / THIRD PARTY LIABILITY PLAN",
+      "objectClass": "(RR) BENEFIT PROGRAMS",
+      "totalAmount": 10015310.25,
+      "paymentCount": 4,
+      "firstDate": "2026-09-28",
+      "lastDate": "2026-12-04"
     },
     {
       "encumbranceId": "(CT) MASCECEMISIONSREDUCE",
@@ -4189,34 +4217,6 @@
       "paymentCount": 2,
       "firstDate": "2026-11-16",
       "lastDate": "2026-12-03"
-    },
-    {
-      "encumbranceId": "(GAE) 27LOCALAIDPAYMENT001",
-      "encumbranceType": "GAE",
-      "encumbranceBody": "27LOCALAIDPAYMENT001",
-      "vendor": "CITY OF ATTLEBORO",
-      "department": "DEPARTMENT OF REVENUE (DOR)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE FOR ADMINSTRATION & FINANCE",
-      "appropriation": "(70610008) REIMBURSEMENT OF SCHOOL AID TO CITIES,",
-      "objectClass": "(PP) STATE AID/POL SUB",
-      "totalAmount": 9891392,
-      "paymentCount": 2,
-      "firstDate": "2026-07-31",
-      "lastDate": "2026-08-31"
-    },
-    {
-      "encumbranceId": "UNASSIGNED",
-      "encumbranceType": "",
-      "encumbranceBody": "UNASSIGNED",
-      "vendor": "ELEMENT CARE, INC.",
-      "department": "EXECUTIVE OFFICE OF HEALTH AND HUMAN SERVICES (EHS)",
-      "cabinetSecretariat": "EXECUTIVE OFFICE OF HEALTH & HUMAN SERVICES",
-      "appropriation": "(UNASSIGNED) MASSHEALTH SENIOR CARE",
-      "objectClass": "(RR) BENEFIT PROGRAMS",
-      "totalAmount": 9888516.33,
-      "paymentCount": 2,
-      "firstDate": "2026-10-13",
-      "lastDate": "2026-11-16"
     }
   ]
 }
