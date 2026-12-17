@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-17T12:26:38.239Z",
+  "fetchedAt": "2026-12-17T21:48:43.000Z",
   "preservedFromCache": false,
   "sources": [
-    {
-      "name": "massbondholder.com · News",
-      "ok": true,
-      "count": 15
-    },
     {
       "name": "massbondholder.com · Official Statements",
       "ok": true,
       "count": 74
     },
     {
-      "name": "mass.gov · Office of the Treasurer",
+      "name": "massbondholder.com · News",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "name": "mass.gov · Debt Management",
       "ok": true,
       "count": 0
     },
     {
-      "name": "mass.gov · Debt Management",
+      "name": "mass.gov · Office of the Treasurer",
       "ok": true,
       "count": 0
     }
