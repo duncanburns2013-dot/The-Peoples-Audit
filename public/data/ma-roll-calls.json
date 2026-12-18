@@ -5,7 +5,7 @@
   "billsTotal": 9065,
   "sampleStrategy": "seeded-random-750-per-chamber (seed 194)",
   "budgetTruncated": false,
-  "preservedFromCache": false,
+  "preservedFromCache": true,
   "recordedVotes": {
     "house": 272,
     "senate": 239,
@@ -526,29 +526,32 @@
   "sources": [
     {
       "name": "bills.combined",
-      "ok": true,
-      "count": 12203
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "name": "bills.House",
       "ok": true,
-      "count": 5749
+      "count": 0
     },
     {
       "name": "bills.Senate",
       "ok": true,
-      "count": 3316
+      "count": 0
     },
     {
       "name": "rollcalls.enumerated",
       "ok": true,
-      "count": 511
+      "count": 0
     },
     {
       "name": "bills.actions",
-      "ok": true,
-      "count": 1500
+      "ok": false,
+      "count": 0
     }
   ],
-  "warnings": []
+  "warnings": [
+    "bill index: fetch failed",
+    "No actions parsed — preserving previous snapshot."
+  ]
 }
