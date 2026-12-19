@@ -1,7 +1,17 @@
 {
-  "fetchedAt": "2026-12-19T11:31:42.502Z",
+  "fetchedAt": "2026-12-19T16:34:34.962Z",
   "preservedFromCache": false,
   "sources": [
+    {
+      "name": "massbondholder.com · Official Statements",
+      "ok": false,
+      "error": "fetch failed"
+    },
+    {
+      "name": "massbondholder.com · News",
+      "ok": true,
+      "count": 15
+    },
     {
       "name": "mass.gov · Debt Management",
       "ok": true,
@@ -11,20 +21,12 @@
       "name": "mass.gov · Office of the Treasurer",
       "ok": true,
       "count": 0
-    },
-    {
-      "name": "massbondholder.com · News",
-      "ok": true,
-      "count": 15
-    },
-    {
-      "name": "massbondholder.com · Official Statements",
-      "ok": true,
-      "count": 74
     }
   ],
-  "warnings": [],
-  "count": 30,
+  "warnings": [
+    "massbondholder.com · Official Statements: fetch failed"
+  ],
+  "count": 15,
   "items": [
     {
       "id": "mbh:/december-2026-bond-sale-senior-national-charter-school-revolving-loan-fund-revenue-bonds-series",
@@ -94,16 +96,6 @@
       "date": "2026-10-01",
       "url": "https://www.massbondholder.com/october-2026-bond-sales-dedicated-transportation-revenue-bonds-and-grant-anticipation-notes",
       "summary": "",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://www.massbondholder.com/sites/default/files/2019-11/2000-series-b-remarketing-supplement.pdf",
-      "title": "Remarketing Supplement Dated April 13, 2018 to Official Statement Dated November 28, 2000 for the 2000 Series B VRDB",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": "2018-04-13",
-      "url": "https://www.massbondholder.com/sites/default/files/2019-11/2000-series-b-remarketing-supplement.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
       "source": "MassBondHolder"
     },
     {
@@ -184,146 +176,6 @@
       "date": null,
       "url": "https://www.massbondholder.com/14th-annual-massachusetts-investor-conference",
       "summary": "",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://www.massbondholder.com/why-invest-massachusetts",
-      "title": "Why Invest in Massachusetts?",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://www.massbondholder.com/why-invest-massachusetts",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://www.massbondholder.com/state-agency-bond-issuers",
-      "title": "State Agency Bond Issuers",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://www.massbondholder.com/state-agency-bond-issuers",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://www.massbondholder.com/how-buy-mass-bonds",
-      "title": "How to Buy Mass Bonds",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://www.massbondholder.com/how-buy-mass-bonds",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://emma.msrb.org/P22102024-P21595174-P22057647.pdf",
-      "title": "November 2026, GO Bonds Series I ($700,000,000), GO Refunding Bonds Series D ($110,990,000)",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://emma.msrb.org/P22102024-P21595174-P22057647.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://emma.msrb.org/P22090508-P21587449-P22049220.pdf",
-      "title": "September 2026, GO Bonds Series E, F & G ($680,000,000), Series H (Federally Taxable) ($70,000,000), GO Refunding Bonds Series C ($129,090,000)",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://emma.msrb.org/P22090508-P21587449-P22049220.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://emma.msrb.org/P11967608-P11501118-P11954272.pdf",
-      "title": "June 2026, GO Bonds Series D ($750,000,000), GO Refunding Bonds Series B ($134,855,000)",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://emma.msrb.org/P11967608-P11501118-P11954272.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://emma.msrb.org/P22010510.pdf",
-      "title": "April 2026, GO Bonds Series A, B, & C ($750,000,000), GO Refunding Bonds Series A ($285,470,000)",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://emma.msrb.org/P22010510.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://emma.msrb.org/P21994920-P11449414-P21974839.pdf",
-      "title": "December 2025, GO Bonds Series G ($750,000,000), GO Refunding Bonds Series B (268,585,000)",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://emma.msrb.org/P21994920-P11449414-P21974839.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://emma.msrb.org/P21942098.pdf",
-      "title": "August 2025, GO Bonds Series E & F ($750,000,000)",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://emma.msrb.org/P21942098.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://emma.msrb.org/P11872113.pdf",
-      "title": "June 2025, GO Bonds Series B & C ($600,000,000), GO Bonds Series D ($100,000,000) (Federally Taxable)",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://emma.msrb.org/P11872113.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://emma.msrb.org/P11845505-P11413670-P11856466.pdf",
-      "title": "April 2025, GO Bonds Series A ($600,000,000), GO Refunding Bonds Series A ($470,000,000)",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://emma.msrb.org/P11845505-P11413670-P11856466.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://emma.msrb.org/P11813834-P11390194-P11830104.pdf",
-      "title": "December 2024, GO Bonds Series G, H, & I ($800,000,000)",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://emma.msrb.org/P11813834-P11390194-P11830104.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://emma.msrb.org/P21842690-P21411973-P21854597.pdf",
-      "title": "September 2024, GO Bonds Series C, D, & E ($750,000,000), GO Bonds Series F ($100,000,000) (Federally Taxable)",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://emma.msrb.org/P21842690-P21411973-P21854597.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
-      "source": "MassBondHolder"
-    },
-    {
-      "id": "mbh-os:https://emma.msrb.org/P21820997-P21396325-P21837535.pdf",
-      "title": "June 2024, GO Bonds Series B ($650,000,000), GO Refunding Bonds Series C (55,715,000)",
-      "issuer": "Commonwealth of Massachusetts",
-      "type": "Official Statement",
-      "date": null,
-      "url": "https://emma.msrb.org/P21820997-P21396325-P21837535.pdf",
-      "summary": "Official Statement from MassBondHolder.com",
       "source": "MassBondHolder"
     }
   ]
