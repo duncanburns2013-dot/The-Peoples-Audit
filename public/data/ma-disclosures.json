@@ -1,33 +1,29 @@
 {
-  "fetchedAt": "2026-12-24T05:00:08.911Z",
-  "preservedFromCache": true,
+  "fetchedAt": "2026-12-24T13:18:06.448Z",
+  "preservedFromCache": false,
   "sources": [
-    {
-      "name": "massbondholder.com · News",
-      "ok": false,
-      "error": "fetch failed"
-    },
     {
       "name": "mass.gov · Debt Management",
       "ok": true,
       "count": 0
     },
     {
-      "name": "mass.gov · Office of the Treasurer",
+      "name": "massbondholder.com · News",
       "ok": true,
-      "count": 0
+      "count": 15
     },
     {
       "name": "massbondholder.com · Official Statements",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 74
+    },
+    {
+      "name": "mass.gov · Office of the Treasurer",
+      "ok": true,
+      "count": 0
     }
   ],
-  "warnings": [
-    "massbondholder.com · News: fetch failed",
-    "massbondholder.com · Official Statements: fetch failed",
-    "All live sources returned 0 items — preserving cached items."
-  ],
+  "warnings": [],
   "count": 30,
   "items": [
     {
