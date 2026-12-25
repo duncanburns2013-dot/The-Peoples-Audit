@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T16:12:55.352Z",
+  "fetchedAt": "2026-12-25T16:21:07.372Z",
   "years": [
     "2025",
     "2026",
@@ -1418,8 +1418,8 @@
       },
       {
         "department": "DEPARTMENT OF CHILDREN AND FAMILIES (DSS)",
-        "totalPay": 378953006.88,
-        "employees": 5853
+        "totalPay": 378897849.78,
+        "employees": 5852
       },
       {
         "department": "DEPARTMENT OF MENTAL HEALTH (DMH)",
@@ -1428,8 +1428,8 @@
       },
       {
         "department": "DEPARTMENT OF PUBLIC HEALTH (DPH)",
-        "totalPay": 328893815.89,
-        "employees": 4467
+        "totalPay": 328838800.18,
+        "employees": 4466
       },
       {
         "department": "EXECUTIVE OFFICE OF HEALTH and HUMAN SERVICES (EHS)",
@@ -1483,8 +1483,8 @@
       },
       {
         "department": "MASS REHABILITATION COMMISSION (MRC)",
-        "totalPay": 79222525.64,
-        "employees": 1121
+        "totalPay": 79135674.93,
+        "employees": 1120
       },
       {
         "department": "DEPARTMENT OF YOUTH SERVICES (DYS)",
@@ -1646,7 +1646,7 @@
       {
         "department": "TRIAL COURT (TRC)",
         "totalPay": 681030351.86,
-        "employees": 7742
+        "employees": 7741
       },
       {
         "department": "DEPARTMENT OF DEVELOPMENTAL SERVICES (DMR)",
@@ -1666,12 +1666,12 @@
       {
         "department": "MASSACHUSETTS DEPARTMENT OF TRANSPORTATION (DOT)",
         "totalPay": 470068810,
-        "employees": 5138
+        "employees": 5139
       },
       {
         "department": "DEPARTMENT OF CHILDREN AND FAMILIES (DSS)",
-        "totalPay": 397623045.46,
-        "employees": 5112
+        "totalPay": 397535623.87,
+        "employees": 5111
       },
       {
         "department": "DEPARTMENT OF MENTAL HEALTH (DMH)",
@@ -1680,8 +1680,8 @@
       },
       {
         "department": "DEPARTMENT OF PUBLIC HEALTH (DPH)",
-        "totalPay": 352712626.98,
-        "employees": 4055
+        "totalPay": 352656304.09,
+        "employees": 4054
       },
       {
         "department": "EXECUTIVE OFFICE OF HEALTH and HUMAN SERVICES (EHS)",
@@ -1735,8 +1735,8 @@
       },
       {
         "department": "MASS REHABILITATION COMMISSION (MRC)",
-        "totalPay": 81456717.83,
-        "employees": 964
+        "totalPay": 81365641.03,
+        "employees": 963
       },
       {
         "department": "DEPARTMENT OF YOUTH SERVICES (DYS)",
@@ -1786,7 +1786,7 @@
       {
         "department": "QUINSIGAMOND COMMUNITY COLLEGE (QCC)",
         "totalPay": 59129134.6,
-        "employees": 2096
+        "employees": 2097
       },
       {
         "department": "WORCESTER STATE UNIVERSITY (WOR)",
@@ -1887,253 +1887,253 @@
     "2026": [
       {
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "totalPay": 1834139600.29,
-        "employees": 29594
+        "totalPay": 1906068822.02,
+        "employees": 29758
       },
       {
         "department": "Massachusetts Bay Transportation Authority (MBT)",
-        "totalPay": 996432169.03,
-        "employees": 10292
+        "totalPay": 1037256611.49,
+        "employees": 10401
       },
       {
         "department": "TRIAL COURT (TRC)",
-        "totalPay": 665057875.62,
-        "employees": 7573
+        "totalPay": 691961353.81,
+        "employees": 7618
       },
       {
         "department": "DEPARTMENT OF DEVELOPMENTAL SERVICES (DMR)",
-        "totalPay": 488308228.52,
-        "employees": 7099
+        "totalPay": 507955538.24,
+        "employees": 7139
       },
       {
         "department": "DEPARTMENT OF STATE POLICE (POL)",
-        "totalPay": 481946309.34,
-        "employees": 3959
+        "totalPay": 500611733.04,
+        "employees": 3980
       },
       {
         "department": "MASSACHUSETTS DEPARTMENT OF TRANSPORTATION (DOT)",
-        "totalPay": 472682693.02,
-        "employees": 5173
+        "totalPay": 492396466.72,
+        "employees": 5209
       },
       {
         "department": "DEPARTMENT OF CORRECTION (DOC)",
-        "totalPay": 466932589.16,
-        "employees": 4281
+        "totalPay": 485258355.1,
+        "employees": 4286
       },
       {
         "department": "DEPARTMENT OF MENTAL HEALTH (DMH)",
-        "totalPay": 398780710.68,
-        "employees": 4643
+        "totalPay": 415229211.28,
+        "employees": 4722
       },
       {
         "department": "DEPARTMENT OF CHILDREN AND FAMILIES (DSS)",
-        "totalPay": 382870350.78,
-        "employees": 4609
+        "totalPay": 398154449.87,
+        "employees": 4621
       },
       {
         "department": "DEPARTMENT OF PUBLIC HEALTH (DPH)",
-        "totalPay": 354825837.51,
-        "employees": 3942
+        "totalPay": 369207685.5,
+        "employees": 3984
       },
       {
         "department": "EXECUTIVE OFFICE OF HEALTH and HUMAN SERVICES (EHS)",
-        "totalPay": 216838806.26,
-        "employees": 2355
+        "totalPay": 225685292.36,
+        "employees": 2370
       },
       {
         "department": "DEPARTMENT OF TRANSITIONAL ASSISTANCE (WEL)",
-        "totalPay": 182069450.17,
-        "employees": 2175
+        "totalPay": 189531939.35,
+        "employees": 2186
       },
       {
         "department": "DEPARTMENT OF REVENUE (DOR)",
-        "totalPay": 140647357.85,
-        "employees": 1552
+        "totalPay": 146197982.99,
+        "employees": 1557
       },
       {
         "department": "DEPARTMENT CONSERVATION AND RECREATION (DCR)",
-        "totalPay": 134435736.81,
-        "employees": 3384
+        "totalPay": 138705447.1,
+        "employees": 3424
       },
       {
         "department": "BRIDGEWATER STATE UNIVERSITY (BSC)",
-        "totalPay": 131250896.15,
-        "employees": 3598
+        "totalPay": 136800402.49,
+        "employees": 3608
       },
       {
         "department": "SHERIFF DEPARTMENT HAMPDEN (SDH)",
-        "totalPay": 124476592.46,
-        "employees": 1956
+        "totalPay": 128904471.77,
+        "employees": 1964
       },
       {
         "department": "SHERIFF DEPARTMENT SUFFOLK (SDS)",
-        "totalPay": 115346286.71,
-        "employees": 1101
+        "totalPay": 120067587.51,
+        "employees": 1106
       },
       {
         "department": "Executive Office of Labor and Workforce Development (EOL)",
-        "totalPay": 114164538.18,
-        "employees": 1532
+        "totalPay": 119323663.98,
+        "employees": 1546
       },
       {
         "department": "SALEM STATE UNIVERSITY (SSA)",
-        "totalPay": 98977042.08,
-        "employees": 2228
+        "totalPay": 103152413.98,
+        "employees": 2233
       },
       {
         "department": "DEPARTMENT OF ENVIRONMENTAL PROTECTION (EQE)",
-        "totalPay": 89968098.89,
-        "employees": 870
+        "totalPay": 93735986.78,
+        "employees": 877
       },
       {
         "department": "COMMITTEE FOR PUBLIC COUNSEL SERVICES (CPC)",
-        "totalPay": 87491538.84,
-        "employees": 1220
+        "totalPay": 91309146.28,
+        "employees": 1227
       },
       {
         "department": "BUNKER HILL COMMUNITY COLLEGE (BHC)",
-        "totalPay": 80722898.7,
-        "employees": 2588
+        "totalPay": 84446887.38,
+        "employees": 2600
       },
       {
         "department": "MASS REHABILITATION COMMISSION (MRC)",
-        "totalPay": 78272455.74,
-        "employees": 899
+        "totalPay": 81259935.11,
+        "employees": 904
       },
       {
         "department": "DEPARTMENT OF YOUTH SERVICES (DYS)",
-        "totalPay": 77246214.94,
-        "employees": 963
+        "totalPay": 80392596.27,
+        "employees": 967
       },
       {
         "department": "WESTFIELD STATE UNIVERSITY (WSC)",
-        "totalPay": 71953636.15,
-        "employees": 2010
+        "totalPay": 75077681.42,
+        "employees": 2016
       },
       {
         "department": "SHERIFF DEPARTMENT MIDDLESEX (SDM)",
-        "totalPay": 69208443.65,
-        "employees": 934
+        "totalPay": 71767862.41,
+        "employees": 940
       },
       {
         "department": "SHERIFF DEPARTMENT PLYMOUTH (SDP)",
-        "totalPay": 64308986.22,
+        "totalPay": 66724178.15,
         "employees": 808
       },
       {
         "department": "ATTORNEY GENERAL OFFICE (AGO)",
-        "totalPay": 63449560.54,
-        "employees": 808
+        "totalPay": 66095142.52,
+        "employees": 811
       },
       {
         "department": "EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD)",
-        "totalPay": 62284722.33,
-        "employees": 547
+        "totalPay": 64784828.44,
+        "employees": 555
       },
       {
         "department": "WORCESTER STATE UNIVERSITY (WOR)",
-        "totalPay": 62039022.39,
-        "employees": 1741
+        "totalPay": 64661816.47,
+        "employees": 1747
       },
       {
         "department": "QUINSIGAMOND COMMUNITY COLLEGE (QCC)",
-        "totalPay": 61206012.17,
-        "employees": 2092
+        "totalPay": 64035764.43,
+        "employees": 2107
       },
       {
         "department": "FRAMINGHAM STATE UNIVERSITY (FRC)",
-        "totalPay": 60715876.37,
-        "employees": 1440
+        "totalPay": 63337869.75,
+        "employees": 1451
       },
       {
         "department": "SHERIFF DEPARTMENT ESSEX (SDE)",
-        "totalPay": 60216039.64,
+        "totalPay": 62481468.93,
         "employees": 655
       },
       {
         "department": "DEPARTMENT OF ELEMENTARY & SECONDARY EDUCATION (DOE)",
-        "totalPay": 57155090.88,
+        "totalPay": 59431597.99,
         "employees": 541
       },
       {
         "department": "FITCHBURG STATE UNIVERSITY (FSC)",
-        "totalPay": 56445596.81,
-        "employees": 1430
+        "totalPay": 58921417.35,
+        "employees": 1440
       },
       {
         "department": "SHERIFF DEPARTMENT WORCESTER (SDW)",
-        "totalPay": 54857924.43,
-        "employees": 688
+        "totalPay": 56985881.41,
+        "employees": 689
       },
       {
         "department": "BRISTOL COMMUNITY COLLEGE (BRC)",
-        "totalPay": 53806951.21,
-        "employees": 1512
+        "totalPay": 56353614.51,
+        "employees": 1517
       },
       {
         "department": "EXECUTIVE OFFICE OF HOUSING AND LIVABLE COMMUNITIES (OCD)",
-        "totalPay": 53668364.41,
-        "employees": 586
+        "totalPay": 55808102.76,
+        "employees": 589
       },
       {
         "department": "MIDDLESEX COMMUNITY COLLEGE (MCC)",
-        "totalPay": 51338233.83,
-        "employees": 2069
+        "totalPay": 53670645.7,
+        "employees": 2092
       },
       {
         "department": "HOUSE OF REPRESENTATIVES (HOU)",
-        "totalPay": 51158062.83,
-        "employees": 686
+        "totalPay": 53188074.48,
+        "employees": 687
       },
       {
         "department": "MASSACHUSETTS COLLEGE OF ART AND DESIGN (MCA)",
-        "totalPay": 47970467.41,
-        "employees": 1284
+        "totalPay": 50018211.16,
+        "employees": 1295
       },
       {
         "department": "SHERIFF DEPARTMENT BRISTOL (BSD)",
-        "totalPay": 46174680.55,
-        "employees": 642
+        "totalPay": 48066519.14,
+        "employees": 646
       },
       {
         "department": "NORTH SHORE COMMUNITY COLLEGE (NSC)",
-        "totalPay": 45709796.39,
-        "employees": 1156
+        "totalPay": 47699901.27,
+        "employees": 1161
       },
       {
         "department": "LOTTERY AND GAMING COMMISSION (LOT)",
-        "totalPay": 44712061.98,
-        "employees": 467
+        "totalPay": 46543281.27,
+        "employees": 468
       },
       {
         "department": "MASSASOIT COMMUNITY COLLEGE (MAS)",
-        "totalPay": 43315040.96,
-        "employees": 1149
+        "totalPay": 45333125.15,
+        "employees": 1150
       },
       {
         "department": "CAPITAL ASSET MANAGEMENT and MAINTENANCE DIVISION (DCP)",
-        "totalPay": 42078746.83,
-        "employees": 410
+        "totalPay": 43810343.65,
+        "employees": 411
       },
       {
         "department": "HOLYOKE COMMUNITY COLLEGE (HCC)",
-        "totalPay": 41925449.55,
-        "employees": 1276
+        "totalPay": 43770541.49,
+        "employees": 1285
       },
       {
         "department": "SPRINGFIELD TECH COMM COLLEGE (STC)",
-        "totalPay": 41515058.44,
-        "employees": 1508
+        "totalPay": 43462300.34,
+        "employees": 1527
       },
       {
         "department": "EXECUTIVE OFFICE OF ENVIRONMENTAL AFFAIRS (ENV)",
-        "totalPay": 41079700.23,
-        "employees": 405
+        "totalPay": 42757547.47,
+        "employees": 411
       },
       {
         "department": "NORTHERN ESSEX COMMUNITY COLLEGE (NEC)",
-        "totalPay": 40429546.32,
-        "employees": 1427
+        "totalPay": 42137270.64,
+        "employees": 1434
       }
     ]
   },
@@ -2747,67 +2747,79 @@
         "name": "Francisco Martin",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Head Basketball Coach",
-        "totalPay": 2443872.2
+        "totalPay": 2494314.66
       },
       {
         "name": "Joseph Harasymiak",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Head Football Coach",
-        "totalPay": 1487091.4
+        "totalPay": 1533330.34
       },
       {
         "name": "Terence Flotte",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Exec Dep Chanc Provost & Dean",
-        "totalPay": 1161897.96
+        "totalPay": 1197321.68
       },
       {
         "name": "Martin Meehan",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "President, University of Mass",
-        "totalPay": 970717.34
+        "totalPay": 1002584.9
       },
       {
         "name": "Ryan Bamford",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Athletic Director",
-        "totalPay": 875347.77
+        "totalPay": 904532.77
       },
       {
         "name": "Lisa Colombo",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Exec VC, ForHealth Consulting",
-        "totalPay": 852142.22
+        "totalPay": 877719.14
       },
       {
         "name": "Marcelo Suarez-Orozco",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chancellor",
-        "totalPay": 744287.46
+        "totalPay": 768518.24
       },
       {
         "name": "Javier Reyes",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chancellor",
-        "totalPay": 731990.49
+        "totalPay": 757329.09
       },
       {
         "name": "Gregory Carvel",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Athletic Coach",
-        "totalPay": 700706.4
+        "totalPay": 729197.44
       },
       {
         "name": "Julie Chen",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chancellor",
-        "totalPay": 683329.34
+        "totalPay": 706529.34
       },
       {
         "name": "Mark Fuller",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chancellor",
-        "totalPay": 673759.65
+        "totalPay": 696952.47
+      },
+      {
+        "name": "Kenneth Rock",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Chair of Dept Tenured/Tn Track",
+        "totalPay": 680994.44
+      },
+      {
+        "name": "Michael Collins",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Professor Tenured/Tenure Track",
+        "totalPay": 678323.04
       },
       {
         "name": "Donald Brown",
@@ -2816,232 +2828,220 @@
         "totalPay": 647548.64
       },
       {
-        "name": "Michael Collins",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Professor Tenured/Tenure Track",
-        "totalPay": 632446.12
-      },
-      {
-        "name": "Kenneth Rock",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Chair of Dept Tenured/Tn Track",
-        "totalPay": 621283.32
-      },
-      {
         "name": "Anne Massey",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Dean, School of Management",
-        "totalPay": 602247.96
+        "totalPay": 626681.54
       },
       {
         "name": "Peter Reinhart",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Dir Inst Applied Life Sciences",
-        "totalPay": 577928.4
+        "totalPay": 601421.8
       },
       {
         "name": "Stephen O'Toole",
         "department": "Massachusetts Bay Transportation Authority (MBT)",
         "title": "Wireperson",
-        "totalPay": 536804.89
+        "totalPay": 558969.7
       },
       {
         "name": "Donald Towsley",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Distinguished Professor",
-        "totalPay": 534255.08
+        "totalPay": 550290.4
       },
       {
         "name": "Hong Yu",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Professor (FRRP/Director)",
-        "totalPay": 526199.2
+        "totalPay": 542256.26
       },
       {
         "name": "David Flanagan",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Dep EVC, Facilities Management",
-        "totalPay": 524746.99
+        "totalPay": 542122.71
       },
       {
         "name": "Fouad Abd-El-Khalick",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Provost/VC for Academic Aff",
-        "totalPay": 519240.49
+        "totalPay": 540352.92
       },
       {
         "name": "Lisa Calise",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Senior Vice President",
-        "totalPay": 514146.02
+        "totalPay": 535023.44
       },
       {
-        "name": "Thomas Connolly",
-        "department": "Massachusetts Bay Transportation Authority (MBT)",
-        "title": "Wireperson",
-        "totalPay": 494729.22
+        "name": "Andrew McCallum",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Distinguished Professor",
+        "totalPay": 517117.89
       },
       {
         "name": "Lee Leiber",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Dep EVC, CIO",
-        "totalPay": 493654
+        "totalPay": 510000.16
+      },
+      {
+        "name": "Thomas Connolly",
+        "department": "Massachusetts Bay Transportation Authority (MBT)",
+        "title": "Wireperson",
+        "totalPay": 509343.57
       },
       {
         "name": "Phillip Eng",
         "department": "Massachusetts Bay Transportation Authority (MBT)",
         "title": "General Manager",
-        "totalPay": 487970.03
-      },
-      {
-        "name": "Michael Sullivan",
-        "department": "DEPARTMENT OF STATE POLICE (POL)",
-        "title": "State Police Trooper,1st Class",
-        "totalPay": 474841
+        "totalPay": 506872.69
       },
       {
         "name": "Roger Davis",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chair of Dept Tenured/Tn Track",
-        "totalPay": 474209
-      },
-      {
-        "name": "Marcy Culverwell",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Sr Assoc VC, Admin & Finance",
-        "totalPay": 472076.89
+        "totalPay": 493177.36
       },
       {
         "name": "Sanjay Raman",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Dean, Engineering",
-        "totalPay": 471324.79
-      },
-      {
-        "name": "David Lowy",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "General Counsel",
-        "totalPay": 470651.91
+        "totalPay": 490446.73
       },
       {
         "name": "Normand Bazin",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Head Coach - Men's Ice Hockey",
-        "totalPay": 469615.53
+        "totalPay": 490384.77
+      },
+      {
+        "name": "David Lowy",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "General Counsel",
+        "totalPay": 490236.73
+      },
+      {
+        "name": "Michael Sullivan",
+        "department": "DEPARTMENT OF STATE POLICE (POL)",
+        "title": "State Police Trooper,1st Class",
+        "totalPay": 488360.14
+      },
+      {
+        "name": "Marcy Culverwell",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Sr Assoc VC, Admin & Finance",
+        "totalPay": 488153.81
       },
       {
         "name": "Celia Schiffer",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chair of Dept Tenured/Tn Track",
-        "totalPay": 466647
+        "totalPay": 485312.88
       },
       {
         "name": "Jeroan Allison",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chair of Dept Tenured/Tn Track",
-        "totalPay": 465962.44
-      },
-      {
-        "name": "Adam Wise",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "VC-University Advancement",
-        "totalPay": 465923.35
-      },
-      {
-        "name": "Dana Atkinson",
-        "department": "DEPARTMENT OF STATE POLICE (POL)",
-        "title": "Lieutenant",
-        "totalPay": 465203.56
+        "totalPay": 484600.94
       },
       {
         "name": "Craig Mello",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Professor Tenured/Tenure Track",
-        "totalPay": 465192.5
-      },
-      {
-        "name": "Abdallah Georges Assaf",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Professor U of M",
-        "totalPay": 464828.72
+        "totalPay": 483800.2
       },
       {
         "name": "Nefertiti Walker",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Sr.VP Academic&Stud Affair",
-        "totalPay": 464747.35
+        "totalPay": 483618.89
       },
       {
         "name": "Mindy Hull",
         "department": "CHIEF MEDICAL EXAMINER (CME)",
         "title": "Chief Medical Examiner",
-        "totalPay": 464664.18
+        "totalPay": 483472.01
+      },
+      {
+        "name": "Adam Wise",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "VC-University Advancement",
+        "totalPay": 483035.97
       },
       {
         "name": "Mary Ahn",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Vice Provost Faculty Affairs",
-        "totalPay": 462856
+        "totalPay": 481370.24
+      },
+      {
+        "name": "Abdallah Georges Assaf",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Professor U of M",
+        "totalPay": 481334.94
       },
       {
         "name": "Richard Gregory",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Chair of Dept Tenured/Tn Track",
-        "totalPay": 458293.5
+        "totalPay": 476625.24
+      },
+      {
+        "name": "Dana Atkinson",
+        "department": "DEPARTMENT OF STATE POLICE (POL)",
+        "title": "Lieutenant",
+        "totalPay": 473755.02
       },
       {
         "name": "Fousseni Chabi-Yo",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Assoc Dean, School of Mgmt",
-        "totalPay": 453220.9
-      },
-      {
-        "name": "Patrick Gallagher",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Dep EVC Chief HR Officer",
-        "totalPay": 453000
-      },
-      {
-        "name": "Mark Johnson",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Chair of Dept Tenured/Ten Trk",
-        "totalPay": 452839.41
+        "totalPay": 473541.08
       },
       {
         "name": "Paul Burns",
         "department": "DEPARTMENT OF STATE POLICE (POL)",
         "title": "State Police Sergeant",
-        "totalPay": 451938.05
+        "totalPay": 473013.24
+      },
+      {
+        "name": "Mark Johnson",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Chair of Dept Tenured/Ten Trk",
+        "totalPay": 470850.79
+      },
+      {
+        "name": "Patrick Gallagher",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Dep EVC Chief HR Officer",
+        "totalPay": 468000
       },
       {
         "name": "Murugappan Muthukumar",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Wilmer D. Barrett Professor",
-        "totalPay": 451250.58
+        "totalPay": 465379
       },
       {
-        "name": "John Strazzullo",
-        "department": "DEPARTMENT OF STATE POLICE (POL)",
-        "title": "First Lieutenant",
-        "totalPay": 443532.06
-      },
-      {
-        "name": "Jeffrey Russell",
-        "department": "DEPARTMENT OF STATE POLICE (POL)",
-        "title": "Lieutenant",
-        "totalPay": 443297.72
+        "name": "David McManus",
+        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
+        "title": "Chancellor",
+        "totalPay": 459230.88
       },
       {
         "name": "James Watkins",
         "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
         "title": "Associate Vice Chancellor",
-        "totalPay": 440508.66
+        "totalPay": 458404.28
       },
       {
-        "name": "Maxwell Mayer",
-        "department": "UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)",
-        "title": "Asst Professor",
-        "totalPay": 440052
+        "name": "John Strazzullo",
+        "department": "DEPARTMENT OF STATE POLICE (POL)",
+        "title": "First Lieutenant",
+        "totalPay": 458295.78
       }
     ]
   },
@@ -3053,88 +3053,88 @@
     },
     {
       "year": "2010",
-      "totalPayroll": 5598164895.51,
-      "headcount": 145154
+      "totalPayroll": 5598113606.21,
+      "headcount": 145153
     },
     {
       "year": "2011",
-      "totalPayroll": 5779409459.27,
-      "headcount": 169146
+      "totalPayroll": 5779355634.29,
+      "headcount": 169145
     },
     {
       "year": "2012",
-      "totalPayroll": 5948095930.7,
-      "headcount": 151778
+      "totalPayroll": 5948039917.66,
+      "headcount": 151777
     },
     {
       "year": "2013",
-      "totalPayroll": 6228093662.02,
-      "headcount": 153984
+      "totalPayroll": 6228034473.69,
+      "headcount": 153983
     },
     {
       "year": "2014",
-      "totalPayroll": 6511641909.79,
-      "headcount": 156760
+      "totalPayroll": 6511554161.58,
+      "headcount": 156758
     },
     {
       "year": "2015",
-      "totalPayroll": 6896225886.67,
-      "headcount": 157542
+      "totalPayroll": 6896101496.04,
+      "headcount": 157540
     },
     {
       "year": "2016",
-      "totalPayroll": 6857303810.65,
-      "headcount": 158085
+      "totalPayroll": 6857187196.95,
+      "headcount": 158082
     },
     {
       "year": "2017",
-      "totalPayroll": 7312523052.53,
-      "headcount": 159628
+      "totalPayroll": 7312395668.72,
+      "headcount": 159626
     },
     {
       "year": "2018",
-      "totalPayroll": 7736666049.84,
-      "headcount": 158682
+      "totalPayroll": 7736525216.97,
+      "headcount": 158678
     },
     {
       "year": "2019",
-      "totalPayroll": 8025592359.12,
-      "headcount": 166002
+      "totalPayroll": 8025424850.06,
+      "headcount": 165999
     },
     {
       "year": "2020",
-      "totalPayroll": 8195731599.11,
-      "headcount": 157031
+      "totalPayroll": 8195555147.96,
+      "headcount": 157028
     },
     {
       "year": "2021",
-      "totalPayroll": 8388088642.34,
-      "headcount": 153637
+      "totalPayroll": 8387888804.03,
+      "headcount": 153634
     },
     {
       "year": "2022",
-      "totalPayroll": 9003043076.32,
-      "headcount": 168719
+      "totalPayroll": 9002844419.99,
+      "headcount": 168716
     },
     {
       "year": "2023",
-      "totalPayroll": 9328837379.46,
-      "headcount": 166869
+      "totalPayroll": 9328627644.38,
+      "headcount": 166866
     },
     {
       "year": "2024",
-      "totalPayroll": 10241276152.79,
-      "headcount": 170870
+      "totalPayroll": 10241079129.27,
+      "headcount": 170867
     },
     {
       "year": "2025",
-      "totalPayroll": 10885746355.39,
-      "headcount": 162456
+      "totalPayroll": 10885511534.11,
+      "headcount": 162454
     },
     {
       "year": "2026",
-      "totalPayroll": 10970085938.53,
-      "headcount": 158962
+      "totalPayroll": 11414164135.04,
+      "headcount": 160012
     }
   ],
   "quasiByAgency": [
