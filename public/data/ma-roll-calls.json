@@ -1,132 +1,69 @@
 {
-  "fetchedAt": "2026-12-22T17:39:30.562Z",
+  "fetchedAt": "2026-12-25T17:23:21.303Z",
   "generalCourt": 194,
   "billsScanned": 1500,
-  "billsTotal": 9078,
+  "billsTotal": 9083,
   "sampleStrategy": "seeded-random-750-per-chamber (seed 194)",
   "budgetTruncated": false,
   "preservedFromCache": false,
   "recordedVotes": {
-    "house": 272,
-    "senate": 236,
-    "total": 508,
+    "house": 275,
+    "senate": 238,
+    "total": 513,
     "highestNumber": {
       "house": 280,
-      "senate": 244
+      "senate": 243
     },
     "method": "enumerated https://malegislature.gov/RollCall/194/{House,Senate}RollCall{N}.pdf",
     "exact": true
   },
   "totals": {
-    "actions": 8501,
-    "rollCalls": 62,
-    "voicePasses": 1918,
-    "procedural": 6521
+    "actions": 8541,
+    "rollCalls": 49,
+    "voicePasses": 1949,
+    "procedural": 6543
   },
   "sampleRatios": {
-    "rollCallShare": 0.031313131313131314,
-    "voicePassShare": 0.9686868686868687
+    "rollCallShare": 0.024524524524524523,
+    "voicePassShare": 0.9754754754754755
   },
   "sessionEstimate": {
-    "recordedVotesExact": 508,
-    "voicePassesEstimated": 11608,
-    "decisiveActionsEstimated": 12116,
-    "scaleFactor": 6.052,
-    "basis": "recorded votes enumerated exactly; voice passages extrapolated from a seeded random 1500-bill sample of 9078"
+    "recordedVotesExact": 513,
+    "voicePassesEstimated": 11802,
+    "decisiveActionsEstimated": 12315,
+    "scaleFactor": 6.055,
+    "basis": "recorded votes enumerated exactly; voice passages extrapolated from a seeded random 1500-bill sample of 9083"
   },
   "ratios": {
-    "rollCallShare": 0.04192802905249257,
-    "voicePassShare": 0.9580719709475074,
+    "rollCallShare": 0.041656516443361755,
+    "voicePassShare": 0.9583434835566382,
     "basis": "session-wide"
   },
   "recentRollCalls": [
     {
-      "billNumber": "S3315",
-      "title": "An Act to promote student learning and mental health ",
-      "branch": "Senate",
-      "date": "12/10/2026",
-      "action": "Committee of conference report accepted -see Roll Call #242 (Yeas 40 to Nays 0)",
-      "yeas": 40,
-      "nays": 0
-    },
-    {
-      "billNumber": "S3315",
-      "title": "An Act to promote student learning and mental health ",
-      "branch": "House",
-      "date": "12/10/2026",
-      "action": "Committee of conference report accepted, in concurrence - 137 YEAS to 0 NAYS ( See YEA and NAY No. 278 )",
-      "yeas": 137,
-      "nays": 0
-    },
-    {
-      "billNumber": "S3315",
-      "title": "An Act to promote student learning and mental health ",
-      "branch": "House",
-      "date": "12/10/2026",
-      "action": "Enacted - 136 YEAS to 0 NAYS ( See YEA and NAY No. 279 )",
-      "yeas": 136,
-      "nays": 0
-    },
-    {
-      "billNumber": "S3235",
-      "title": "An Act relative to the Pilgrim Memorial Park in Plymouth",
+      "billNumber": "H5595",
+      "title": "An Act prioritizing patient access to care",
       "branch": "House",
       "date": "7/31/2026",
-      "action": "Enacted - 152 YEAS to 0 NAYS ( See YEA and NAY No. 266 )",
-      "yeas": 152,
+      "action": "Enacted - 121 YEAS to 35 NAYS ( See YEA and NAY No. 262 )",
+      "yeas": 121,
+      "nays": 35
+    },
+    {
+      "billNumber": "H5639",
+      "title": "An Act authorizing the town of Nantucket conservation commission to convey a certain parcel of land situated in the town for purposes of conveyance to the town of Nantucket under the care, custody, management and control of the select board and the town of Nantucket to convey certain land in the town of Nantucket held for open space, passive recreation or conservation purposes to the Nantucket Islands Land Bank for the purposes pursuant to its enabling legislation for open space, conservation and passive recreation purposes",
+      "branch": "House",
+      "date": "7/31/2026",
+      "action": "Enacted - 151 YEAS to 0 NAYS ( See YEA and NAY No. 263 )",
+      "yeas": 151,
       "nays": 0
     },
     {
-      "billNumber": "S3235",
-      "title": "An Act relative to the Pilgrim Memorial Park in Plymouth",
+      "billNumber": "H5639",
+      "title": "An Act authorizing the town of Nantucket conservation commission to convey a certain parcel of land situated in the town for purposes of conveyance to the town of Nantucket under the care, custody, management and control of the select board and the town of Nantucket to convey certain land in the town of Nantucket held for open space, passive recreation or conservation purposes to the Nantucket Islands Land Bank for the purposes pursuant to its enabling legislation for open space, conservation and passive recreation purposes",
       "branch": "Senate",
       "date": "7/31/2026",
-      "action": "Enacted -see Roll Call #234 (Yeas 39 to Nays 0)",
-      "yeas": 39,
-      "nays": 0
-    },
-    {
-      "billNumber": "H5627",
-      "title": "An Act to improve Massachusetts home care",
-      "branch": "House",
-      "date": "7/31/2026",
-      "action": "Committee of conference report accepted - 157 YEAS to 0 NAYS ( See YEA and NAY No. 259 )",
-      "yeas": 157,
-      "nays": 0
-    },
-    {
-      "billNumber": "H5627",
-      "title": "An Act to improve Massachusetts home care",
-      "branch": "Senate",
-      "date": "7/31/2026",
-      "action": "Committee of conference report accepted, in concurrence -see Roll Call #228 (Yeas 40 to Nays 0)",
-      "yeas": 40,
-      "nays": 0
-    },
-    {
-      "billNumber": "H5627",
-      "title": "An Act to improve Massachusetts home care",
-      "branch": "House",
-      "date": "7/31/2026",
-      "action": "Enacted - 157 YEAS to 0 NAYS ( See YEA and NAY No. 260 )",
-      "yeas": 157,
-      "nays": 0
-    },
-    {
-      "billNumber": "S2968",
-      "title": "An Act authorizing the Commonwealth of Massachusetts, acting by and through its Division of Capital Asset Management and Maintenance, to grant permanent easements over certain land in the town of Milton for highway purposes",
-      "branch": "House",
-      "date": "7/31/2026",
-      "action": "Enacted - 152 YEAS to 0 NAYS ( See YEA and NAY No. 268 )",
-      "yeas": 152,
-      "nays": 0
-    },
-    {
-      "billNumber": "S2968",
-      "title": "An Act authorizing the Commonwealth of Massachusetts, acting by and through its Division of Capital Asset Management and Maintenance, to grant permanent easements over certain land in the town of Milton for highway purposes",
-      "branch": "Senate",
-      "date": "7/31/2026",
-      "action": "Enacted -see Roll Call #236 (Yeas 39 to Nays 0)",
+      "action": "Enacted -see Roll Call #231 (Yeas 39 to Nays 0)",
       "yeas": 39,
       "nays": 0
     },
@@ -149,49 +86,31 @@
       "nays": 0
     },
     {
-      "billNumber": "H5469",
-      "title": "An Act promoting transparency and public access in state government",
+      "billNumber": "S3052",
+      "title": "An Act authorizing the town of Dighton to use a portion of conservation land for public way purposes.",
       "branch": "Senate",
       "date": "7/30/2026",
-      "action": "Passed to be engrossed -see Roll Call #217 (Yeas 34 to Nays 6)",
-      "yeas": 34,
-      "nays": 6
-    },
-    {
-      "billNumber": "H5467",
-      "title": "An Act authorizing the transfer of certain parcels of land in the town of Weston from the Weston conservation commission to the select board",
-      "branch": "House",
-      "date": "7/30/2026",
-      "action": "Enacted - 158 YEAS to 0 NAYS ( See YEA and NAY No. 245 )",
-      "yeas": 158,
-      "nays": 0
-    },
-    {
-      "billNumber": "H5467",
-      "title": "An Act authorizing the transfer of certain parcels of land in the town of Weston from the Weston conservation commission to the select board",
-      "branch": "Senate",
-      "date": "7/30/2026",
-      "action": "Enacted -see Roll Call #224 (Yeas 39 to Nays 0)",
+      "action": "Enacted -see Roll Call #218 (Yeas 39 to Nays 0)",
       "yeas": 39,
       "nays": 0
     },
     {
-      "billNumber": "S3160",
-      "title": "An Act relative to the dissolution of the Holmes Park Water District",
+      "billNumber": "S3052",
+      "title": "An Act authorizing the town of Dighton to use a portion of conservation land for public way purposes.",
       "branch": "House",
-      "date": "7/30/2026",
-      "action": "Enacted - 158 YEAS to 0 NAYS ( See YEA and NAY No. 242 )",
-      "yeas": 158,
+      "date": "7/29/2026",
+      "action": "Enacted - 157 YEAS to 0 NAYS ( See YEA and NAY No. 237 )",
+      "yeas": 157,
       "nays": 0
     },
     {
-      "billNumber": "S3160",
-      "title": "An Act relative to the dissolution of the Holmes Park Water District",
-      "branch": "Senate",
-      "date": "7/30/2026",
-      "action": "Enacted -see Roll Call #219 (Yeas 39 to Nays 0)",
-      "yeas": 39,
-      "nays": 0
+      "billNumber": "H5595",
+      "title": "An Act prioritizing patient access to care",
+      "branch": "House",
+      "date": "7/22/2026",
+      "action": "Passed to be engrossed - 119 YEAS to 33 NAYS ( See YEA and NAY No. 236 )",
+      "yeas": 119,
+      "nays": 33
     },
     {
       "billNumber": "S2735",
@@ -212,76 +131,40 @@
       "nays": 0
     },
     {
-      "billNumber": "H5388",
-      "title": "An Act authorizing the transfer of a certain parcel of land in the town of Marion from the Open Space Acquisition Commission to the Select Board",
+      "billNumber": "S3028",
+      "title": "An Act promoting pet equity, treatment and safety",
       "branch": "House",
-      "date": "7/22/2026",
-      "action": "Enacted - 154 YEAS to 0 NAYS ( See YEA and NAY No. 235 )",
-      "yeas": 154,
-      "nays": 0
+      "date": "7/15/2026",
+      "action": "Passed to be engrossed - 151 YEAS to 1 NAYS ( See YEA and NAY No. 233 )",
+      "yeas": 151,
+      "nays": 1
     },
     {
-      "billNumber": "H5388",
-      "title": "An Act authorizing the transfer of a certain parcel of land in the town of Marion from the Open Space Acquisition Commission to the Select Board",
+      "billNumber": "H5511",
+      "title": "An Act relative to teacher preparation and student literacy",
       "branch": "Senate",
-      "date": "7/22/2026",
-      "action": "Enacted -see Roll Call #209 (Yeas 39 to Nays 0)",
+      "date": "6/18/2026",
+      "action": "Enacted -see Roll Call #195 (Yeas 39 to Nays 0)",
       "yeas": 39,
       "nays": 0
     },
     {
-      "billNumber": "S3175",
-      "title": "An Act protecting children from addictive social media feeds",
-      "branch": "Senate",
-      "date": "7/9/2026",
-      "action": "Passed to be engrossed -see Roll Call #206 (Yeas 38 to Nays 2)",
-      "yeas": 38,
-      "nays": 2
-    },
-    {
-      "billNumber": "H5576",
-      "title": "An Act relative to economic development in the commonwealth",
+      "billNumber": "H5511",
+      "title": "An Act relative to teacher preparation and student literacy",
       "branch": "House",
-      "date": "7/8/2026",
-      "action": "Passed to be engrossed - 148 YEAS to 2 NAYS ( See YEA and NAY No. 231 )",
-      "yeas": 148,
-      "nays": 2
-    },
-    {
-      "billNumber": "S3162",
-      "title": "An Act to improve outdoor lighting, conserve energy, and increase dark-sky visibility",
-      "branch": "Senate",
-      "date": "7/1/2026",
-      "action": "Passed to be engrossed -see Roll Call #198 (Yeas 39 to Nays 0)",
-      "yeas": 39,
+      "date": "6/17/2026",
+      "action": "Committee of conference report accepted - 153 YEAS to 0 NAYS ( See YEA and NAY No. 217 )",
+      "yeas": 153,
       "nays": 0
     },
     {
-      "billNumber": "S2916",
-      "title": "An Act improving campaign finance reporting for statewide ballot questions ",
+      "billNumber": "H5471",
+      "title": "An Act authorizing municipalities to opt-in to a temporary pilot to extend the hours of liquor licenses and to allow for public consumption in designated districts in summer 2026",
       "branch": "House",
-      "date": "7/1/2026",
-      "action": "Passed to be engrossed -149 YEAS to 0 NAYS ( See YEA and NAY No. 222 )",
-      "yeas": 149,
+      "date": "6/4/2026",
+      "action": "Amended by substitution of bill with the same title, see H5478 - 150 YEAS to 0 NAYS ( See YEA and NAY No. 206 )",
+      "yeas": 150,
       "nays": 0
-    },
-    {
-      "billNumber": "S3106",
-      "title": "An Act relative to toxic-free medical devices\r\n",
-      "branch": "House",
-      "date": "7/1/2026",
-      "action": "Passed to be engrossed -139 YEAS to 0 NAYS ( See YEA and NAY No. 221 )",
-      "yeas": 139,
-      "nays": 0
-    },
-    {
-      "billNumber": "H5469",
-      "title": "An Act promoting transparency and public access in state government",
-      "branch": "House",
-      "date": "6/3/2026",
-      "action": "Passed to be engrossed - 125 YEAS to 28 NAYS ( See YEA and NAY No. 201 )",
-      "yeas": 125,
-      "nays": 28
     },
     {
       "billNumber": "H5441",
@@ -302,247 +185,364 @@
       "nays": 1
     },
     {
-      "billNumber": "S2565",
-      "title": "An Act facilitating better interactions between police officers and persons with autism spectrum disorder",
-      "branch": "House",
-      "date": "5/20/2026",
-      "action": "Passed to be engrossed - 156 YEAS to 0 NAYS ( See YEA and NAY No. 197 )",
-      "yeas": 156,
+      "billNumber": "S3050",
+      "title": "An Act to build resilience for Massachusetts communities",
+      "branch": "Senate",
+      "date": "4/15/2026",
+      "action": "Amendment #1 (Moore) adopted -see Roll Call #149 (Yeas 39 to Nays 0)",
+      "yeas": 39,
       "nays": 0
+    },
+    {
+      "billNumber": "S3050",
+      "title": "An Act to build resilience for Massachusetts communities",
+      "branch": "Senate",
+      "date": "4/15/2026",
+      "action": "Amendment #2 (Lovely) adopted -see Roll Call #150 (Yeas 38 to Nays 0)",
+      "yeas": 38,
+      "nays": 0
+    },
+    {
+      "billNumber": "S3028",
+      "title": "An Act promoting pet equity, treatment and safety",
+      "branch": "Senate",
+      "date": "3/19/2026",
+      "action": "Passed to be engrossed -see Roll Call #142 (Yeas 38 to Nays 0)",
+      "yeas": 38,
+      "nays": 0
+    },
+    {
+      "billNumber": "S2959",
+      "title": "An Act regarding fair housing practices in the Commonwealth",
+      "branch": "Senate",
+      "date": "2/12/2026",
+      "action": "Passed to be engrossed -see Roll Call #136 (Yeas 38 to Nays 0)",
+      "yeas": 38,
+      "nays": 0
+    },
+    {
+      "billNumber": "S2946",
+      "title": "An Act relative to modernizing the pathway to becoming a certified public accountant",
+      "branch": "Senate",
+      "date": "2/12/2026",
+      "action": "Passed to be engrossed -see Roll Call #133 (Yeas 37 to Nays 0)",
+      "yeas": 37,
+      "nays": 0
+    },
+    {
+      "billNumber": "H5093",
+      "title": "An Act to protect against election misinformation",
+      "branch": "House",
+      "date": "2/11/2026",
+      "action": "Amendment 1 rejected - 25 YEAS to 132 NAYS ( See YEA and NAY No. 123 )",
+      "yeas": 25,
+      "nays": 132
+    },
+    {
+      "billNumber": "H5093",
+      "title": "An Act to protect against election misinformation",
+      "branch": "House",
+      "date": "2/11/2026",
+      "action": "Amendment 3 rejected - 12 YEAS to 145 NAYS ( See YEA and NAY No. 124 )",
+      "yeas": 12,
+      "nays": 145
+    },
+    {
+      "billNumber": "H5093",
+      "title": "An Act to protect against election misinformation",
+      "branch": "House",
+      "date": "2/11/2026",
+      "action": "Passed to be engrossed - 154 YEAS to 3 NAYS ( See YEA and NAY No. 125 )",
+      "yeas": 154,
+      "nays": 3
+    },
+    {
+      "billNumber": "S2132",
+      "title": "An Act designating January 30 of each year as Fred Korematsu Day of Civil Liberties and the Constitution in Massachusetts",
+      "branch": "Senate",
+      "date": "1/29/2026",
+      "action": "Passed to be engrossed -see Roll Call #129 (Yeas 37 to Nays 0)",
+      "yeas": 37,
+      "nays": 0
+    },
+    {
+      "billNumber": "S2924",
+      "title": "An Act relative to teacher preparation and student literacy",
+      "branch": "Senate",
+      "date": "1/29/2026",
+      "action": "Amendment #47 (Tarr) adopted -see Roll Call #130 (Yeas 37 to Nays 0)",
+      "yeas": 37,
+      "nays": 0
+    },
+    {
+      "billNumber": "S2915",
+      "title": "An Act relative to municipal tax relief ",
+      "branch": "Senate",
+      "date": "1/15/2026",
+      "action": "Passed to be engrossed -see Roll Call #122 (Yeas 37 to Nays 1)",
+      "yeas": 37,
+      "nays": 1
+    },
+    {
+      "billNumber": "S2902",
+      "title": "An Act authorizing the establishment of a mean tested senior citizen property tax exemption",
+      "branch": "Senate",
+      "date": "1/15/2026",
+      "action": "Passed to be engrossed -see Roll Call #124 (Yeas 37 to Nays 0)",
+      "yeas": 37,
+      "nays": 0
+    },
+    {
+      "billNumber": "S2914",
+      "title": "An Act relative to senior property tax deferral",
+      "branch": "Senate",
+      "date": "1/15/2026",
+      "action": "Passed to be engrossed -see Roll Call #123 (Yeas 37 to Nays 0)",
+      "yeas": 37,
+      "nays": 0
+    },
+    {
+      "billNumber": "H4692",
+      "title": "Resolutions rescinding previous Article V Convention applications",
+      "branch": "House",
+      "date": "11/19/2025",
+      "action": "Resolutions adopted - 155 YEAS to 3 NAYS ( See YEA and NAY No. 111 )",
+      "yeas": 155,
+      "nays": 3
     }
   ],
   "recentVoicePasses": [
     {
-      "billNumber": "S3235",
-      "title": "An Act relative to the Pilgrim Memorial Park in Plymouth",
-      "branch": "House",
-      "date": "12/9/2026",
-      "action": "Governor's amendment adopted"
-    },
-    {
-      "billNumber": "S3235",
-      "title": "An Act relative to the Pilgrim Memorial Park in Plymouth",
+      "billNumber": "S684",
+      "title": "An Act relative to the Massachusetts Uniform Commercial Code",
       "branch": "Senate",
-      "date": "10/22/2026",
-      "action": "Governor's amendment adopted"
+      "date": "12/17/2026",
+      "action": "New draft substituted, see S3319"
     },
     {
-      "billNumber": "S3088",
-      "title": "An Act authorizing a certain employment contract for the town of Boylston",
+      "billNumber": "H5690",
+      "title": "An Act authorizing the town of Ludlow to grant additional licenses for the sale of all alcoholic beverages to be drunk on the premises",
       "branch": "House",
-      "date": "10/8/2026",
-      "action": "Enacted"
-    },
-    {
-      "billNumber": "S3088",
-      "title": "An Act authorizing a certain employment contract for the town of Boylston",
-      "branch": "Senate",
-      "date": "10/8/2026",
-      "action": "Enacted and laid before the Governor"
-    },
-    {
-      "billNumber": "S3088",
-      "title": "An Act authorizing a certain employment contract for the town of Boylston",
-      "branch": "House",
-      "date": "10/5/2026",
+      "date": "12/17/2026",
       "action": "Read third and passed to be engrossed"
     },
     {
-      "billNumber": "H4723",
-      "title": "An Act designating a certain bridge in the town of Chelmsford as the Ferreira Brothers Bridge",
-      "branch": "House",
-      "date": "10/1/2026",
-      "action": "Enacted"
-    },
-    {
-      "billNumber": "H4723",
-      "title": "An Act designating a certain bridge in the town of Chelmsford as the Ferreira Brothers Bridge",
+      "billNumber": "H5741",
+      "title": "An Act authorizing the City of Somerville to regulate anticoagulant rodenticides",
       "branch": "Senate",
-      "date": "10/1/2026",
-      "action": "Enacted and laid before the Governor"
-    },
-    {
-      "billNumber": "H4723",
-      "title": "An Act designating a certain bridge in the town of Chelmsford as the Ferreira Brothers Bridge",
-      "branch": "Senate",
-      "date": "9/28/2026",
-      "action": "Read second, ordered to a third reading, read third (title changed) and passed to be engrossed"
-    },
-    {
-      "billNumber": "S3088",
-      "title": "An Act authorizing a certain employment contract for the town of Boylston",
-      "branch": "House",
-      "date": "9/14/2026",
-      "action": "Read second and ordered to a third reading"
-    },
-    {
-      "billNumber": "S3088",
-      "title": "An Act authorizing a certain employment contract for the town of Boylston",
-      "branch": "Senate",
-      "date": "9/3/2026",
-      "action": "Read third and passed to be engrossed"
-    },
-    {
-      "billNumber": "H4477",
-      "title": "An Act authorizing William (Rob) Cargill to take the civil service examination for the position of firefighter in the city of Haverhill notwithstanding the maximum age requirement",
-      "branch": "House",
-      "date": "9/3/2026",
-      "action": "Enacted"
-    },
-    {
-      "billNumber": "H4477",
-      "title": "An Act authorizing William (Rob) Cargill to take the civil service examination for the position of firefighter in the city of Haverhill notwithstanding the maximum age requirement",
-      "branch": "Senate",
-      "date": "9/3/2026",
-      "action": "Enacted and laid before the Governor"
-    },
-    {
-      "billNumber": "H4477",
-      "title": "An Act authorizing William (Rob) Cargill to take the civil service examination for the position of firefighter in the city of Haverhill notwithstanding the maximum age requirement",
-      "branch": "Senate",
-      "date": "8/31/2026",
-      "action": "Read third and passed to be engrossed"
-    },
-    {
-      "billNumber": "H3641",
-      "title": "An Act relative to educational requirements for class 2 motor vehicle licenses",
-      "branch": "House",
-      "date": "7/31/2026",
-      "action": "New draft substituted, see H5623"
-    },
-    {
-      "billNumber": "S3235",
-      "title": "An Act relative to the Pilgrim Memorial Park in Plymouth",
-      "branch": "House",
-      "date": "7/31/2026",
-      "action": "Ordered to a third reading"
-    },
-    {
-      "billNumber": "S3235",
-      "title": "An Act relative to the Pilgrim Memorial Park in Plymouth",
-      "branch": "House",
-      "date": "7/31/2026",
-      "action": "Read third and passed to be engrossed"
-    },
-    {
-      "billNumber": "S3235",
-      "title": "An Act relative to the Pilgrim Memorial Park in Plymouth",
-      "branch": "Senate",
-      "date": "7/31/2026",
-      "action": "Senate concurred in the House amendment"
-    },
-    {
-      "billNumber": "S3235",
-      "title": "An Act relative to the Pilgrim Memorial Park in Plymouth",
-      "branch": "Senate",
-      "date": "7/30/2026",
-      "action": "Ordered to a third reading"
-    },
-    {
-      "billNumber": "S3235",
-      "title": "An Act relative to the Pilgrim Memorial Park in Plymouth",
-      "branch": "Senate",
-      "date": "7/30/2026",
-      "action": "Read third (title changed) and passed to be engrossed"
-    },
-    {
-      "billNumber": "H5608",
-      "title": "A communication from the Public Employee Retirement Administration Commission (see Section 50 of Chapter 7 of the General Laws) submitting amendments to the rules and regulations governing Massachusetts public employee retirement",
-      "branch": "Senate",
-      "date": "7/29/2026",
+      "date": "12/14/2026",
       "action": "Senate concurred"
     },
     {
-      "billNumber": "S3088",
-      "title": "An Act authorizing a certain employment contract for the town of Boylston",
+      "billNumber": "S3283",
+      "title": "An Act authorizing the Montague Center Fire District and the Turners Falls Fire District to continue the membership of members John Annear, Lawrence William Peters Jr., David Rehorka, Richard Sawin and Sallie Sawin",
       "branch": "Senate",
-      "date": "7/22/2026",
+      "date": "11/25/2026",
+      "action": "Bills in the Third Reading new draft substituted, see S3308"
+    },
+    {
+      "billNumber": "S3283",
+      "title": "An Act authorizing the Montague Center Fire District and the Turners Falls Fire District to continue the membership of members John Annear, Lawrence William Peters Jr., David Rehorka, Richard Sawin and Sallie Sawin",
+      "branch": "Senate",
+      "date": "11/23/2026",
       "action": "Read second and ordered to a third reading"
     },
     {
-      "billNumber": "H5591",
-      "title": "Order relative to extending until Friday, July 31, 2026 the time within which the committee on Education is authorized to report on a current House document",
+      "billNumber": "H5690",
+      "title": "An Act authorizing the town of Ludlow to grant additional licenses for the sale of all alcoholic beverages to be drunk on the premises",
       "branch": "House",
-      "date": "7/20/2026",
-      "action": "Committee reported ought to be adopted"
+      "date": "11/9/2026",
+      "action": "Read second and ordered to a third reading"
     },
     {
-      "billNumber": "H5591",
-      "title": "Order relative to extending until Friday, July 31, 2026 the time within which the committee on Education is authorized to report on a current House document",
-      "branch": "House",
-      "date": "7/20/2026",
-      "action": "Adopted"
-    },
-    {
-      "billNumber": "S2735",
-      "title": "An Act dissolving the North Carver water district",
-      "branch": "House",
-      "date": "7/20/2026",
-      "action": "Read third and passed to be engrossed"
-    },
-    {
-      "billNumber": "S2570",
-      "title": "An Act relative to the Ware River watershed advisory committee",
+      "billNumber": "H5664",
+      "title": "An Act relative to the release or amendment of certain use restrictions for certain property in the city of Malden",
       "branch": "Senate",
+      "date": "8/31/2026",
+      "action": "Senate concurred"
+    },
+    {
+      "billNumber": "S2628",
+      "title": "An Act providing for alcoholic beverage licenses in the town of Bolton",
+      "branch": "House",
       "date": "7/13/2026",
-      "action": "Read second, ordered to a third reading, read third (title changed) and passed to be engrossed"
-    },
-    {
-      "billNumber": "S3088",
-      "title": "An Act authorizing a certain employment contract for the town of Boylston",
-      "branch": "House",
-      "date": "5/18/2026",
-      "action": "House concurred"
-    },
-    {
-      "billNumber": "H4723",
-      "title": "An Act designating a certain bridge in the town of Chelmsford as the Ferreira Brothers Bridge",
-      "branch": "House",
-      "date": "5/7/2026",
-      "action": "Read third and passed to be engrossed"
-    },
-    {
-      "billNumber": "H4225",
-      "title": "An Act authorizing the town of Marblehead to establish a means-tested senior citizen property tax exemption",
-      "branch": "House",
-      "date": "4/23/2026",
       "action": "Enacted"
     },
     {
-      "billNumber": "H4225",
-      "title": "An Act authorizing the town of Marblehead to establish a means-tested senior citizen property tax exemption",
+      "billNumber": "S2628",
+      "title": "An Act providing for alcoholic beverage licenses in the town of Bolton",
       "branch": "Senate",
-      "date": "4/23/2026",
+      "date": "7/13/2026",
       "action": "Enacted and laid before the Governor"
     },
     {
-      "billNumber": "H4225",
-      "title": "An Act authorizing the town of Marblehead to establish a means-tested senior citizen property tax exemption",
+      "billNumber": "S2628",
+      "title": "An Act providing for alcoholic beverage licenses in the town of Bolton",
       "branch": "Senate",
-      "date": "4/21/2026",
+      "date": "7/9/2026",
+      "action": "Senate concurred in the House amendment"
+    },
+    {
+      "billNumber": "H5523",
+      "title": "An Act authorizing the town of Sharon to prohibit the use of second-generation anticoagulants",
+      "branch": "Senate",
+      "date": "6/29/2026",
+      "action": "Senate concurred"
+    },
+    {
+      "billNumber": "S2628",
+      "title": "An Act providing for alcoholic beverage licenses in the town of Bolton",
+      "branch": "House",
+      "date": "6/10/2026",
+      "action": "Read third, amended by substitution of a new text ( H5494 ) and passed to be engrossed"
+    },
+    {
+      "billNumber": "S2628",
+      "title": "An Act providing for alcoholic beverage licenses in the town of Bolton",
+      "branch": "House",
+      "date": "5/26/2026",
+      "action": "Read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "S2628",
+      "title": "An Act providing for alcoholic beverage licenses in the town of Bolton",
+      "branch": "Senate",
+      "date": "4/27/2026",
+      "action": "Read third (title changed) and passed to be engrossed"
+    },
+    {
+      "billNumber": "S2896",
+      "title": "An Act authorizing the town of Manchester-by-the-Sea to adopt a bylaw restricting the use of Second Generation Anticoagulant Rodenticides (SGARs)",
+      "branch": "Senate",
+      "date": "4/15/2026",
+      "action": "Read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "S2628",
+      "title": "An Act providing for alcoholic beverage licenses in the town of Bolton",
+      "branch": "Senate",
+      "date": "4/1/2026",
+      "action": "Read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "H4178",
+      "title": "An Act authorizing Adam T. Jankowski to take the civil service examination for the position of police officer in the city of Haverhill notwithstanding the maximum age requirement",
+      "branch": "Senate",
+      "date": "1/29/2026",
+      "action": "Read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "S2799",
+      "title": "An Act establishing a sick leave bank for Jeffrey Yacinthe, an employee of the department of elementary and secondary education",
+      "branch": "House",
+      "date": "1/8/2026",
+      "action": "Emergency preamble adopted"
+    },
+    {
+      "billNumber": "S2799",
+      "title": "An Act establishing a sick leave bank for Jeffrey Yacinthe, an employee of the department of elementary and secondary education",
+      "branch": "Senate",
+      "date": "1/8/2026",
+      "action": "Emergency preamble adopted"
+    },
+    {
+      "billNumber": "S2799",
+      "title": "An Act establishing a sick leave bank for Jeffrey Yacinthe, an employee of the department of elementary and secondary education",
+      "branch": "House",
+      "date": "1/8/2026",
+      "action": "Enacted"
+    },
+    {
+      "billNumber": "S2799",
+      "title": "An Act establishing a sick leave bank for Jeffrey Yacinthe, an employee of the department of elementary and secondary education",
+      "branch": "Senate",
+      "date": "1/8/2026",
+      "action": "Enacted and laid before the Governor"
+    },
+    {
+      "billNumber": "S2799",
+      "title": "An Act establishing a sick leave bank for Jeffrey Yacinthe, an employee of the department of elementary and secondary education",
+      "branch": "House",
+      "date": "1/7/2026",
       "action": "Read third and passed to be engrossed"
+    },
+    {
+      "billNumber": "S2896",
+      "title": "An Act authorizing the town of Manchester-by-the-Sea to adopt a bylaw restricting the use of Second Generation Anticoagulant Rodenticides (SGARs)",
+      "branch": "House",
+      "date": "1/7/2026",
+      "action": "House concurred"
+    },
+    {
+      "billNumber": "H4863",
+      "title": "Order relative to extending until Wednesday, March 18, 2026 the time within which the committee on Education is authorized to report on current House documents ",
+      "branch": "House",
+      "date": "12/18/2025",
+      "action": "Committee reported ought to be adopted"
+    },
+    {
+      "billNumber": "H4863",
+      "title": "Order relative to extending until Wednesday, March 18, 2026 the time within which the committee on Education is authorized to report on current House documents ",
+      "branch": "House",
+      "date": "12/18/2025",
+      "action": "Adopted"
+    },
+    {
+      "billNumber": "S2799",
+      "title": "An Act establishing a sick leave bank for Jeffrey Yacinthe, an employee of the department of elementary and secondary education",
+      "branch": "House",
+      "date": "12/11/2025",
+      "action": "Read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "S24",
+      "title": "An Act amending the charter of the town of Sandwich",
+      "branch": "Senate",
+      "date": "12/11/2025",
+      "action": "Bills in the Third Reading new draft substituted, see S2859"
+    },
+    {
+      "billNumber": "S2799",
+      "title": "An Act establishing a sick leave bank for Jeffrey Yacinthe, an employee of the department of elementary and secondary education",
+      "branch": "Senate",
+      "date": "12/4/2025",
+      "action": "Passed to be engrossed"
+    },
+    {
+      "billNumber": "H4178",
+      "title": "An Act authorizing Adam T. Jankowski to take the civil service examination for the position of police officer in the city of Haverhill notwithstanding the maximum age requirement",
+      "branch": "House",
+      "date": "11/24/2025",
+      "action": "Read third, amended and passed to be engrossed"
+    },
+    {
+      "billNumber": "H4722",
+      "title": "An Act promoting fair tax treatment for zero-emission vehicles",
+      "branch": "Senate",
+      "date": "11/6/2025",
+      "action": "Senate concurred"
     }
   ],
   "sources": [
     {
       "name": "bills.combined",
       "ok": true,
-      "count": 12238
+      "count": 12267
     },
     {
       "name": "bills.House",
       "ok": true,
-      "count": 5755
+      "count": 5758
     },
     {
       "name": "bills.Senate",
       "ok": true,
-      "count": 3323
+      "count": 3325
     },
     {
       "name": "rollcalls.enumerated",
       "ok": true,
-      "count": 508
+      "count": 513
     },
     {
       "name": "bills.actions",
