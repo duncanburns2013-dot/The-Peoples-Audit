@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-29T01:30:37.645Z",
+  "fetchedAt": "2026-12-29T14:36:51.563Z",
   "preservedFromCache": false,
   "sources": [
-    {
-      "name": "massbondholder.com · Official Statements",
-      "ok": true,
-      "count": 74
-    },
     {
       "name": "massbondholder.com · News",
       "ok": true,
       "count": 15
+    },
+    {
+      "name": "massbondholder.com · Official Statements",
+      "ok": true,
+      "count": 74
     },
     {
       "name": "mass.gov · Office of the Treasurer",
