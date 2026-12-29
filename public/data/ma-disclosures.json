@@ -1,7 +1,17 @@
 {
-  "fetchedAt": "2026-12-29T14:36:51.563Z",
+  "fetchedAt": "2026-12-29T23:08:14.108Z",
   "preservedFromCache": false,
   "sources": [
+    {
+      "name": "mass.gov · Debt Management",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "mass.gov · Office of the Treasurer",
+      "ok": true,
+      "count": 0
+    },
     {
       "name": "massbondholder.com · News",
       "ok": true,
@@ -11,16 +21,6 @@
       "name": "massbondholder.com · Official Statements",
       "ok": true,
       "count": 74
-    },
-    {
-      "name": "mass.gov · Office of the Treasurer",
-      "ok": true,
-      "count": 0
-    },
-    {
-      "name": "mass.gov · Debt Management",
-      "ok": true,
-      "count": 0
     }
   ],
   "warnings": [],
