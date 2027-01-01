@@ -1,71 +1,152 @@
 {
-  "fetchedAt": "2026-12-29T17:57:45.620Z",
+  "fetchedAt": "2027-01-01T18:13:09.721Z",
   "generalCourt": 194,
   "billsScanned": 1500,
-  "billsTotal": 9092,
+  "billsTotal": 9100,
   "sampleStrategy": "seeded-random-750-per-chamber (seed 194)",
   "budgetTruncated": false,
   "preservedFromCache": false,
   "recordedVotes": {
-    "house": 274,
-    "senate": 236,
-    "total": 510,
+    "house": 282,
+    "senate": 242,
+    "total": 524,
     "highestNumber": {
-      "house": 280,
-      "senate": 244
+      "house": 290,
+      "senate": 250
     },
     "method": "enumerated https://malegislature.gov/RollCall/194/{House,Senate}RollCall{N}.pdf",
     "exact": true
   },
   "totals": {
-    "actions": 8369,
-    "rollCalls": 48,
-    "voicePasses": 1850,
-    "procedural": 6471
+    "actions": 8672,
+    "rollCalls": 85,
+    "voicePasses": 1959,
+    "procedural": 6628
   },
   "sampleRatios": {
-    "rollCallShare": 0.02528977871443625,
-    "voicePassShare": 0.9747102212855637
+    "rollCallShare": 0.041585127201565555,
+    "voicePassShare": 0.9584148727984344
   },
   "sessionEstimate": {
-    "recordedVotesExact": 510,
-    "voicePassesEstimated": 11213,
-    "decisiveActionsEstimated": 11723,
-    "scaleFactor": 6.061,
-    "basis": "recorded votes enumerated exactly; voice passages extrapolated from a seeded random 1500-bill sample of 9092"
+    "recordedVotesExact": 524,
+    "voicePassesEstimated": 11885,
+    "decisiveActionsEstimated": 12409,
+    "scaleFactor": 6.067,
+    "basis": "recorded votes enumerated exactly; voice passages extrapolated from a seeded random 1500-bill sample of 9100"
   },
   "ratios": {
-    "rollCallShare": 0.04350422246865137,
-    "voicePassShare": 0.9564957775313486,
+    "rollCallShare": 0.04222741558546216,
+    "voicePassShare": 0.9577725844145378,
     "basis": "session-wide"
   },
   "recentRollCalls": [
     {
-      "billNumber": "S3290",
-      "title": "An Act making appropriations for the fiscal year 2026 to provide for supplementing certain existing appropriations and for certain other activities and projects",
-      "branch": "Senate",
-      "date": "11/5/2026",
-      "action": "Amendment #76 (Kennedy) adopted -see Roll Call #239 (Yeas 34 to Nays 4)",
-      "yeas": 34,
-      "nays": 4
+      "billNumber": "S3332",
+      "title": "An Act improving campaign finance reporting for statewide ballot questions ",
+      "branch": "House",
+      "date": "12/29/2026",
+      "action": "Committee of conference report accepted, in concurrence - 145 YEAS to 0 NAYS ( See YEA and NAY No. 284 )",
+      "yeas": 145,
+      "nays": 0
     },
     {
-      "billNumber": "S3290",
-      "title": "An Act making appropriations for the fiscal year 2026 to provide for supplementing certain existing appropriations and for certain other activities and projects",
-      "branch": "Senate",
-      "date": "11/5/2026",
-      "action": "Amendment #122 (Tarr) rejected -see Roll Call #240 (Yeas 5 to Nays 33)",
-      "yeas": 5,
-      "nays": 33
+      "billNumber": "S3332",
+      "title": "An Act improving campaign finance reporting for statewide ballot questions ",
+      "branch": "House",
+      "date": "12/29/2026",
+      "action": "Enacted - 145 YEAS to 0 NAYS ( See YEA and NAY No. 286 )",
+      "yeas": 145,
+      "nays": 0
     },
     {
-      "billNumber": "S2726",
-      "title": "An Act regarding free expression ",
+      "billNumber": "S3332",
+      "title": "An Act improving campaign finance reporting for statewide ballot questions ",
+      "branch": "Senate",
+      "date": "12/29/2026",
+      "action": "Enacted -see Roll Call #247 (Yeas 35 to Nays 5)",
+      "yeas": 35,
+      "nays": 5
+    },
+    {
+      "billNumber": "H5739",
+      "title": "An Act requiring health care employers to develop and implement programs to prevent workplace violence",
+      "branch": "House",
+      "date": "12/10/2026",
+      "action": "Committee of conference report accepted - 137 YEAS to 0 NAYS ( See YEA and NAY No. 277 )",
+      "yeas": 137,
+      "nays": 0
+    },
+    {
+      "billNumber": "H5739",
+      "title": "An Act requiring health care employers to develop and implement programs to prevent workplace violence",
+      "branch": "Senate",
+      "date": "12/10/2026",
+      "action": "Committee of conference report accepted, in concurrence -see Roll Call #243 (Yeas 40 to Nays 0)",
+      "yeas": 40,
+      "nays": 0
+    },
+    {
+      "billNumber": "H5739",
+      "title": "An Act requiring health care employers to develop and implement programs to prevent workplace violence",
+      "branch": "House",
+      "date": "12/10/2026",
+      "action": "Enacted - 136 YEAS to 0 NAYS ( See YEA and NAY No. 280 )",
+      "yeas": 136,
+      "nays": 0
+    },
+    {
+      "billNumber": "S3236",
+      "title": "An Act authorizing the Massachusetts Department of Fish and Game to convey easements over certain parcels of land",
       "branch": "House",
       "date": "7/31/2026",
-      "action": "Enacted - 156 YEAS to 1 NAYS ( See YEA and NAY No. 254 )",
-      "yeas": 156,
-      "nays": 1
+      "action": "Enacted - 152 YEAS to 0 NAYS ( See YEA and NAY No. 267 )",
+      "yeas": 152,
+      "nays": 0
+    },
+    {
+      "billNumber": "S3236",
+      "title": "An Act authorizing the Massachusetts Department of Fish and Game to convey easements over certain parcels of land",
+      "branch": "Senate",
+      "date": "7/31/2026",
+      "action": "Enacted -see Roll Call #235 (Yeas 39 to Nays 0)",
+      "yeas": 39,
+      "nays": 0
+    },
+    {
+      "billNumber": "S2968",
+      "title": "An Act authorizing the Commonwealth of Massachusetts, acting by and through its Division of Capital Asset Management and Maintenance, to grant permanent easements over certain land in the town of Milton for highway purposes",
+      "branch": "House",
+      "date": "7/31/2026",
+      "action": "Enacted - 152 YEAS to 0 NAYS ( See YEA and NAY No. 268 )",
+      "yeas": 152,
+      "nays": 0
+    },
+    {
+      "billNumber": "S2968",
+      "title": "An Act authorizing the Commonwealth of Massachusetts, acting by and through its Division of Capital Asset Management and Maintenance, to grant permanent easements over certain land in the town of Milton for highway purposes",
+      "branch": "Senate",
+      "date": "7/31/2026",
+      "action": "Enacted -see Roll Call #236 (Yeas 39 to Nays 0)",
+      "yeas": 39,
+      "nays": 0
+    },
+    {
+      "billNumber": "S3200",
+      "title": "An Act promoting transparency and public access in state government",
+      "branch": "Senate",
+      "date": "7/30/2026",
+      "action": "Amendment #17 (Rausch) adopted -see Roll Call #215 (Yeas 40 to Nays 0)",
+      "yeas": 40,
+      "nays": 0
+    },
+    {
+      "billNumber": "S3200",
+      "title": "An Act promoting transparency and public access in state government",
+      "branch": "Senate",
+      "date": "7/30/2026",
+      "action": "Amendment #18 (Tarr) rejected -see Roll Call #216 (Yeas 6 to Nays 33)",
+      "yeas": 6,
+      "nays": 33
     },
     {
       "billNumber": "S3052",
@@ -86,11 +167,20 @@
       "nays": 6
     },
     {
-      "billNumber": "H5561",
-      "title": "An Act authorizing the commissioner of capital asset management and maintenance to transfer certain parcels of land in the town of Norton",
+      "billNumber": "H4992",
+      "title": "An Act authorizing the Barnstable county and the town of Bourne to convey certain parcels of land and certain interests in land in the town of Bourne",
+      "branch": "House",
+      "date": "7/30/2026",
+      "action": "Enacted - 158 YEAS to 0 NAYS ( See YEA and NAY No. 248 )",
+      "yeas": 158,
+      "nays": 0
+    },
+    {
+      "billNumber": "H4992",
+      "title": "An Act authorizing the Barnstable county and the town of Bourne to convey certain parcels of land and certain interests in land in the town of Bourne",
       "branch": "Senate",
       "date": "7/30/2026",
-      "action": "Enacted -see Roll Call #221 (Yeas 39 to Nays 0)",
+      "action": "Enacted -see Roll Call #222 (Yeas 39 to Nays 0)",
       "yeas": 39,
       "nays": 0
     },
@@ -104,110 +194,65 @@
       "nays": 0
     },
     {
-      "billNumber": "H5561",
-      "title": "An Act authorizing the commissioner of capital asset management and maintenance to transfer certain parcels of land in the town of Norton",
-      "branch": "House",
-      "date": "7/29/2026",
-      "action": "Enacted - 156 YEAS to 0 NAYS ( See YEA and NAY No. 241 )",
-      "yeas": 156,
-      "nays": 0
-    },
-    {
-      "billNumber": "S2735",
-      "title": "An Act dissolving the North Carver water district",
-      "branch": "House",
-      "date": "7/22/2026",
-      "action": "Enacted - 153 YEAS to 0 NAYS ( See YEA and NAY No. 234 )",
-      "yeas": 153,
-      "nays": 0
-    },
-    {
-      "billNumber": "S2735",
-      "title": "An Act dissolving the North Carver water district",
+      "billNumber": "S3175",
+      "title": "An Act protecting children from addictive social media feeds",
       "branch": "Senate",
-      "date": "7/22/2026",
-      "action": "Enacted -see Roll Call #208 (Yeas 39 to Nays 0)",
+      "date": "7/9/2026",
+      "action": "Passed to be engrossed -see Roll Call #206 (Yeas 38 to Nays 2)",
+      "yeas": 38,
+      "nays": 2
+    },
+    {
+      "billNumber": "H5576",
+      "title": "An Act relative to economic development in the commonwealth",
+      "branch": "House",
+      "date": "7/8/2026",
+      "action": "Passed to be engrossed - 148 YEAS to 2 NAYS ( See YEA and NAY No. 231 )",
+      "yeas": 148,
+      "nays": 2
+    },
+    {
+      "billNumber": "H5569",
+      "title": "An Act relative to property tax classifications in the city of Watertown for fiscal year 2027 and subsequent fiscal years",
+      "branch": "House",
+      "date": "7/8/2026",
+      "action": "Passed to be engrossed - 150 YEAS to 0 NAYS ( See YEA and NAY No. 225 )",
+      "yeas": 150,
+      "nays": 0
+    },
+    {
+      "billNumber": "S3162",
+      "title": "An Act to improve outdoor lighting, conserve energy, and increase dark-sky visibility",
+      "branch": "Senate",
+      "date": "7/1/2026",
+      "action": "Passed to be engrossed -see Roll Call #198 (Yeas 39 to Nays 0)",
       "yeas": 39,
       "nays": 0
     },
     {
-      "billNumber": "S3064",
-      "title": "An Act to build resilience for Massachusetts communities",
+      "billNumber": "S3106",
+      "title": "An Act relative to toxic-free medical devices\r\n",
       "branch": "House",
-      "date": "6/17/2026",
-      "action": "Consolidated amendment A adopted - 153 YEAS to 0 NAYS ( See YEA and NAY No. 218 )",
-      "yeas": 153,
+      "date": "7/1/2026",
+      "action": "Passed to be engrossed -139 YEAS to 0 NAYS ( See YEA and NAY No. 221 )",
+      "yeas": 139,
       "nays": 0
     },
     {
-      "billNumber": "S3064",
-      "title": "An Act to build resilience for Massachusetts communities",
-      "branch": "House",
-      "date": "6/17/2026",
-      "action": "Consolidated amendment B adopted - 152 YEAS to 0 NAYS ( See YEA and NAY No. 219 )",
-      "yeas": 152,
-      "nays": 0
-    },
-    {
-      "billNumber": "S3064",
-      "title": "An Act to build resilience for Massachusetts communities",
-      "branch": "House",
-      "date": "6/17/2026",
-      "action": "Passed to be engrossed - 151 YEAS to 0 NAYS ( See YEA and NAY No. 220 )",
-      "yeas": 151,
-      "nays": 0
-    },
-    {
-      "billNumber": "S1646",
-      "title": "An Act relative to violation of regulation regarding hot work processes",
-      "branch": "House",
-      "date": "6/10/2026",
-      "action": "Passed to be engrossed - 156 YEAS to 0 NAYS ( See YEA and NAY No. 213 )",
-      "yeas": 156,
-      "nays": 0
-    },
-    {
-      "billNumber": "S2726",
-      "title": "An Act regarding free expression ",
-      "branch": "House",
-      "date": "6/10/2026",
-      "action": "Amendment 3 rejected - 2 YEAS to 154 NAYS ( See YEA and NAY No. 209 )",
-      "yeas": 2,
-      "nays": 154
-    },
-    {
-      "billNumber": "S2726",
-      "title": "An Act regarding free expression ",
-      "branch": "House",
-      "date": "6/10/2026",
-      "action": "Amendment 4 rejected - 23 YEAS to 133 NAYS ( See YEA and NAY No. 210 )",
-      "yeas": 23,
-      "nays": 133
-    },
-    {
-      "billNumber": "S2726",
-      "title": "An Act regarding free expression ",
-      "branch": "House",
-      "date": "6/10/2026",
-      "action": "Passed to be engrossed - 153 YEAS to 3 NAYS ( See YEA and NAY No. 211 )",
-      "yeas": 153,
-      "nays": 3
-    },
-    {
-      "billNumber": "H4843",
-      "title": "An Act providing for the exchange of certain park land in the town of Lexington",
+      "billNumber": "S2563",
+      "title": "An Act amending certain laws relative to individuals with disabilities",
       "branch": "House",
       "date": "6/4/2026",
-      "action": "Enacted - 151 YEAS to 0 NAYS ( See YEA and NAY No. 203 )",
-      "yeas": 151,
+      "action": "House concurred in the Senate further amendment with a still further amendment, see H5474 - 150 YEAS to 0 NAYS ( See YEA and NAY No. 204 )",
+      "yeas": 150,
       "nays": 0
     },
     {
-      "billNumber": "H4843",
-      "title": "An Act providing for the exchange of certain park land in the town of Lexington",
+      "billNumber": "H4361",
+      "title": "An Act relative to benefits for teachers",
       "branch": "Senate",
       "date": "6/4/2026",
-      "action": "Enacted -see Roll Call #190 (Yeas 39 to Nays 0)",
+      "action": "Passed to be engrossed -see Roll Call #187 (Yeas 39 to Nays 0)",
       "yeas": 39,
       "nays": 0
     },
@@ -221,328 +266,283 @@
       "nays": 28
     },
     {
-      "billNumber": "H5501",
-      "title": "An Act making appropriations for the fiscal year 2027 for the maintenance of the departments, boards, commissions, institutions, and certain activities of the commonwealth, for interest, sinking fund, and serial bond requirements, and for certain permanent improvements",
-      "branch": "Senate",
-      "date": "5/21/2026",
-      "action": "Passed to be engrossed -see Roll Call #185 (Yeas 40 to Nays 0)",
-      "yeas": 40,
+      "billNumber": "H5443",
+      "title": "An Act relative to increasing access to epinephrine",
+      "branch": "House",
+      "date": "5/20/2026",
+      "action": "Passed to be engrossed - 154 YEAS to 0 NAYS ( See YEA and NAY No. 192 )",
+      "yeas": 154,
       "nays": 0
     },
     {
-      "billNumber": "H5501",
+      "billNumber": "S4",
       "title": "An Act making appropriations for the fiscal year 2027 for the maintenance of the departments, boards, commissions, institutions, and certain activities of the commonwealth, for interest, sinking fund, and serial bond requirements, and for certain permanent improvements",
-      "branch": "House",
-      "date": "4/29/2026",
-      "action": "Passed to be engrossed - 149 YEAS to 9 NAYS ( See YEA and NAY No. 191 )",
-      "yeas": 149,
-      "nays": 9
-    },
-    {
-      "billNumber": "S3064",
-      "title": "An Act to build resilience for Massachusetts communities",
       "branch": "Senate",
-      "date": "4/15/2026",
-      "action": "Passed to be engrossed -see Roll Call #152 (Yeas 36 to Nays 3)",
-      "yeas": 36,
-      "nays": 3
-    },
-    {
-      "billNumber": "S3050",
-      "title": "An Act to build resilience for Massachusetts communities",
-      "branch": "Senate",
-      "date": "4/15/2026",
-      "action": "Amendment #1 (Moore) adopted -see Roll Call #149 (Yeas 39 to Nays 0)",
+      "date": "5/19/2026",
+      "action": "Amendment #423 (Velis) adopted -see Roll Call #159 (Yeas 39 to Nays 0)",
       "yeas": 39,
       "nays": 0
     },
     {
-      "billNumber": "S3050",
-      "title": "An Act to build resilience for Massachusetts communities",
+      "billNumber": "S4",
+      "title": "An Act making appropriations for the fiscal year 2027 for the maintenance of the departments, boards, commissions, institutions, and certain activities of the commonwealth, for interest, sinking fund, and serial bond requirements, and for certain permanent improvements",
       "branch": "Senate",
-      "date": "4/15/2026",
-      "action": "Amendment #2 (Lovely) adopted -see Roll Call #150 (Yeas 38 to Nays 0)",
-      "yeas": 38,
+      "date": "5/19/2026",
+      "action": "Amendment #179 (Rausch) adopted -see Roll Call #160 (Yeas 39 to Nays 0)",
+      "yeas": 39,
       "nays": 0
     },
     {
-      "billNumber": "H5350",
-      "title": "An Act modernizing the commonwealth’s cannabis laws",
+      "billNumber": "S4",
+      "title": "An Act making appropriations for the fiscal year 2027 for the maintenance of the departments, boards, commissions, institutions, and certain activities of the commonwealth, for interest, sinking fund, and serial bond requirements, and for certain permanent improvements",
       "branch": "Senate",
-      "date": "4/9/2026",
-      "action": "Enacted -see Roll Call #146 (Yeas 33 to Nays 6)",
-      "yeas": 33,
-      "nays": 6
-    },
-    {
-      "billNumber": "H5350",
-      "title": "An Act modernizing the commonwealth’s cannabis laws",
-      "branch": "House",
-      "date": "4/8/2026",
-      "action": "Committee of conference report accepted - 155 YEAS to 0 NAYS ( See YEA and NAY No. 151 )",
-      "yeas": 155,
+      "date": "5/19/2026",
+      "action": "Amendment #426 (Velis) adopted -see Roll Call #161 (Yeas 39 to Nays 0)",
+      "yeas": 39,
       "nays": 0
     },
     {
-      "billNumber": "S2946",
-      "title": "An Act relative to modernizing the pathway to becoming a certified public accountant",
+      "billNumber": "S4",
+      "title": "An Act making appropriations for the fiscal year 2027 for the maintenance of the departments, boards, commissions, institutions, and certain activities of the commonwealth, for interest, sinking fund, and serial bond requirements, and for certain permanent improvements",
       "branch": "Senate",
-      "date": "2/12/2026",
-      "action": "Passed to be engrossed -see Roll Call #133 (Yeas 37 to Nays 0)",
-      "yeas": 37,
+      "date": "5/19/2026",
+      "action": "Amendment #530 (Kennedy) adopted -see Roll Call #162 (Yeas 39 to Nays 0)",
+      "yeas": 39,
       "nays": 0
-    },
-    {
-      "billNumber": "S2132",
-      "title": "An Act designating January 30 of each year as Fred Korematsu Day of Civil Liberties and the Constitution in Massachusetts",
-      "branch": "Senate",
-      "date": "1/29/2026",
-      "action": "Passed to be engrossed -see Roll Call #129 (Yeas 37 to Nays 0)",
-      "yeas": 37,
-      "nays": 0
-    },
-    {
-      "billNumber": "S2900",
-      "title": "An Act relative to municipal tax relief ",
-      "branch": "Senate",
-      "date": "1/15/2026",
-      "action": "Amendment #6 (Collins) adopted -see Roll Call #120 (Yeas 36 to Nays 1)",
-      "yeas": 36,
-      "nays": 1
     }
   ],
   "recentVoicePasses": [
     {
-      "billNumber": "S2878",
-      "title": "An Act authorizing the town of Tewksbury to lease the North Street Elementary School for a term of years not exceeding 99 years",
-      "branch": "House",
-      "date": "12/29/2026",
-      "action": "Read third and passed to be engrossed"
-    },
-    {
-      "billNumber": "H4604",
-      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Luisa Fernandes",
+      "billNumber": "H5434",
+      "title": "An Act providing for the appointment of associate members of the Planning Board of the town of Tisbury to fill vacancies on the board",
       "branch": "Senate",
-      "date": "11/19/2026",
-      "action": "Read third and passed to be engrossed"
-    },
-    {
-      "billNumber": "S3017",
-      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Elijah George Osborne",
-      "branch": "House",
-      "date": "10/13/2026",
-      "action": "Enacted"
-    },
-    {
-      "billNumber": "S3017",
-      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Elijah George Osborne",
-      "branch": "Senate",
-      "date": "10/13/2026",
-      "action": "Enacted and laid before the Governor"
-    },
-    {
-      "billNumber": "S3017",
-      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Elijah George Osborne",
-      "branch": "House",
-      "date": "10/8/2026",
-      "action": "Read third and passed to be engrossed"
-    },
-    {
-      "billNumber": "S2878",
-      "title": "An Act authorizing the town of Tewksbury to lease the North Street Elementary School for a term of years not exceeding 99 years",
-      "branch": "House",
-      "date": "9/17/2026",
-      "action": "Read second and ordered to a third reading"
-    },
-    {
-      "billNumber": "S2878",
-      "title": "An Act authorizing the town of Tewksbury to lease the North Street Elementary School for a term of years not exceeding 99 years",
-      "branch": "Senate",
-      "date": "9/8/2026",
+      "date": "12/31/2026",
       "action": "Read third (title changed) and passed to be engrossed"
     },
     {
-      "billNumber": "S3017",
-      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Elijah George Osborne",
+      "billNumber": "S3308",
+      "title": "An Act authorizing the Montague Center fire district and the Turners Falls fire district to continue the employment of John Annear, Lawrence William Peters Jr., David Rehorka, Richard Sawin and Sallie Sawin.",
       "branch": "House",
-      "date": "9/3/2026",
+      "date": "12/17/2026",
       "action": "Read second and ordered to a third reading"
     },
     {
-      "billNumber": "S3017",
-      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Elijah George Osborne",
+      "billNumber": "S3308",
+      "title": "An Act authorizing the Montague Center fire district and the Turners Falls fire district to continue the employment of John Annear, Lawrence William Peters Jr., David Rehorka, Richard Sawin and Sallie Sawin.",
       "branch": "Senate",
-      "date": "8/4/2026",
-      "action": "Read third and passed to be engrossed"
+      "date": "11/25/2026",
+      "action": "Substituted as a new draft for S3283"
     },
     {
-      "billNumber": "S3144",
-      "title": "An Act authorizing the town of Bourne to convey a right-of-way and easement",
+      "billNumber": "S3308",
+      "title": "An Act authorizing the Montague Center fire district and the Turners Falls fire district to continue the employment of John Annear, Lawrence William Peters Jr., David Rehorka, Richard Sawin and Sallie Sawin.",
       "branch": "Senate",
-      "date": "7/30/2026",
-      "action": "New draft substituted (Fernandes), see S3237"
+      "date": "11/25/2026",
+      "action": "Passed to be engrossed"
     },
     {
-      "billNumber": "S3052",
-      "title": "An Act authorizing the town of Dighton to use a portion of conservation land for public way purposes.",
+      "billNumber": "S2666",
+      "title": "An Act establishing Lobular Breast Cancer Awareness Day",
       "branch": "House",
-      "date": "7/27/2026",
-      "action": "Read third and passed to be engrossed"
-    },
-    {
-      "billNumber": "S3052",
-      "title": "An Act authorizing the town of Dighton to use a portion of conservation land for public way purposes.",
-      "branch": "House",
-      "date": "7/22/2026",
+      "date": "10/29/2026",
       "action": "Read second and ordered to a third reading"
     },
     {
-      "billNumber": "S3052",
-      "title": "An Act authorizing the town of Dighton to use a portion of conservation land for public way purposes.",
+      "billNumber": "S3263",
+      "title": "An Act establishing a sick leave bank for Timothy Cluett, an employee of the Worcester county sheriff’s office",
       "branch": "Senate",
-      "date": "7/16/2026",
+      "date": "10/15/2026",
+      "action": "Read, rules suspended, read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "S2666",
+      "title": "An Act establishing Lobular Breast Cancer Awareness Day",
+      "branch": "Senate",
+      "date": "10/15/2026",
+      "action": "Read second, ordered to a third reading, read third (title changed) and passed to be engrossed"
+    },
+    {
+      "billNumber": "H5434",
+      "title": "An Act providing for the appointment of associate members of the Planning Board of the town of Tisbury to fill vacancies on the board",
+      "branch": "Senate",
+      "date": "8/31/2026",
+      "action": "Read, rules suspended, read second and ordered to a third reading"
+    },
+    {
+      "billNumber": "H5434",
+      "title": "An Act providing for the appointment of associate members of the Planning Board of the town of Tisbury to fill vacancies on the board",
+      "branch": "House",
+      "date": "8/27/2026",
       "action": "Read third and passed to be engrossed"
     },
     {
-      "billNumber": "S3144",
-      "title": "An Act authorizing the town of Bourne to convey a right-of-way and easement",
-      "branch": "House",
-      "date": "6/24/2026",
-      "action": "House concurred"
-    },
-    {
-      "billNumber": "H5517",
-      "title": "An Act relative to the retirement benefits of the surviving spouse of the Honorable Francis Flannery",
+      "billNumber": "H5659",
+      "title": "An Act authorizing the town of Rutland to grant one additional license for the sale of all alcoholic beverages to be drunk off the premises ",
       "branch": "Senate",
-      "date": "6/18/2026",
+      "date": "8/24/2026",
       "action": "Senate concurred"
     },
     {
-      "billNumber": "S3017",
-      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Elijah George Osborne",
-      "branch": "Senate",
-      "date": "6/18/2026",
-      "action": "Read second and ordered to a third reading"
-    },
-    {
-      "billNumber": "H4604",
-      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Luisa Fernandes",
-      "branch": "Senate",
-      "date": "6/18/2026",
-      "action": "Read second and ordered to a third reading"
-    },
-    {
-      "billNumber": "H4604",
-      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Luisa Fernandes",
+      "billNumber": "S3263",
+      "title": "An Act establishing a sick leave bank for Timothy Cluett, an employee of the Worcester county sheriff’s office",
       "branch": "House",
-      "date": "5/11/2026",
-      "action": "Read third, amended and passed to be engrossed"
+      "date": "8/17/2026",
+      "action": "House concurred"
     },
     {
-      "billNumber": "S3052",
-      "title": "An Act authorizing the town of Dighton to use a portion of conservation land for public way purposes.",
+      "billNumber": "S3247",
+      "title": "Resolutions to call on the congressional delegation to support the treaty on the prohibition of nuclear weapons",
       "branch": "Senate",
-      "date": "5/7/2026",
-      "action": "Read second and ordered to a third reading"
+      "date": "7/31/2026",
+      "action": "Substituted for S1649"
     },
     {
-      "billNumber": "H5367",
-      "title": "Order relative to extending until Friday, May 22, 2026 the time within which the committee on Education is authorized to report on current House documents ",
-      "branch": "House",
-      "date": "4/13/2026",
-      "action": "Committee reported ought to be adopted"
-    },
-    {
-      "billNumber": "H5367",
-      "title": "Order relative to extending until Friday, May 22, 2026 the time within which the committee on Education is authorized to report on current House documents ",
-      "branch": "House",
-      "date": "4/13/2026",
+      "billNumber": "S3247",
+      "title": "Resolutions to call on the congressional delegation to support the treaty on the prohibition of nuclear weapons",
+      "branch": "Senate",
+      "date": "7/31/2026",
       "action": "Adopted"
     },
     {
-      "billNumber": "S2878",
-      "title": "An Act authorizing the town of Tewksbury to lease the North Street Elementary School for a term of years not exceeding 99 years",
+      "billNumber": "H3933",
+      "title": "An Act relative to the Massachusetts Credit Union Share Insurance Corporation",
+      "branch": "House",
+      "date": "7/31/2026",
+      "action": "New draft substituted, see H5625"
+    },
+    {
+      "billNumber": "S785",
+      "title": "An Act relative to insurance claims",
       "branch": "Senate",
-      "date": "4/1/2026",
+      "date": "7/31/2026",
+      "action": "Enacted and laid before the Governor"
+    },
+    {
+      "billNumber": "S785",
+      "title": "An Act relative to insurance claims",
+      "branch": "House",
+      "date": "7/30/2026",
+      "action": "Read third and passed to be engrossed"
+    },
+    {
+      "billNumber": "S785",
+      "title": "An Act relative to insurance claims",
+      "branch": "House",
+      "date": "7/30/2026",
+      "action": "Enacted"
+    },
+    {
+      "billNumber": "S785",
+      "title": "An Act relative to insurance claims",
+      "branch": "House",
+      "date": "7/20/2026",
       "action": "Read second and ordered to a third reading"
     },
     {
-      "billNumber": "S3032",
-      "title": "The Judiciary -- Extension Order",
+      "billNumber": "S785",
+      "title": "An Act relative to insurance claims",
       "branch": "Senate",
-      "date": "3/30/2026",
-      "action": "Committee recommended ought to be adopted"
+      "date": "7/13/2026",
+      "action": "Read second, ordered to a third reading, read third (title changed) and passed to be engrossed"
     },
     {
-      "billNumber": "S3032",
-      "title": "The Judiciary -- Extension Order",
-      "branch": "Senate",
-      "date": "3/30/2026",
-      "action": "Adopted"
+      "billNumber": "H5434",
+      "title": "An Act providing for the appointment of associate members of the Planning Board of the town of Tisbury to fill vacancies on the board",
+      "branch": "House",
+      "date": "7/6/2026",
+      "action": "Read second and ordered to a third reading"
     },
     {
-      "billNumber": "H3921",
-      "title": "An Act further defining the purposes of the affordable housing trust in the city of Somerville",
+      "billNumber": "S2563",
+      "title": "An Act amending certain laws relative to individuals with disabilities",
+      "branch": "Senate",
+      "date": "6/4/2026",
+      "action": "Senate concurred in the still further House amendment"
+    },
+    {
+      "billNumber": "S2563",
+      "title": "An Act amending certain laws relative to individuals with disabilities",
+      "branch": "House",
+      "date": "6/4/2026",
+      "action": "Emergency preamble adopted"
+    },
+    {
+      "billNumber": "S2563",
+      "title": "An Act amending certain laws relative to individuals with disabilities",
+      "branch": "Senate",
+      "date": "6/4/2026",
+      "action": "Emergency preamble adopted"
+    },
+    {
+      "billNumber": "S2563",
+      "title": "An Act amending certain laws relative to individuals with disabilities",
+      "branch": "House",
+      "date": "6/4/2026",
+      "action": "Enacted"
+    },
+    {
+      "billNumber": "H5434",
+      "title": "An Act providing for the appointment of associate members of the Planning Board of the town of Tisbury to fill vacancies on the board",
+      "branch": "Senate",
+      "date": "5/19/2026",
+      "action": "Senate concurred"
+    },
+    {
+      "billNumber": "H4142",
+      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Jason DeLeon ",
       "branch": "House",
       "date": "3/23/2026",
-      "action": "Read second and ordered to a third reading"
+      "action": "Enacted"
     },
     {
-      "billNumber": "S3017",
-      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Elijah George Osborne",
-      "branch": "House",
-      "date": "3/16/2026",
-      "action": "House concurred"
-    },
-    {
-      "billNumber": "H4604",
-      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Luisa Fernandes",
-      "branch": "House",
-      "date": "3/2/2026",
-      "action": "Read second and ordered to a third reading"
-    },
-    {
-      "billNumber": "H3702",
-      "title": "An Act relative to excavation restoration on public ways",
-      "branch": "House",
-      "date": "2/26/2026",
-      "action": "Read second and ordered to a third reading"
-    },
-    {
-      "billNumber": "H5141",
-      "title": "An Act promoting recreation on Massachusetts beaches",
+      "billNumber": "H4142",
+      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Jason DeLeon ",
       "branch": "Senate",
-      "date": "2/19/2026",
+      "date": "3/23/2026",
+      "action": "Enacted and laid before the Governor"
+    },
+    {
+      "billNumber": "H4142",
+      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Jason DeLeon ",
+      "branch": "Senate",
+      "date": "3/19/2026",
+      "action": "Read third and passed to be engrossed"
+    },
+    {
+      "billNumber": "H5187",
+      "title": "An Act creating the engaging neighborhoods, organizations, unions, governments and households fund",
+      "branch": "Senate",
+      "date": "3/2/2026",
       "action": "Senate concurred"
     },
     {
-      "billNumber": "S2794",
-      "title": "Financial Services -- Extension Order",
+      "billNumber": "H4142",
+      "title": "An Act directing the city of Boston police department to waive the maximum age requirement for police officers for Jason DeLeon ",
       "branch": "Senate",
       "date": "2/12/2026",
-      "action": "Committee recommended ought to be adopted"
+      "action": "Read second and ordered to a third reading"
     }
   ],
   "sources": [
     {
       "name": "bills.combined",
       "ok": true,
-      "count": 12290
+      "count": 12321
     },
     {
       "name": "bills.House",
       "ok": true,
-      "count": 5761
+      "count": 5762
     },
     {
       "name": "bills.Senate",
       "ok": true,
-      "count": 3331
+      "count": 3338
     },
     {
       "name": "rollcalls.enumerated",
       "ok": true,
-      "count": 510
+      "count": 524
     },
     {
       "name": "bills.actions",
