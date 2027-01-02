@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2027-01-01T23:16:25.601Z",
+  "fetchedAt": "2027-01-02T04:58:26.584Z",
   "preservedFromCache": false,
   "sources": [
-    {
-      "name": "mass.gov · Debt Management",
-      "ok": true,
-      "count": 0
-    },
     {
       "name": "massbondholder.com · News",
       "ok": true,
       "count": 15
+    },
+    {
+      "name": "mass.gov · Debt Management",
+      "ok": true,
+      "count": 0
     },
     {
       "name": "massbondholder.com · Official Statements",
